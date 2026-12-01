@@ -1,0 +1,165 @@
+{
+  "revision": "R53-local-review",
+  "entries": [
+    {
+      "sourceKey": "assets/recovered-robot/left-0.webp",
+      "file": "assets/robot-color-r53/left-walk-0.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "8b4cc92e",
+      "candidateRGBA": "3126034d",
+      "bytes": 34569,
+      "sha256": "18883d3690e9bcf5e0c472b89cd0a7c538fe58d4184c0230771423234ca74955"
+    },
+    {
+      "sourceKey": "assets/recovered-robot/left-1.webp",
+      "file": "assets/robot-color-r53/left-walk-1.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "a88bd12d",
+      "candidateRGBA": "73f7f079",
+      "bytes": 33695,
+      "sha256": "151e60b76450ce886f85f4573f5fbae709508df5f258e21a0a40b1ebdd80e8dd"
+    },
+    {
+      "sourceKey": "assets/recovered-robot/left-2.webp",
+      "file": "assets/robot-color-r53/left-walk-2.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "bf9dceb9",
+      "candidateRGBA": "ea5855ad",
+      "bytes": 32081,
+      "sha256": "d90c446f9550d2c19aee04450c3965ccf22dea137dfec6820a741b4c01b2929d"
+    },
+    {
+      "sourceKey": "assets/recovered-robot/left-3.webp",
+      "file": "assets/robot-color-r53/left-walk-3.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "fbb3f11a",
+      "candidateRGBA": "b7716fe6",
+      "bytes": 32776,
+      "sha256": "af43d79ce9f846bc83952107feb3e347992a906c303a6e4f6dd9b85a543d2252"
+    },
+    {
+      "sourceKey": "assets/recovered-robot/left-4.webp",
+      "file": "assets/robot-color-r53/left-walk-4.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "9afc9758",
+      "candidateRGBA": "6d1a2c01",
+      "bytes": 32500,
+      "sha256": "51a4ffe3a506053f0a7be89bfa49962ca350d05ae250c4fda3f1e0faaa3849d5"
+    },
+    {
+      "sourceKey": "assets/recovered-robot/left-5.webp",
+      "file": "assets/robot-color-r53/left-walk-5.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "6f372e9c",
+      "candidateRGBA": "a0924300",
+      "bytes": 32513,
+      "sha256": "d7fb108604ed95e82471f18abd92d25e3d8292183f5134793870dedef6332af5"
+    },
+    {
+      "sourceKey": "assets/recovered-robot/left-6.webp",
+      "file": "assets/robot-color-r53/left-walk-6.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "22459b1c",
+      "candidateRGBA": "532e2c59",
+      "bytes": 34607,
+      "sha256": "e92d0056028d815d49e3fc991d42b83556782dd49b0828772b88f04a31995987"
+    },
+    {
+      "sourceKey": "assets/recovered-robot/left-7.webp",
+      "file": "assets/robot-color-r53/left-walk-7.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "97169b3c",
+      "candidateRGBA": "07dd6044",
+      "bytes": 33985,
+      "sha256": "796ae193e40754ad420b7072377b12596f2521b0a6b259c6909b8dfe452a23df"
+    },
+    {
+      "sourceKey": "assets/recovered-robot/right-0.webp",
+      "file": "assets/robot-color-r53/right-walk-0.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "2f3cf61c",
+      "candidateRGBA": "6f840e00",
+      "bytes": 31920,
+      "sha256": "90ce6f93da8213430a79e3001b951c39d12d18037cb5a94b2d2953598c148180"
+    },
+    {
+      "sourceKey": "assets/recovered-robot/right-1.webp",
+      "file": "assets/robot-color-r53/right-walk-1.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "84c88968",
+      "candidateRGBA": "ac09b671",
+      "bytes": 33127,
+      "sha256": "6045a079d4bee24617c160b9e06de9381bcc14d2d129da3ae24e4865fe5ff71f"
+    },
+    {
+      "sourceKey": "assets/recovered-robot/right-2.webp",
+      "file": "assets/robot-color-r53/right-walk-2.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "618860bc",
+      "candidateRGBA": "6f877f2a",
+      "bytes": 32327,
+      "sha256": "10ee60adff7c387320fcaf1ff39c518cd4c9cf1ded54903a970c9af8851a1d82"
+    },
+    {
+      "sourceKey": "assets/recovered-robot/right-3.webp",
+      "file": "assets/robot-color-r53/right-walk-3.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "a1159b9f",
+      "candidateRGBA": "91fc42a1",
+      "bytes": 31491,
+      "sha256": "7e1073286cdfedd4d09a131215db45f8ec585dee8a88e34b567b6ecdbbd0bd4a"
+    },
+    {
+      "sourceKey": "assets/recovered-robot/right-4.webp",
+      "file": "assets/robot-color-r53/right-walk-4.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "60a36a3b",
+      "candidateRGBA": "90856021",
+      "bytes": 30917,
+      "sha256": "57d1da1aa86e7d36d29b5ec573137e71645e09453041ba6f35913fb072f68530"
+    },
+    {
+      "sourceKey": "assets/recovered-robot/right-5.webp",
+      "file": "assets/robot-color-r53/right-walk-5.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "e00698a4",
+      "candidateRGBA": "888d83f3",
+      "bytes": 32266,
+      "sha256": "b0e2f705fcb730943409d94c48179ccbae4fbe034bb69b46fad5d1b78694e81b"
+    },
+    {
+      "sourceKey": "assets/recovered-robot/right-6.webp",
+      "file": "assets/robot-color-r53/right-walk-6.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "02337ab7",
+      "candidateRGBA": "9eaf9dfb",
+      "bytes": 33004,
+      "sha256": "aeae86576fa86590b55ecabf3eee0bb262b12f1ce8248a1ff68de87aaec5b2ef"
+    },
+    {
+      "sourceKey": "assets/recovered-robot/right-7.webp",
+      "file": "assets/robot-color-r53/right-walk-7.png",
+      "width": 178,
+      "height": 190,
+      "expectedCalibratedRGBA": "1d7461ba",
+      "candidateRGBA": "a399bbc6",
+      "bytes": 32757,
+      "sha256": "d6df12abe84004aa022013dc63ea05613654eb307784b96126b2f153501a5ffc"
+    }
+  ]
+}

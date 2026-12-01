@@ -1,0 +1,801 @@
+{
+  "revision": "r28-stone-wall-four-direction",
+  "worldBodyHeight": 116,
+  "worldFootOffset": 11,
+  "nativeHitMs": 750,
+  "nativeEndMs": 1500,
+  "directions": {
+    "back": {
+      "hands": [
+        [
+          {
+            "file": "assets/stone-wall-r28/back/hand0-0.webp",
+            "anchor": [
+              152.5,
+              344
+            ],
+            "size": [
+              383,
+              349
+            ],
+            "bodyHeight": 339,
+            "source": "generated_images/exec-a6b10bfc-47aa-4a3a-960c-22639135db53.png",
+            "sourceSHA256": "2fec9c8791089822c9e8c04bc58fc6a4194eb184644e9c932aea7f3190329a35",
+            "crop": [
+              32,
+              11,
+              415,
+              360
+            ],
+            "sha256": "0dcf4f060bfc79c6987181920134322c705933459611d10eb065c13fac5dca73",
+            "removedLowAlphaStrayPixels": 2998,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/back/hand0-1.webp",
+            "anchor": [
+              168.5,
+              344
+            ],
+            "size": [
+              399,
+              349
+            ],
+            "bodyHeight": 339,
+            "source": "generated_images/exec-a6b10bfc-47aa-4a3a-960c-22639135db53.png",
+            "sourceSHA256": "2fec9c8791089822c9e8c04bc58fc6a4194eb184644e9c932aea7f3190329a35",
+            "crop": [
+              460,
+              11,
+              859,
+              360
+            ],
+            "sha256": "c472eede958b1babc75d2fd9479f937edf368c725b135ba83e66fb593ea5921f",
+            "removedLowAlphaStrayPixels": 2981,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/back/hand0-2.webp",
+            "anchor": [
+              210.5,
+              330
+            ],
+            "size": [
+              418,
+              335
+            ],
+            "bodyHeight": 325,
+            "source": "generated_images/exec-a6b10bfc-47aa-4a3a-960c-22639135db53.png",
+            "sourceSHA256": "2fec9c8791089822c9e8c04bc58fc6a4194eb184644e9c932aea7f3190329a35",
+            "crop": [
+              890,
+              25,
+              1308,
+              360
+            ],
+            "sha256": "ee6c38ee412b7f8e672dadfb2e800f8a16a3f3ecfb629775363992efaee38c87",
+            "removedLowAlphaStrayPixels": 2948,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/back/hand0-3.webp",
+            "anchor": [
+              157.0,
+              344
+            ],
+            "size": [
+              389,
+              349
+            ],
+            "bodyHeight": 339,
+            "source": "generated_images/exec-a6b10bfc-47aa-4a3a-960c-22639135db53.png",
+            "sourceSHA256": "2fec9c8791089822c9e8c04bc58fc6a4194eb184644e9c932aea7f3190329a35",
+            "crop": [
+              1358,
+              11,
+              1747,
+              360
+            ],
+            "sha256": "0bd2a07280eeff374fd4271538e7b36002c51659f0ab71528b9f1127e28d00ce",
+            "removedLowAlphaStrayPixels": 2818,
+            "borderAlphaMax": 0
+          }
+        ],
+        [
+          {
+            "file": "assets/stone-wall-r28/back/hand1-0.webp",
+            "anchor": [
+              152.0,
+              344
+            ],
+            "size": [
+              382,
+              349
+            ],
+            "bodyHeight": 339,
+            "source": "generated_images/exec-a6b10bfc-47aa-4a3a-960c-22639135db53.png",
+            "sourceSHA256": "2fec9c8791089822c9e8c04bc58fc6a4194eb184644e9c932aea7f3190329a35",
+            "crop": [
+              32,
+              455,
+              414,
+              804
+            ],
+            "sha256": "b80cf55aaeda1bbdf50f9dc44d0d95285891546a91bce22200846b79aad57599",
+            "removedLowAlphaStrayPixels": 3167,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/back/hand1-1.webp",
+            "anchor": [
+              159.5,
+              345
+            ],
+            "size": [
+              397,
+              350
+            ],
+            "bodyHeight": 340,
+            "source": "generated_images/exec-a6b10bfc-47aa-4a3a-960c-22639135db53.png",
+            "sourceSHA256": "2fec9c8791089822c9e8c04bc58fc6a4194eb184644e9c932aea7f3190329a35",
+            "crop": [
+              469,
+              454,
+              866,
+              804
+            ],
+            "sha256": "872e05771e27333a9ad969e9662ff7fd9449fe527e0083383cb8c0b601633063",
+            "removedLowAlphaStrayPixels": 2812,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/back/hand1-2.webp",
+            "anchor": [
+              175.5,
+              326
+            ],
+            "size": [
+              381,
+              331
+            ],
+            "bodyHeight": 321,
+            "source": "generated_images/exec-a6b10bfc-47aa-4a3a-960c-22639135db53.png",
+            "sourceSHA256": "2fec9c8791089822c9e8c04bc58fc6a4194eb184644e9c932aea7f3190329a35",
+            "crop": [
+              926,
+              472,
+              1307,
+              803
+            ],
+            "sha256": "929140b48f38ace201dbe69657c2fda7133270d0c493265dea22352cd8944a93",
+            "removedLowAlphaStrayPixels": 2392,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/back/hand1-3.webp",
+            "anchor": [
+              154.5,
+              344
+            ],
+            "size": [
+              388,
+              349
+            ],
+            "bodyHeight": 339,
+            "source": "generated_images/exec-a6b10bfc-47aa-4a3a-960c-22639135db53.png",
+            "sourceSHA256": "2fec9c8791089822c9e8c04bc58fc6a4194eb184644e9c932aea7f3190329a35",
+            "crop": [
+              1361,
+              455,
+              1749,
+              804
+            ],
+            "sha256": "480868dbcad54e377335ffcd02772e4ec9b66eb6619c586396091e4ab83a5b11",
+            "removedLowAlphaStrayPixels": 2344,
+            "borderAlphaMax": 0
+          }
+        ]
+      ],
+      "referenceBodyHeight": 339.0,
+      "rowForAnatomicalHand": [
+        0,
+        1
+      ],
+      "handNote": "0=anatomical left;1=right. Source top row is left."
+    },
+    "right": {
+      "hands": [
+        [
+          {
+            "file": "assets/stone-wall-r28/right/hand0-0.webp",
+            "anchor": [
+              114.0,
+              373
+            ],
+            "size": [
+              300,
+              378
+            ],
+            "bodyHeight": 368,
+            "source": "generated_images/exec-163aeef9-d5df-4131-8117-2e4d006987dc.png",
+            "sourceSHA256": "e00cdf4f020fd0fc5e14e3fbb243ff7708934b20a81c0f4e15754724cc1c2191",
+            "crop": [
+              69,
+              26,
+              369,
+              404
+            ],
+            "sha256": "78f8674ea14a73fe85375b046fd4d4e5765a2b1420916a71f385638d26f197e4",
+            "removedLowAlphaStrayPixels": 4208,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/right/hand0-1.webp",
+            "anchor": [
+              123.5,
+              371
+            ],
+            "size": [
+              309,
+              376
+            ],
+            "bodyHeight": 366,
+            "source": "generated_images/exec-163aeef9-d5df-4131-8117-2e4d006987dc.png",
+            "sourceSHA256": "e00cdf4f020fd0fc5e14e3fbb243ff7708934b20a81c0f4e15754724cc1c2191",
+            "crop": [
+              500,
+              28,
+              809,
+              404
+            ],
+            "sha256": "e17cdfd7c26d63faae6b2c26d22874af94e77e17a5cf009d9b8f4c5865fb3cd8",
+            "removedLowAlphaStrayPixels": 2855,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/right/hand0-2.webp",
+            "anchor": [
+              89.0,
+              357
+            ],
+            "size": [
+              307,
+              362
+            ],
+            "bodyHeight": 352,
+            "source": "generated_images/exec-163aeef9-d5df-4131-8117-2e4d006987dc.png",
+            "sourceSHA256": "e00cdf4f020fd0fc5e14e3fbb243ff7708934b20a81c0f4e15754724cc1c2191",
+            "crop": [
+              977,
+              42,
+              1284,
+              404
+            ],
+            "sha256": "024d1d5c1ab5870dcab69e1d299cf79e30501e3dd968bd0851164e9d71b92fa7",
+            "removedLowAlphaStrayPixels": 2739,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/right/hand0-3.webp",
+            "anchor": [
+              123.5,
+              373
+            ],
+            "size": [
+              310,
+              378
+            ],
+            "bodyHeight": 368,
+            "source": "generated_images/exec-163aeef9-d5df-4131-8117-2e4d006987dc.png",
+            "sourceSHA256": "e00cdf4f020fd0fc5e14e3fbb243ff7708934b20a81c0f4e15754724cc1c2191",
+            "crop": [
+              1390,
+              26,
+              1700,
+              404
+            ],
+            "sha256": "a93386650ab1df948944bf2c8537e387616a71e87db7a1bc324de96ff7642c31",
+            "removedLowAlphaStrayPixels": 4040,
+            "borderAlphaMax": 0
+          }
+        ],
+        [
+          {
+            "file": "assets/stone-wall-r28/right/hand1-0.webp",
+            "anchor": [
+              114.0,
+              373
+            ],
+            "size": [
+              311,
+              378
+            ],
+            "bodyHeight": 368,
+            "source": "generated_images/exec-163aeef9-d5df-4131-8117-2e4d006987dc.png",
+            "sourceSHA256": "e00cdf4f020fd0fc5e14e3fbb243ff7708934b20a81c0f4e15754724cc1c2191",
+            "crop": [
+              69,
+              470,
+              380,
+              848
+            ],
+            "sha256": "e98d64d851f903d209c9dc34e822fd9f15f6943ab28049056a5cc419f62ebf9d",
+            "removedLowAlphaStrayPixels": 3758,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/right/hand1-1.webp",
+            "anchor": [
+              120.5,
+              372
+            ],
+            "size": [
+              330,
+              377
+            ],
+            "bodyHeight": 367,
+            "source": "generated_images/exec-163aeef9-d5df-4131-8117-2e4d006987dc.png",
+            "sourceSHA256": "e00cdf4f020fd0fc5e14e3fbb243ff7708934b20a81c0f4e15754724cc1c2191",
+            "crop": [
+              503,
+              471,
+              833,
+              848
+            ],
+            "sha256": "652bcd92a5d23f383b2a999b71a161b8b93a089730907ee48eb3d24cc819ba31",
+            "removedLowAlphaStrayPixels": 4481,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/right/hand1-2.webp",
+            "anchor": [
+              129.0,
+              359
+            ],
+            "size": [
+              384,
+              364
+            ],
+            "bodyHeight": 354,
+            "source": "generated_images/exec-163aeef9-d5df-4131-8117-2e4d006987dc.png",
+            "sourceSHA256": "e00cdf4f020fd0fc5e14e3fbb243ff7708934b20a81c0f4e15754724cc1c2191",
+            "crop": [
+              938,
+              484,
+              1322,
+              848
+            ],
+            "sha256": "1aef3beba602b5040c54f7e99b6cd42d3a380c65f7bf94d8fdfe010c995e2af2",
+            "removedLowAlphaStrayPixels": 3908,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/right/hand1-3.webp",
+            "anchor": [
+              114.5,
+              372
+            ],
+            "size": [
+              306,
+              377
+            ],
+            "bodyHeight": 367,
+            "source": "generated_images/exec-163aeef9-d5df-4131-8117-2e4d006987dc.png",
+            "sourceSHA256": "e00cdf4f020fd0fc5e14e3fbb243ff7708934b20a81c0f4e15754724cc1c2191",
+            "crop": [
+              1399,
+              471,
+              1705,
+              848
+            ],
+            "sha256": "274e900b101039063d9a31f23dca059194e127ee84df38ecedfac59d60d23efd",
+            "removedLowAlphaStrayPixels": 4275,
+            "borderAlphaMax": 0
+          }
+        ]
+      ],
+      "referenceBodyHeight": 368.0,
+      "rowForAnatomicalHand": [
+        1,
+        0
+      ],
+      "handNote": "0=anatomical left;1=right. Profile sheets visually inspected: source top row is anatomical right."
+    },
+    "front": {
+      "hands": [
+        [
+          {
+            "file": "assets/stone-wall-r28/front/hand0-0.webp",
+            "anchor": [
+              185.5,
+              319
+            ],
+            "size": [
+              376,
+              324
+            ],
+            "bodyHeight": 314,
+            "source": "generated_images/exec-1a502b55-8249-4aee-aa06-b4b65a66df73.png",
+            "sourceSHA256": "7da8dcd089cad38f408dd72f6b2e806231e2da1406fdb1c20b33813b7797e2dc",
+            "crop": [
+              34,
+              42,
+              410,
+              366
+            ],
+            "sha256": "f00e1a6aeedde7ec51b5062ca6297707daf55331bbf056c66e4b3884f2c70e52",
+            "removedLowAlphaStrayPixels": 40848,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/front/hand0-1.webp",
+            "anchor": [
+              185.0,
+              319
+            ],
+            "size": [
+              366,
+              324
+            ],
+            "bodyHeight": 314,
+            "source": "generated_images/exec-1a502b55-8249-4aee-aa06-b4b65a66df73.png",
+            "sourceSHA256": "7da8dcd089cad38f408dd72f6b2e806231e2da1406fdb1c20b33813b7797e2dc",
+            "crop": [
+              478,
+              42,
+              844,
+              366
+            ],
+            "sha256": "9c91c4f1cd03f65bcbf871df26eb3b1cab2abdb34c1899f123ba1958a3af94ba",
+            "removedLowAlphaStrayPixels": 39938,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/front/hand0-2.webp",
+            "anchor": [
+              184.0,
+              319
+            ],
+            "size": [
+              359,
+              324
+            ],
+            "bodyHeight": 314,
+            "source": "generated_images/exec-1a502b55-8249-4aee-aa06-b4b65a66df73.png",
+            "sourceSHA256": "7da8dcd089cad38f408dd72f6b2e806231e2da1406fdb1c20b33813b7797e2dc",
+            "crop": [
+              922,
+              42,
+              1281,
+              366
+            ],
+            "sha256": "c0ceca306eb7cc82fad4bdf6b29a15e5d66ac2e020cda4cecbbc6fa05acec395",
+            "removedLowAlphaStrayPixels": 37438,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/front/hand0-3.webp",
+            "anchor": [
+              185.0,
+              319
+            ],
+            "size": [
+              376,
+              324
+            ],
+            "bodyHeight": 314,
+            "source": "generated_images/exec-1a502b55-8249-4aee-aa06-b4b65a66df73.png",
+            "sourceSHA256": "7da8dcd089cad38f408dd72f6b2e806231e2da1406fdb1c20b33813b7797e2dc",
+            "crop": [
+              1365,
+              42,
+              1741,
+              366
+            ],
+            "sha256": "85ee4c33c818c7e11cbad807b5743b6b6fefddd5a1b9d6d175e314db1aa8b429",
+            "removedLowAlphaStrayPixels": 41177,
+            "borderAlphaMax": 0
+          }
+        ],
+        [
+          {
+            "file": "assets/stone-wall-r28/front/hand1-0.webp",
+            "anchor": [
+              184.5,
+              320
+            ],
+            "size": [
+              376,
+              325
+            ],
+            "bodyHeight": 315,
+            "source": "generated_images/exec-1a502b55-8249-4aee-aa06-b4b65a66df73.png",
+            "sourceSHA256": "7da8dcd089cad38f408dd72f6b2e806231e2da1406fdb1c20b33813b7797e2dc",
+            "crop": [
+              34,
+              485,
+              410,
+              810
+            ],
+            "sha256": "d94c2b3b4a33efaf11bd00a117b5d77ff4a35d43df58a07c6ff868569b08b1d7",
+            "removedLowAlphaStrayPixels": 41194,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/front/hand1-1.webp",
+            "anchor": [
+              177.5,
+              320
+            ],
+            "size": [
+              369,
+              325
+            ],
+            "bodyHeight": 315,
+            "source": "generated_images/exec-1a502b55-8249-4aee-aa06-b4b65a66df73.png",
+            "sourceSHA256": "7da8dcd089cad38f408dd72f6b2e806231e2da1406fdb1c20b33813b7797e2dc",
+            "crop": [
+              485,
+              485,
+              854,
+              810
+            ],
+            "sha256": "2201f80b236dcd53e84f1cdc90131744a8dd296e5a03a1cd434c4712858e835f",
+            "removedLowAlphaStrayPixels": 40981,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/front/hand1-2.webp",
+            "anchor": [
+              165.0,
+              320
+            ],
+            "size": [
+              356,
+              325
+            ],
+            "bodyHeight": 315,
+            "source": "generated_images/exec-1a502b55-8249-4aee-aa06-b4b65a66df73.png",
+            "sourceSHA256": "7da8dcd089cad38f408dd72f6b2e806231e2da1406fdb1c20b33813b7797e2dc",
+            "crop": [
+              941,
+              485,
+              1297,
+              810
+            ],
+            "sha256": "96c6f86c19a4e7fca4ffe43e5f6f8b398dc1ed3b126f6b17ea567e60bbb9e003",
+            "removedLowAlphaStrayPixels": 35108,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/front/hand1-3.webp",
+            "anchor": [
+              184.5,
+              320
+            ],
+            "size": [
+              376,
+              325
+            ],
+            "bodyHeight": 315,
+            "source": "generated_images/exec-1a502b55-8249-4aee-aa06-b4b65a66df73.png",
+            "sourceSHA256": "7da8dcd089cad38f408dd72f6b2e806231e2da1406fdb1c20b33813b7797e2dc",
+            "crop": [
+              1365,
+              485,
+              1741,
+              810
+            ],
+            "sha256": "c9b76f1a2a4c6d165eb5b8a06072e537788eff818be0fb2627ba89ad27d6c60d",
+            "removedLowAlphaStrayPixels": 41190,
+            "borderAlphaMax": 0
+          }
+        ]
+      ],
+      "referenceBodyHeight": 314.5,
+      "rowForAnatomicalHand": [
+        0,
+        1
+      ],
+      "handNote": "0=anatomical left;1=right. Source top row is left."
+    },
+    "left": {
+      "hands": [
+        [
+          {
+            "file": "assets/stone-wall-r28/left/hand0-0.webp",
+            "anchor": [
+              175.5,
+              346
+            ],
+            "size": [
+              278,
+              351
+            ],
+            "bodyHeight": 341,
+            "source": "generated_images/exec-0aa1b26f-afa8-41d5-9442-8a4f145292d0.png",
+            "sourceSHA256": "69194ea41f7b03f975e10f843a21a1a3f6b684399a986e61e69267595aa3cdd8",
+            "crop": [
+              100,
+              24,
+              378,
+              375
+            ],
+            "sha256": "5efb92f61b4d8f25aca1ccc21a45d18f774a7cefaa22c510b4fd03a3e5563b62",
+            "removedLowAlphaStrayPixels": 4351,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/left/hand0-1.webp",
+            "anchor": [
+              184.5,
+              346
+            ],
+            "size": [
+              287,
+              351
+            ],
+            "bodyHeight": 341,
+            "source": "generated_images/exec-0aa1b26f-afa8-41d5-9442-8a4f145292d0.png",
+            "sourceSHA256": "69194ea41f7b03f975e10f843a21a1a3f6b684399a986e61e69267595aa3cdd8",
+            "crop": [
+              535,
+              24,
+              822,
+              375
+            ],
+            "sha256": "6793c8de111bc2ad4c9d4b58ef69e6c5cdd9cb3bdba7794e6d6815a9db8b8ad0",
+            "removedLowAlphaStrayPixels": 4621,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/left/hand0-2.webp",
+            "anchor": [
+              213.5,
+              346
+            ],
+            "size": [
+              317,
+              351
+            ],
+            "bodyHeight": 341,
+            "source": "generated_images/exec-0aa1b26f-afa8-41d5-9442-8a4f145292d0.png",
+            "sourceSHA256": "69194ea41f7b03f975e10f843a21a1a3f6b684399a986e61e69267595aa3cdd8",
+            "crop": [
+              950,
+              24,
+              1267,
+              375
+            ],
+            "sha256": "9c2c27a463311cad240222a2d25e6fd3af40751ab2e1e23483bec723b52f21f5",
+            "removedLowAlphaStrayPixels": 6250,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/left/hand0-3.webp",
+            "anchor": [
+              179.0,
+              346
+            ],
+            "size": [
+              282,
+              351
+            ],
+            "bodyHeight": 341,
+            "source": "generated_images/exec-0aa1b26f-afa8-41d5-9442-8a4f145292d0.png",
+            "sourceSHA256": "69194ea41f7b03f975e10f843a21a1a3f6b684399a986e61e69267595aa3cdd8",
+            "crop": [
+              1428,
+              24,
+              1710,
+              375
+            ],
+            "sha256": "d1feda4b9ef590901aa7f9ffdc66f1aca17d3161159fe4d5cd35862de8daf39f",
+            "removedLowAlphaStrayPixels": 4545,
+            "borderAlphaMax": 0
+          }
+        ],
+        [
+          {
+            "file": "assets/stone-wall-r28/left/hand1-0.webp",
+            "anchor": [
+              175.0,
+              345
+            ],
+            "size": [
+              277,
+              350
+            ],
+            "bodyHeight": 340,
+            "source": "generated_images/exec-0aa1b26f-afa8-41d5-9442-8a4f145292d0.png",
+            "sourceSHA256": "69194ea41f7b03f975e10f843a21a1a3f6b684399a986e61e69267595aa3cdd8",
+            "crop": [
+              100,
+              468,
+              377,
+              818
+            ],
+            "sha256": "bfe431a340db0097eb6cd821f55851f096e8efd8c014ede7e7088710df75f8c5",
+            "removedLowAlphaStrayPixels": 4196,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/left/hand1-1.webp",
+            "anchor": [
+              173.5,
+              345
+            ],
+            "size": [
+              278,
+              350
+            ],
+            "bodyHeight": 340,
+            "source": "generated_images/exec-0aa1b26f-afa8-41d5-9442-8a4f145292d0.png",
+            "sourceSHA256": "69194ea41f7b03f975e10f843a21a1a3f6b684399a986e61e69267595aa3cdd8",
+            "crop": [
+              546,
+              468,
+              824,
+              818
+            ],
+            "sha256": "bd7851dca6b73278195b9fc26f956d3f2532911af1d3e0f83af884e542d3f329",
+            "removedLowAlphaStrayPixels": 5304,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/left/hand1-2.webp",
+            "anchor": [
+              168.0,
+              345
+            ],
+            "size": [
+              273,
+              350
+            ],
+            "bodyHeight": 340,
+            "source": "generated_images/exec-0aa1b26f-afa8-41d5-9442-8a4f145292d0.png",
+            "sourceSHA256": "69194ea41f7b03f975e10f843a21a1a3f6b684399a986e61e69267595aa3cdd8",
+            "crop": [
+              995,
+              468,
+              1268,
+              818
+            ],
+            "sha256": "ac5220cf08eb6820cc11ed004ab098548e291cde053c57121f585ff27ddad7e1",
+            "removedLowAlphaStrayPixels": 4196,
+            "borderAlphaMax": 0
+          },
+          {
+            "file": "assets/stone-wall-r28/left/hand1-3.webp",
+            "anchor": [
+              177.0,
+              345
+            ],
+            "size": [
+              281,
+              350
+            ],
+            "bodyHeight": 340,
+            "source": "generated_images/exec-0aa1b26f-afa8-41d5-9442-8a4f145292d0.png",
+            "sourceSHA256": "69194ea41f7b03f975e10f843a21a1a3f6b684399a986e61e69267595aa3cdd8",
+            "crop": [
+              1430,
+              468,
+              1711,
+              818
+            ],
+            "sha256": "8d92139066dec1847f2d864af52f33af05445a8af749afe5dbac3fb90d8fbf75",
+            "removedLowAlphaStrayPixels": 4493,
+            "borderAlphaMax": 0
+          }
+        ]
+      ],
+      "referenceBodyHeight": 340.5,
+      "rowForAnatomicalHand": [
+        1,
+        0
+      ],
+      "handNote": "0=anatomical left;1=right. Profile sheets visually inspected: source top row is anatomical right."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+<!doctype html><script>
+const send = (s) => window.webkit.messageHandlers.log.postMessage(String(s));
+(async () => {
+  const info = { secure: window.isSecureContext, caches: typeof caches, sw: 'serviceWorker' in navigator, storage: !!navigator.storage };
+  try { const c = await caches.open('t'); await c.put(new URL('x?sha=1', location.href).href, new Response(new Blob([new Uint8Array(4 << 20)]))); const r = await c.match(new URL('x?sha=1', location.href).href); info.roundTrip = r ? (await r.blob()).size : null; } catch (e) { info.err = String(e); }
+  try { info.estimate = await navigator.storage.estimate(); } catch (e) { info.estErr = String(e); }
+  send('CACHE ' + JSON.stringify(info)); send('__DONE__');
+})();
+</script>

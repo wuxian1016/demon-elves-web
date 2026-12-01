@@ -1,0 +1,68 @@
+{
+  "elf": [
+    {
+      "height": 94,
+      "footOffset": 34,
+      "centerOffset": 0
+    },
+    {
+      "height": 95,
+      "footOffset": 35,
+      "centerOffset": 0
+    },
+    {
+      "height": 94,
+      "footOffset": 34,
+      "centerOffset": -0.5
+    },
+    {
+      "height": 94,
+      "footOffset": 34,
+      "centerOffset": 0
+    }
+  ],
+  "dragon": [
+    {
+      "height": 288,
+      "footOffset": 40,
+      "centerOffset": 0
+    },
+    {
+      "height": 287,
+      "footOffset": 39,
+      "centerOffset": -0.5
+    },
+    {
+      "height": 285,
+      "footOffset": 37,
+      "centerOffset": 3.5
+    },
+    {
+      "height": 285,
+      "footOffset": 37,
+      "centerOffset": -4.5
+    }
+  ],
+  "demon2": [
+    {
+      "height": 189.69411764705885,
+      "footOffset": 64,
+      "centerOffset": -1.5
+    },
+    {
+      "height": 189.69411764705885,
+      "footOffset": 64,
+      "centerOffset": 6
+    },
+    {
+      "height": 189.69411764705885,
+      "footOffset": 68,
+      "centerOffset": -16.5
+    },
+    {
+      "height": 189.69411764705885,
+      "footOffset": 68,
+      "centerOffset": 15.5
+    }
+  ]
+}

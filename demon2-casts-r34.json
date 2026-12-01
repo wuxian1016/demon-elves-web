@@ -1,0 +1,1935 @@
+{
+  "revision": "r34-demon2-casts",
+  "worldBodyHeight": 161.24,
+  "durationMs": 800,
+  "directions": {
+    "front": {
+      "referenceBodyHeight": 377,
+      "worldFootOffset": 64,
+      "centerOffset": -1.5,
+      "resolutionScale": 1.212218649517685,
+      "skills": {
+        "roar": [
+          {
+            "direction": "front",
+            "skill": "roar",
+            "index": 0,
+            "file": "assets/demon2-casts-r34/front/roar-00.webp",
+            "source": "generated_images/exec-5dd9a3e2-ccbc-41e6-8371-1c7da9b583c3.png",
+            "sourceSHA256": "4b9ebad07d7b83fb137754d09a628df86ace06a8ceb9d87d9e8b870106c8f993",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              19,
+              11,
+              351,
+              329
+            ],
+            "size": [
+              332,
+              318
+            ],
+            "sha256": "6b9d0a0e1c8a06c50b95c831bd242f61eb78674ce1b6c28c2b673d7c141e1f96",
+            "removedLowAlphaPixels": 7969,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 191,
+            "headCenter": 166.0,
+            "bodyHeight": 310,
+            "resolutionScale": 1.212218649517685,
+            "anchor": [
+              166.0,
+              315.0
+            ]
+          },
+          {
+            "direction": "front",
+            "skill": "roar",
+            "index": 1,
+            "file": "assets/demon2-casts-r34/front/roar-01.webp",
+            "source": "generated_images/exec-5dd9a3e2-ccbc-41e6-8371-1c7da9b583c3.png",
+            "sourceSHA256": "4b9ebad07d7b83fb137754d09a628df86ace06a8ceb9d87d9e8b870106c8f993",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              396,
+              11,
+              698,
+              329
+            ],
+            "size": [
+              302,
+              318
+            ],
+            "sha256": "fa3501c4f38f006b42934cd18ea984030741b88ecf52ca953f69063f68e551ac",
+            "removedLowAlphaPixels": 7345,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 191,
+            "headCenter": 151.0,
+            "bodyHeight": 310,
+            "resolutionScale": 1.212218649517685,
+            "anchor": [
+              151.0,
+              315.0
+            ]
+          },
+          {
+            "direction": "front",
+            "skill": "roar",
+            "index": 2,
+            "file": "assets/demon2-casts-r34/front/roar-02.webp",
+            "source": "generated_images/exec-5dd9a3e2-ccbc-41e6-8371-1c7da9b583c3.png",
+            "sourceSHA256": "4b9ebad07d7b83fb137754d09a628df86ace06a8ceb9d87d9e8b870106c8f993",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              765,
+              11,
+              1055,
+              329
+            ],
+            "size": [
+              290,
+              318
+            ],
+            "sha256": "8b301aba16e040f3662c020e08bb9a531b011f342cb5a2a1f4fd9ed35f3036c1",
+            "removedLowAlphaPixels": 7664,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 190,
+            "headCenter": 144.5,
+            "bodyHeight": 310,
+            "resolutionScale": 1.212218649517685,
+            "anchor": [
+              144.5,
+              315.0
+            ]
+          },
+          {
+            "direction": "front",
+            "skill": "roar",
+            "index": 3,
+            "file": "assets/demon2-casts-r34/front/roar-03.webp",
+            "source": "generated_images/exec-5dd9a3e2-ccbc-41e6-8371-1c7da9b583c3.png",
+            "sourceSHA256": "4b9ebad07d7b83fb137754d09a628df86ace06a8ceb9d87d9e8b870106c8f993",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              1127,
+              11,
+              1417,
+              329
+            ],
+            "size": [
+              290,
+              318
+            ],
+            "sha256": "d643df8b29490582337f59e2f794483350ea2a83b94ec942d0dd3eb5a0f4baf7",
+            "removedLowAlphaPixels": 7207,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 190,
+            "headCenter": 144.5,
+            "bodyHeight": 310,
+            "resolutionScale": 1.212218649517685,
+            "anchor": [
+              144.5,
+              315.0
+            ]
+          }
+        ],
+        "summonHound": [
+          {
+            "direction": "front",
+            "skill": "summonHound",
+            "index": 0,
+            "file": "assets/demon2-casts-r34/front/summonHound-00.webp",
+            "source": "generated_images/exec-5dd9a3e2-ccbc-41e6-8371-1c7da9b583c3.png",
+            "sourceSHA256": "4b9ebad07d7b83fb137754d09a628df86ace06a8ceb9d87d9e8b870106c8f993",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              41,
+              372,
+              331,
+              691
+            ],
+            "size": [
+              290,
+              319
+            ],
+            "sha256": "aaf1bf4045a3e6b8e84643452f60d295c71a6e983f94efcd8942b823a14cb229",
+            "removedLowAlphaPixels": 6659,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 190,
+            "headCenter": 144.5,
+            "bodyHeight": 311,
+            "resolutionScale": 1.212218649517685,
+            "anchor": [
+              144.5,
+              315.0
+            ]
+          },
+          {
+            "direction": "front",
+            "skill": "summonHound",
+            "index": 1,
+            "file": "assets/demon2-casts-r34/front/summonHound-01.webp",
+            "source": "generated_images/exec-5dd9a3e2-ccbc-41e6-8371-1c7da9b583c3.png",
+            "sourceSHA256": "4b9ebad07d7b83fb137754d09a628df86ace06a8ceb9d87d9e8b870106c8f993",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              404,
+              372,
+              693,
+              691
+            ],
+            "size": [
+              289,
+              319
+            ],
+            "sha256": "3801547dd8a6f985dd4ef69d4d69b9f59e28386a306194c3cba824270ad91221",
+            "removedLowAlphaPixels": 5893,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 190,
+            "headCenter": 143.5,
+            "bodyHeight": 311,
+            "resolutionScale": 1.212218649517685,
+            "anchor": [
+              143.5,
+              315.0
+            ]
+          },
+          {
+            "direction": "front",
+            "skill": "summonHound",
+            "index": 2,
+            "file": "assets/demon2-casts-r34/front/summonHound-02.webp",
+            "source": "generated_images/exec-5dd9a3e2-ccbc-41e6-8371-1c7da9b583c3.png",
+            "sourceSHA256": "4b9ebad07d7b83fb137754d09a628df86ace06a8ceb9d87d9e8b870106c8f993",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              766,
+              372,
+              1054,
+              691
+            ],
+            "size": [
+              288,
+              319
+            ],
+            "sha256": "769c965697f3f254f300d7a3ce860dbe6c42f49ea69853c566a6fa4da0d82489",
+            "removedLowAlphaPixels": 5680,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 189,
+            "headCenter": 144.0,
+            "bodyHeight": 311,
+            "resolutionScale": 1.212218649517685,
+            "anchor": [
+              144.0,
+              315.0
+            ]
+          },
+          {
+            "direction": "front",
+            "skill": "summonHound",
+            "index": 3,
+            "file": "assets/demon2-casts-r34/front/summonHound-03.webp",
+            "source": "generated_images/exec-5dd9a3e2-ccbc-41e6-8371-1c7da9b583c3.png",
+            "sourceSHA256": "4b9ebad07d7b83fb137754d09a628df86ace06a8ceb9d87d9e8b870106c8f993",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              1128,
+              373,
+              1417,
+              691
+            ],
+            "size": [
+              289,
+              318
+            ],
+            "sha256": "f520c1dde2a3ff00f69a0c4e9dbf8d000ef54cc60528a6614e47a2e5bb3283f8",
+            "removedLowAlphaPixels": 6491,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 190,
+            "headCenter": 143.5,
+            "bodyHeight": 310,
+            "resolutionScale": 1.212218649517685,
+            "anchor": [
+              143.5,
+              315.0
+            ]
+          }
+        ],
+        "useUltimate": [
+          {
+            "direction": "front",
+            "skill": "useUltimate",
+            "index": 0,
+            "file": "assets/demon2-casts-r34/front/useUltimate-00.webp",
+            "source": "generated_images/exec-5dd9a3e2-ccbc-41e6-8371-1c7da9b583c3.png",
+            "sourceSHA256": "4b9ebad07d7b83fb137754d09a628df86ace06a8ceb9d87d9e8b870106c8f993",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              38,
+              735,
+              332,
+              1054
+            ],
+            "size": [
+              294,
+              319
+            ],
+            "sha256": "139f881e8c251fcfb42f610282ede6422e19770fe7d1dc92a5c93495c99bb45f",
+            "removedLowAlphaPixels": 7413,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 190,
+            "headCenter": 147.5,
+            "bodyHeight": 311,
+            "resolutionScale": 1.212218649517685,
+            "anchor": [
+              147.5,
+              315.0
+            ]
+          },
+          {
+            "direction": "front",
+            "skill": "useUltimate",
+            "index": 1,
+            "file": "assets/demon2-casts-r34/front/useUltimate-01.webp",
+            "source": "generated_images/exec-5dd9a3e2-ccbc-41e6-8371-1c7da9b583c3.png",
+            "sourceSHA256": "4b9ebad07d7b83fb137754d09a628df86ace06a8ceb9d87d9e8b870106c8f993",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              403,
+              735,
+              693,
+              1054
+            ],
+            "size": [
+              290,
+              319
+            ],
+            "sha256": "5624e4ef8e247aa893ada5cfb231360b008e156c601dd0a0c33a08a957b2e41d",
+            "removedLowAlphaPixels": 8434,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 190,
+            "headCenter": 144.5,
+            "bodyHeight": 311,
+            "resolutionScale": 1.212218649517685,
+            "anchor": [
+              144.5,
+              315.0
+            ]
+          },
+          {
+            "direction": "front",
+            "skill": "useUltimate",
+            "index": 2,
+            "file": "assets/demon2-casts-r34/front/useUltimate-02.webp",
+            "source": "generated_images/exec-5dd9a3e2-ccbc-41e6-8371-1c7da9b583c3.png",
+            "sourceSHA256": "4b9ebad07d7b83fb137754d09a628df86ace06a8ceb9d87d9e8b870106c8f993",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              766,
+              735,
+              1055,
+              1054
+            ],
+            "size": [
+              289,
+              319
+            ],
+            "sha256": "3b03cb16b692f05296598cb2ffe39ba09df0e72f5bd7f76155a8da1492678106",
+            "removedLowAlphaPixels": 8350,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 189,
+            "headCenter": 144.0,
+            "bodyHeight": 311,
+            "resolutionScale": 1.212218649517685,
+            "anchor": [
+              144.0,
+              315.0
+            ]
+          },
+          {
+            "direction": "front",
+            "skill": "useUltimate",
+            "index": 3,
+            "file": "assets/demon2-casts-r34/front/useUltimate-03.webp",
+            "source": "generated_images/exec-5dd9a3e2-ccbc-41e6-8371-1c7da9b583c3.png",
+            "sourceSHA256": "4b9ebad07d7b83fb137754d09a628df86ace06a8ceb9d87d9e8b870106c8f993",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              1128,
+              735,
+              1417,
+              1054
+            ],
+            "size": [
+              289,
+              319
+            ],
+            "sha256": "c935448ddc33c69ec144d64adc2a8233974772db05a56ad194f84b291ec0b247",
+            "removedLowAlphaPixels": 8332,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 190,
+            "headCenter": 143.5,
+            "bodyHeight": 311,
+            "resolutionScale": 1.212218649517685,
+            "anchor": [
+              143.5,
+              315.0
+            ]
+          }
+        ]
+      }
+    },
+    "back": {
+      "referenceBodyHeight": 403,
+      "worldFootOffset": 64,
+      "centerOffset": 6,
+      "resolutionScale": 1.3993055555555556,
+      "skills": {
+        "roar": [
+          {
+            "direction": "back",
+            "skill": "roar",
+            "index": 0,
+            "file": "assets/demon2-casts-r34/back/roar-00.webp",
+            "source": "generated_images/exec-df7cc3d4-7733-474b-a044-24cc32df5c19.png",
+            "sourceSHA256": "dd27cc136e6ec7e4deff750bb1fbb4d9e877a582a2027721b48e1d518d3c9314",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              10,
+              15,
+              353,
+              313
+            ],
+            "size": [
+              343,
+              298
+            ],
+            "sha256": "ece91c44578839d78de947c86b6198ace68e8d2009affa16f6d71913ac21a1df",
+            "removedLowAlphaPixels": 4962,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 184,
+            "headCenter": 170.5,
+            "bodyHeight": 290,
+            "resolutionScale": 1.3993055555555556,
+            "anchor": [
+              170.5,
+              292.0
+            ]
+          },
+          {
+            "direction": "back",
+            "skill": "roar",
+            "index": 1,
+            "file": "assets/demon2-casts-r34/back/roar-01.webp",
+            "source": "generated_images/exec-df7cc3d4-7733-474b-a044-24cc32df5c19.png",
+            "sourceSHA256": "dd27cc136e6ec7e4deff750bb1fbb4d9e877a582a2027721b48e1d518d3c9314",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              394,
+              15,
+              699,
+              312
+            ],
+            "size": [
+              305,
+              297
+            ],
+            "sha256": "68c37666b7069ca504e135f0aa0d3260dd6b5216e910ed3a8a285f6f5047134f",
+            "removedLowAlphaPixels": 4424,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 183,
+            "headCenter": 149.0,
+            "bodyHeight": 289,
+            "resolutionScale": 1.3993055555555556,
+            "anchor": [
+              149.0,
+              292.0
+            ]
+          },
+          {
+            "direction": "back",
+            "skill": "roar",
+            "index": 2,
+            "file": "assets/demon2-casts-r34/back/roar-02.webp",
+            "source": "generated_images/exec-df7cc3d4-7733-474b-a044-24cc32df5c19.png",
+            "sourceSHA256": "dd27cc136e6ec7e4deff750bb1fbb4d9e877a582a2027721b48e1d518d3c9314",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              771,
+              15,
+              1042,
+              312
+            ],
+            "size": [
+              271,
+              297
+            ],
+            "sha256": "2edbc813f83f640628fee309c67c6cbeeecedcd47f9dc23bed50d9f92ba69715",
+            "removedLowAlphaPixels": 4107,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 183,
+            "headCenter": 134.0,
+            "bodyHeight": 289,
+            "resolutionScale": 1.3993055555555556,
+            "anchor": [
+              134.0,
+              292.0
+            ]
+          },
+          {
+            "direction": "back",
+            "skill": "roar",
+            "index": 3,
+            "file": "assets/demon2-casts-r34/back/roar-03.webp",
+            "source": "generated_images/exec-df7cc3d4-7733-474b-a044-24cc32df5c19.png",
+            "sourceSHA256": "dd27cc136e6ec7e4deff750bb1fbb4d9e877a582a2027721b48e1d518d3c9314",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              1138,
+              15,
+              1397,
+              312
+            ],
+            "size": [
+              259,
+              297
+            ],
+            "sha256": "6f1287231da287644fe143ecc11fad51acdd505364c9a01f683e1b9cea57b8d0",
+            "removedLowAlphaPixels": 3903,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 183,
+            "headCenter": 129.0,
+            "bodyHeight": 289,
+            "resolutionScale": 1.3993055555555556,
+            "anchor": [
+              129.0,
+              292.0
+            ]
+          }
+        ],
+        "summonHound": [
+          {
+            "direction": "back",
+            "skill": "summonHound",
+            "index": 0,
+            "file": "assets/demon2-casts-r34/back/summonHound-00.webp",
+            "source": "generated_images/exec-df7cc3d4-7733-474b-a044-24cc32df5c19.png",
+            "sourceSHA256": "dd27cc136e6ec7e4deff750bb1fbb4d9e877a582a2027721b48e1d518d3c9314",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              46,
+              378,
+              325,
+              674
+            ],
+            "size": [
+              279,
+              296
+            ],
+            "sha256": "26cb4801c42b6c724e6df910b6cebbd938e5bbd049a77c5592f58c144a0dd05c",
+            "removedLowAlphaPixels": 3809,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 183,
+            "headCenter": 135.0,
+            "bodyHeight": 288,
+            "resolutionScale": 1.3993055555555556,
+            "anchor": [
+              135.0,
+              292.0
+            ]
+          },
+          {
+            "direction": "back",
+            "skill": "summonHound",
+            "index": 1,
+            "file": "assets/demon2-casts-r34/back/summonHound-01.webp",
+            "source": "generated_images/exec-df7cc3d4-7733-474b-a044-24cc32df5c19.png",
+            "sourceSHA256": "dd27cc136e6ec7e4deff750bb1fbb4d9e877a582a2027721b48e1d518d3c9314",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              409,
+              378,
+              686,
+              675
+            ],
+            "size": [
+              277,
+              297
+            ],
+            "sha256": "f6e19cef262088478732a769184d63bb8922a96f14e8b9b513751f6513377912",
+            "removedLowAlphaPixels": 4618,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 183,
+            "headCenter": 134.0,
+            "bodyHeight": 289,
+            "resolutionScale": 1.3993055555555556,
+            "anchor": [
+              134.0,
+              292.0
+            ]
+          },
+          {
+            "direction": "back",
+            "skill": "summonHound",
+            "index": 2,
+            "file": "assets/demon2-casts-r34/back/summonHound-02.webp",
+            "source": "generated_images/exec-df7cc3d4-7733-474b-a044-24cc32df5c19.png",
+            "sourceSHA256": "dd27cc136e6ec7e4deff750bb1fbb4d9e877a582a2027721b48e1d518d3c9314",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              773,
+              378,
+              1048,
+              674
+            ],
+            "size": [
+              275,
+              296
+            ],
+            "sha256": "3de1efcd20c22749d4d5c8f8f53376ec1d9a84029cab093c250adf9fe43a1df6",
+            "removedLowAlphaPixels": 3780,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 183,
+            "headCenter": 132.0,
+            "bodyHeight": 288,
+            "resolutionScale": 1.3993055555555556,
+            "anchor": [
+              132.0,
+              292.0
+            ]
+          },
+          {
+            "direction": "back",
+            "skill": "summonHound",
+            "index": 3,
+            "file": "assets/demon2-casts-r34/back/summonHound-03.webp",
+            "source": "generated_images/exec-df7cc3d4-7733-474b-a044-24cc32df5c19.png",
+            "sourceSHA256": "dd27cc136e6ec7e4deff750bb1fbb4d9e877a582a2027721b48e1d518d3c9314",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              1135,
+              378,
+              1401,
+              674
+            ],
+            "size": [
+              266,
+              296
+            ],
+            "sha256": "475906dce858b23d232c5059b589e733457cc37dac1b5f9a79bffb1e6f461f3f",
+            "removedLowAlphaPixels": 4501,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 183,
+            "headCenter": 132.0,
+            "bodyHeight": 288,
+            "resolutionScale": 1.3993055555555556,
+            "anchor": [
+              132.0,
+              292.0
+            ]
+          }
+        ],
+        "useUltimate": [
+          {
+            "direction": "back",
+            "skill": "useUltimate",
+            "index": 0,
+            "file": "assets/demon2-casts-r34/back/useUltimate-00.webp",
+            "source": "generated_images/exec-df7cc3d4-7733-474b-a044-24cc32df5c19.png",
+            "sourceSHA256": "dd27cc136e6ec7e4deff750bb1fbb4d9e877a582a2027721b48e1d518d3c9314",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              29,
+              741,
+              332,
+              1036
+            ],
+            "size": [
+              303,
+              295
+            ],
+            "sha256": "126a80829dea66987921baa502e3a2a43f99f2bb14740cbddc145b8d65e894bb",
+            "removedLowAlphaPixels": 5274,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 184,
+            "headCenter": 151.5,
+            "bodyHeight": 287,
+            "resolutionScale": 1.3993055555555556,
+            "anchor": [
+              151.5,
+              292.0
+            ]
+          },
+          {
+            "direction": "back",
+            "skill": "useUltimate",
+            "index": 1,
+            "file": "assets/demon2-casts-r34/back/useUltimate-01.webp",
+            "source": "generated_images/exec-df7cc3d4-7733-474b-a044-24cc32df5c19.png",
+            "sourceSHA256": "dd27cc136e6ec7e4deff750bb1fbb4d9e877a582a2027721b48e1d518d3c9314",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              396,
+              741,
+              690,
+              1037
+            ],
+            "size": [
+              294,
+              296
+            ],
+            "sha256": "7ba3fb046c565c568f97aa745240a52832a7b7d53ee95eb9c6c2c1f488f0b8d4",
+            "removedLowAlphaPixels": 4573,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 183,
+            "headCenter": 147.0,
+            "bodyHeight": 288,
+            "resolutionScale": 1.3993055555555556,
+            "anchor": [
+              147.0,
+              292.0
+            ]
+          },
+          {
+            "direction": "back",
+            "skill": "useUltimate",
+            "index": 2,
+            "file": "assets/demon2-casts-r34/back/useUltimate-02.webp",
+            "source": "generated_images/exec-df7cc3d4-7733-474b-a044-24cc32df5c19.png",
+            "sourceSHA256": "dd27cc136e6ec7e4deff750bb1fbb4d9e877a582a2027721b48e1d518d3c9314",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              764,
+              741,
+              1046,
+              1037
+            ],
+            "size": [
+              282,
+              296
+            ],
+            "sha256": "733ce3271fd2ef5c672cf132aed45c974be08bf40daf62da7523f324bf3e12b8",
+            "removedLowAlphaPixels": 4599,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 183,
+            "headCenter": 141.0,
+            "bodyHeight": 288,
+            "resolutionScale": 1.3993055555555556,
+            "anchor": [
+              141.0,
+              292.0
+            ]
+          },
+          {
+            "direction": "back",
+            "skill": "useUltimate",
+            "index": 3,
+            "file": "assets/demon2-casts-r34/back/useUltimate-03.webp",
+            "source": "generated_images/exec-df7cc3d4-7733-474b-a044-24cc32df5c19.png",
+            "sourceSHA256": "dd27cc136e6ec7e4deff750bb1fbb4d9e877a582a2027721b48e1d518d3c9314",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              1133,
+              741,
+              1401,
+              1037
+            ],
+            "size": [
+              268,
+              296
+            ],
+            "sha256": "3e2f0d952071ea9caf2b203fa520f8b8c0fe3e65e7bcca180370767ed027d61b",
+            "removedLowAlphaPixels": 4818,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 183,
+            "headCenter": 134.0,
+            "bodyHeight": 288,
+            "resolutionScale": 1.3993055555555556,
+            "anchor": [
+              134.0,
+              292.0
+            ]
+          }
+        ]
+      }
+    },
+    "left": {
+      "referenceBodyHeight": 416,
+      "worldFootOffset": 68,
+      "centerOffset": -16.5,
+      "resolutionScale": 1.3164556962025316,
+      "skills": {
+        "roar": [
+          {
+            "direction": "left",
+            "skill": "roar",
+            "index": 0,
+            "file": "assets/demon2-casts-r34/left/roar-00.webp",
+            "source": "generated_images/exec-787a9465-ab6b-44bd-8b34-d91c330ebd6a.png",
+            "sourceSHA256": "a7b7b869a6d23671a06539a65a89bea1d65c9d30e525f0bb426586f84cf7a125",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              101,
+              9,
+              310,
+              333
+            ],
+            "size": [
+              209,
+              324
+            ],
+            "sha256": "36df97d7ab90f014bea27868afce284d20e3bfd17aec8eedeed6a21dc1353cad",
+            "removedLowAlphaPixels": 3059,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 146,
+            "headCenter": 95.5,
+            "bodyHeight": 316,
+            "resolutionScale": 1.3164556962025316,
+            "anchor": [
+              95.5,
+              320.0
+            ]
+          },
+          {
+            "direction": "left",
+            "skill": "roar",
+            "index": 1,
+            "file": "assets/demon2-casts-r34/left/roar-01.webp",
+            "source": "generated_images/exec-787a9465-ab6b-44bd-8b34-d91c330ebd6a.png",
+            "sourceSHA256": "a7b7b869a6d23671a06539a65a89bea1d65c9d30e525f0bb426586f84cf7a125",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              476,
+              8,
+              671,
+              333
+            ],
+            "size": [
+              195,
+              325
+            ],
+            "sha256": "28fe9e4a67ea023c0667d906115eb6788886b0a16d123d2016284d5289a146cf",
+            "removedLowAlphaPixels": 2405,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 145,
+            "headCenter": 83.0,
+            "bodyHeight": 317,
+            "resolutionScale": 1.3164556962025316,
+            "anchor": [
+              83.0,
+              320.0
+            ]
+          },
+          {
+            "direction": "left",
+            "skill": "roar",
+            "index": 2,
+            "file": "assets/demon2-casts-r34/left/roar-02.webp",
+            "source": "generated_images/exec-787a9465-ab6b-44bd-8b34-d91c330ebd6a.png",
+            "sourceSHA256": "a7b7b869a6d23671a06539a65a89bea1d65c9d30e525f0bb426586f84cf7a125",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              839,
+              9,
+              1033,
+              333
+            ],
+            "size": [
+              194,
+              324
+            ],
+            "sha256": "2b156cc5c02fa640c3c5e1127c07098bb1bc74354f415c5141e73ea04b7bc44f",
+            "removedLowAlphaPixels": 2369,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 145,
+            "headCenter": 82.0,
+            "bodyHeight": 316,
+            "resolutionScale": 1.3164556962025316,
+            "anchor": [
+              82.0,
+              320.0
+            ]
+          },
+          {
+            "direction": "left",
+            "skill": "roar",
+            "index": 3,
+            "file": "assets/demon2-casts-r34/left/roar-03.webp",
+            "source": "generated_images/exec-787a9465-ab6b-44bd-8b34-d91c330ebd6a.png",
+            "sourceSHA256": "a7b7b869a6d23671a06539a65a89bea1d65c9d30e525f0bb426586f84cf7a125",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              1201,
+              8,
+              1395,
+              333
+            ],
+            "size": [
+              194,
+              325
+            ],
+            "sha256": "bdca9a7141084f69f8913a6d5970c4695d98c3551479c9e27bb574436475687f",
+            "removedLowAlphaPixels": 2377,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 144,
+            "headCenter": 81.5,
+            "bodyHeight": 317,
+            "resolutionScale": 1.3164556962025316,
+            "anchor": [
+              81.5,
+              320.0
+            ]
+          }
+        ],
+        "summonHound": [
+          {
+            "direction": "left",
+            "skill": "summonHound",
+            "index": 0,
+            "file": "assets/demon2-casts-r34/left/summonHound-00.webp",
+            "source": "generated_images/exec-787a9465-ab6b-44bd-8b34-d91c330ebd6a.png",
+            "sourceSHA256": "a7b7b869a6d23671a06539a65a89bea1d65c9d30e525f0bb426586f84cf7a125",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              53,
+              371,
+              309,
+              695
+            ],
+            "size": [
+              256,
+              324
+            ],
+            "sha256": "eaa22474836aa82cc222485277492a2fbb781bb7c9816ec941dfd5e5a11d9088",
+            "removedLowAlphaPixels": 2992,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 145,
+            "headCenter": 144.0,
+            "bodyHeight": 316,
+            "resolutionScale": 1.3164556962025316,
+            "anchor": [
+              144.0,
+              320.0
+            ]
+          },
+          {
+            "direction": "left",
+            "skill": "summonHound",
+            "index": 1,
+            "file": "assets/demon2-casts-r34/left/summonHound-01.webp",
+            "source": "generated_images/exec-787a9465-ab6b-44bd-8b34-d91c330ebd6a.png",
+            "sourceSHA256": "a7b7b869a6d23671a06539a65a89bea1d65c9d30e525f0bb426586f84cf7a125",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              414,
+              371,
+              671,
+              695
+            ],
+            "size": [
+              257,
+              324
+            ],
+            "sha256": "0e9128791dceb7c701b3d945a84fcc6fb52ecbb7108b2dea38ea1f2016e78211",
+            "removedLowAlphaPixels": 3271,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 145,
+            "headCenter": 145.0,
+            "bodyHeight": 316,
+            "resolutionScale": 1.3164556962025316,
+            "anchor": [
+              145.0,
+              320.0
+            ]
+          },
+          {
+            "direction": "left",
+            "skill": "summonHound",
+            "index": 2,
+            "file": "assets/demon2-casts-r34/left/summonHound-02.webp",
+            "source": "generated_images/exec-787a9465-ab6b-44bd-8b34-d91c330ebd6a.png",
+            "sourceSHA256": "a7b7b869a6d23671a06539a65a89bea1d65c9d30e525f0bb426586f84cf7a125",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              789,
+              371,
+              1033,
+              695
+            ],
+            "size": [
+              244,
+              324
+            ],
+            "sha256": "59bf164ff29db0a1a42436fe33f880f1bcc40104a9463ce0fe741714c31197ff",
+            "removedLowAlphaPixels": 2973,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 145,
+            "headCenter": 132.0,
+            "bodyHeight": 316,
+            "resolutionScale": 1.3164556962025316,
+            "anchor": [
+              132.0,
+              320.0
+            ]
+          },
+          {
+            "direction": "left",
+            "skill": "summonHound",
+            "index": 3,
+            "file": "assets/demon2-casts-r34/left/summonHound-03.webp",
+            "source": "generated_images/exec-787a9465-ab6b-44bd-8b34-d91c330ebd6a.png",
+            "sourceSHA256": "a7b7b869a6d23671a06539a65a89bea1d65c9d30e525f0bb426586f84cf7a125",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              1201,
+              371,
+              1395,
+              695
+            ],
+            "size": [
+              194,
+              324
+            ],
+            "sha256": "b6ac097208e18e2a2e20e51e16facb361ec0af02cc70fca4e9de5cadaf0017e3",
+            "removedLowAlphaPixels": 2370,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 144,
+            "headCenter": 81.5,
+            "bodyHeight": 316,
+            "resolutionScale": 1.3164556962025316,
+            "anchor": [
+              81.5,
+              320.0
+            ]
+          }
+        ],
+        "useUltimate": [
+          {
+            "direction": "left",
+            "skill": "useUltimate",
+            "index": 0,
+            "file": "assets/demon2-casts-r34/left/useUltimate-00.webp",
+            "source": "generated_images/exec-787a9465-ab6b-44bd-8b34-d91c330ebd6a.png",
+            "sourceSHA256": "a7b7b869a6d23671a06539a65a89bea1d65c9d30e525f0bb426586f84cf7a125",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              34,
+              734,
+              309,
+              1057
+            ],
+            "size": [
+              275,
+              323
+            ],
+            "sha256": "c012bdb9a116ce8ca8b797250255db1e02bddd55851b0c36fe06f6a7d0f87d39",
+            "removedLowAlphaPixels": 3373,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 145,
+            "headCenter": 163.0,
+            "bodyHeight": 315,
+            "resolutionScale": 1.3164556962025316,
+            "anchor": [
+              163.0,
+              320.0
+            ]
+          },
+          {
+            "direction": "left",
+            "skill": "useUltimate",
+            "index": 1,
+            "file": "assets/demon2-casts-r34/left/useUltimate-01.webp",
+            "source": "generated_images/exec-787a9465-ab6b-44bd-8b34-d91c330ebd6a.png",
+            "sourceSHA256": "a7b7b869a6d23671a06539a65a89bea1d65c9d30e525f0bb426586f84cf7a125",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              393,
+              734,
+              671,
+              1058
+            ],
+            "size": [
+              278,
+              324
+            ],
+            "sha256": "1659e196f1028213e47bd3eb21906c94533ad7d878b9d6003f0da8e2d64b48b9",
+            "removedLowAlphaPixels": 3455,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 146,
+            "headCenter": 165.5,
+            "bodyHeight": 316,
+            "resolutionScale": 1.3164556962025316,
+            "anchor": [
+              165.5,
+              320.0
+            ]
+          },
+          {
+            "direction": "left",
+            "skill": "useUltimate",
+            "index": 2,
+            "file": "assets/demon2-casts-r34/left/useUltimate-02.webp",
+            "source": "generated_images/exec-787a9465-ab6b-44bd-8b34-d91c330ebd6a.png",
+            "sourceSHA256": "a7b7b869a6d23671a06539a65a89bea1d65c9d30e525f0bb426586f84cf7a125",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              789,
+              734,
+              1033,
+              1057
+            ],
+            "size": [
+              244,
+              323
+            ],
+            "sha256": "b84914e899fdf2a3dfe89d9c6cdd6cd20d284e0700b033a30132b3a62ff38c78",
+            "removedLowAlphaPixels": 3427,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 146,
+            "headCenter": 131.5,
+            "bodyHeight": 315,
+            "resolutionScale": 1.3164556962025316,
+            "anchor": [
+              131.5,
+              320.0
+            ]
+          },
+          {
+            "direction": "left",
+            "skill": "useUltimate",
+            "index": 3,
+            "file": "assets/demon2-casts-r34/left/useUltimate-03.webp",
+            "source": "generated_images/exec-787a9465-ab6b-44bd-8b34-d91c330ebd6a.png",
+            "sourceSHA256": "a7b7b869a6d23671a06539a65a89bea1d65c9d30e525f0bb426586f84cf7a125",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              1201,
+              734,
+              1395,
+              1058
+            ],
+            "size": [
+              194,
+              324
+            ],
+            "sha256": "f5b358ac3cef0c8f930b62d77c4c1f32e9a44986324a8a94483ac21dba468d84",
+            "removedLowAlphaPixels": 2799,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 145,
+            "headCenter": 81.0,
+            "bodyHeight": 316,
+            "resolutionScale": 1.3164556962025316,
+            "anchor": [
+              81.0,
+              320.0
+            ]
+          }
+        ]
+      }
+    },
+    "right": {
+      "referenceBodyHeight": 436,
+      "worldFootOffset": 68,
+      "centerOffset": 15.5,
+      "resolutionScale": 1.3053892215568863,
+      "skills": {
+        "roar": [
+          {
+            "direction": "right",
+            "skill": "roar",
+            "index": 0,
+            "file": "assets/demon2-casts-r34/right/roar-00.webp",
+            "source": "generated_images/exec-a6486345-a087-40fd-96fd-26c19eae7551.png",
+            "sourceSHA256": "ba8d6475e200e4d58f89d230e47e820ffd60098d8984c87a6bd9f0bd2b75a893",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              60,
+              8,
+              316,
+              350
+            ],
+            "size": [
+              256,
+              342
+            ],
+            "sha256": "736a5cce42cd424065be139a0d26f590b1950b5ab0d1d852fbfc3bf497371555",
+            "removedLowAlphaPixels": 3420,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 159,
+            "headCenter": 136.0,
+            "bodyHeight": 334,
+            "resolutionScale": 1.3053892215568863,
+            "anchor": [
+              136.0,
+              338.0
+            ]
+          },
+          {
+            "direction": "right",
+            "skill": "roar",
+            "index": 1,
+            "file": "assets/demon2-casts-r34/right/roar-01.webp",
+            "source": "generated_images/exec-a6486345-a087-40fd-96fd-26c19eae7551.png",
+            "sourceSHA256": "ba8d6475e200e4d58f89d230e47e820ffd60098d8984c87a6bd9f0bd2b75a893",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              424,
+              9,
+              666,
+              350
+            ],
+            "size": [
+              242,
+              341
+            ],
+            "sha256": "7b7af1e578d65c1a0ade7aca5ae5e31b6f2948c98bfcdbaff36f3ad5887e50f2",
+            "removedLowAlphaPixels": 3066,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 153,
+            "headCenter": 133.0,
+            "bodyHeight": 333,
+            "resolutionScale": 1.3053892215568863,
+            "anchor": [
+              133.0,
+              338.0
+            ]
+          },
+          {
+            "direction": "right",
+            "skill": "roar",
+            "index": 2,
+            "file": "assets/demon2-casts-r34/right/roar-02.webp",
+            "source": "generated_images/exec-a6486345-a087-40fd-96fd-26c19eae7551.png",
+            "sourceSHA256": "ba8d6475e200e4d58f89d230e47e820ffd60098d8984c87a6bd9f0bd2b75a893",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              786,
+              9,
+              1006,
+              350
+            ],
+            "size": [
+              220,
+              341
+            ],
+            "sha256": "163a241d171ae663c91ab316e450f5a3ed3f130f48d98835005d35a7bf29696b",
+            "removedLowAlphaPixels": 2597,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 152,
+            "headCenter": 132.5,
+            "bodyHeight": 333,
+            "resolutionScale": 1.3053892215568863,
+            "anchor": [
+              132.5,
+              338.0
+            ]
+          },
+          {
+            "direction": "right",
+            "skill": "roar",
+            "index": 3,
+            "file": "assets/demon2-casts-r34/right/roar-03.webp",
+            "source": "generated_images/exec-a6486345-a087-40fd-96fd-26c19eae7551.png",
+            "sourceSHA256": "ba8d6475e200e4d58f89d230e47e820ffd60098d8984c87a6bd9f0bd2b75a893",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              1149,
+              9,
+              1367,
+              348
+            ],
+            "size": [
+              218,
+              339
+            ],
+            "sha256": "1749effa3f140fc8161f3c98a73c224d5443f9be3fdf5b8614c9530ef120d6d9",
+            "removedLowAlphaPixels": 3071,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 146,
+            "headCenter": 129.5,
+            "bodyHeight": 331,
+            "resolutionScale": 1.3053892215568863,
+            "anchor": [
+              129.5,
+              338.0
+            ]
+          }
+        ],
+        "summonHound": [
+          {
+            "direction": "right",
+            "skill": "summonHound",
+            "index": 0,
+            "file": "assets/demon2-casts-r34/right/summonHound-00.webp",
+            "source": "generated_images/exec-a6486345-a087-40fd-96fd-26c19eae7551.png",
+            "sourceSHA256": "ba8d6475e200e4d58f89d230e47e820ffd60098d8984c87a6bd9f0bd2b75a893",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              61,
+              369,
+              330,
+              711
+            ],
+            "size": [
+              269,
+              342
+            ],
+            "sha256": "e28ecd2f16e063eb54316d0fb1cf21f6a4308535999bb12d2dd9f5f8cda15496",
+            "removedLowAlphaPixels": 3269,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 147,
+            "headCenter": 131.0,
+            "bodyHeight": 334,
+            "resolutionScale": 1.3053892215568863,
+            "anchor": [
+              131.0,
+              338.0
+            ]
+          },
+          {
+            "direction": "right",
+            "skill": "summonHound",
+            "index": 1,
+            "file": "assets/demon2-casts-r34/right/summonHound-01.webp",
+            "source": "generated_images/exec-a6486345-a087-40fd-96fd-26c19eae7551.png",
+            "sourceSHA256": "ba8d6475e200e4d58f89d230e47e820ffd60098d8984c87a6bd9f0bd2b75a893",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              424,
+              369,
+              679,
+              711
+            ],
+            "size": [
+              255,
+              342
+            ],
+            "sha256": "40fe6cd90e5debc6282bf72e2f1f9d32a63cf027bcd39d0e7d5cc83e3a417834",
+            "removedLowAlphaPixels": 3416,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 146,
+            "headCenter": 130.5,
+            "bodyHeight": 334,
+            "resolutionScale": 1.3053892215568863,
+            "anchor": [
+              130.5,
+              338.0
+            ]
+          },
+          {
+            "direction": "right",
+            "skill": "summonHound",
+            "index": 2,
+            "file": "assets/demon2-casts-r34/right/summonHound-02.webp",
+            "source": "generated_images/exec-a6486345-a087-40fd-96fd-26c19eae7551.png",
+            "sourceSHA256": "ba8d6475e200e4d58f89d230e47e820ffd60098d8984c87a6bd9f0bd2b75a893",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              786,
+              369,
+              1017,
+              711
+            ],
+            "size": [
+              231,
+              342
+            ],
+            "sha256": "b1e51d43c106ab071a0da7ad985c18bf1eb3338c34abba4e25f6b230a00cd0fe",
+            "removedLowAlphaPixels": 2529,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 147,
+            "headCenter": 130.0,
+            "bodyHeight": 334,
+            "resolutionScale": 1.3053892215568863,
+            "anchor": [
+              130.0,
+              338.0
+            ]
+          },
+          {
+            "direction": "right",
+            "skill": "summonHound",
+            "index": 3,
+            "file": "assets/demon2-casts-r34/right/summonHound-03.webp",
+            "source": "generated_images/exec-a6486345-a087-40fd-96fd-26c19eae7551.png",
+            "sourceSHA256": "ba8d6475e200e4d58f89d230e47e820ffd60098d8984c87a6bd9f0bd2b75a893",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              1149,
+              370,
+              1366,
+              711
+            ],
+            "size": [
+              217,
+              341
+            ],
+            "sha256": "bf1de27755857150870a6fcaf8fbab372d651d77f356bc59cef9bef99ccad376",
+            "removedLowAlphaPixels": 2708,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 146,
+            "headCenter": 129.5,
+            "bodyHeight": 333,
+            "resolutionScale": 1.3053892215568863,
+            "anchor": [
+              129.5,
+              338.0
+            ]
+          }
+        ],
+        "useUltimate": [
+          {
+            "direction": "right",
+            "skill": "useUltimate",
+            "index": 0,
+            "file": "assets/demon2-casts-r34/right/useUltimate-00.webp",
+            "source": "generated_images/exec-a6486345-a087-40fd-96fd-26c19eae7551.png",
+            "sourceSHA256": "ba8d6475e200e4d58f89d230e47e820ffd60098d8984c87a6bd9f0bd2b75a893",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              60,
+              732,
+              329,
+              1075
+            ],
+            "size": [
+              269,
+              343
+            ],
+            "sha256": "ce2274b328313add0e0e5b2abf8944760dbdde1d1823090719073862110c7e34",
+            "removedLowAlphaPixels": 3890,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 146,
+            "headCenter": 132.5,
+            "bodyHeight": 335,
+            "resolutionScale": 1.3053892215568863,
+            "anchor": [
+              132.5,
+              338.0
+            ]
+          },
+          {
+            "direction": "right",
+            "skill": "useUltimate",
+            "index": 1,
+            "file": "assets/demon2-casts-r34/right/useUltimate-01.webp",
+            "source": "generated_images/exec-a6486345-a087-40fd-96fd-26c19eae7551.png",
+            "sourceSHA256": "ba8d6475e200e4d58f89d230e47e820ffd60098d8984c87a6bd9f0bd2b75a893",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              423,
+              733,
+              663,
+              1075
+            ],
+            "size": [
+              240,
+              342
+            ],
+            "sha256": "783d85f20e7870b18b281bde98a7990b6f6594c9a49ab8926d2de05c73a0c59a",
+            "removedLowAlphaPixels": 3075,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 145,
+            "headCenter": 131.0,
+            "bodyHeight": 334,
+            "resolutionScale": 1.3053892215568863,
+            "anchor": [
+              131.0,
+              338.0
+            ]
+          },
+          {
+            "direction": "right",
+            "skill": "useUltimate",
+            "index": 2,
+            "file": "assets/demon2-casts-r34/right/useUltimate-02.webp",
+            "source": "generated_images/exec-a6486345-a087-40fd-96fd-26c19eae7551.png",
+            "sourceSHA256": "ba8d6475e200e4d58f89d230e47e820ffd60098d8984c87a6bd9f0bd2b75a893",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              785,
+              733,
+              1005,
+              1075
+            ],
+            "size": [
+              220,
+              342
+            ],
+            "sha256": "f149608519d60d13dd486abd14a8fecda734872a8caabb2051d2fe6ca6611c6a",
+            "removedLowAlphaPixels": 2812,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 146,
+            "headCenter": 131.5,
+            "bodyHeight": 334,
+            "resolutionScale": 1.3053892215568863,
+            "anchor": [
+              131.5,
+              338.0
+            ]
+          },
+          {
+            "direction": "right",
+            "skill": "useUltimate",
+            "index": 3,
+            "file": "assets/demon2-casts-r34/right/useUltimate-03.webp",
+            "source": "generated_images/exec-a6486345-a087-40fd-96fd-26c19eae7551.png",
+            "sourceSHA256": "ba8d6475e200e4d58f89d230e47e820ffd60098d8984c87a6bd9f0bd2b75a893",
+            "sourceSheetSize": [
+              1448,
+              1086
+            ],
+            "sourceGrid": [
+              4,
+              3
+            ],
+            "sourceCrop": [
+              1148,
+              733,
+              1366,
+              1074
+            ],
+            "size": [
+              218,
+              341
+            ],
+            "sha256": "47df11e4791b1c7f7d3839d5e59015679502dd4b7be8d36e08e0479aa70a352a",
+            "removedLowAlphaPixels": 2773,
+            "corePixelsPreserved": true,
+            "sourceGridClipped": false,
+            "headTop": 4,
+            "headWidth": 146,
+            "headCenter": 130.5,
+            "bodyHeight": 333,
+            "resolutionScale": 1.3053892215568863,
+            "anchor": [
+              130.5,
+              338.0
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

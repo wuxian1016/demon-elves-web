@@ -1,0 +1,160 @@
+{
+  "revision": "r29-tank-independent-hull-turret",
+  "worldFootOffset": 41.5,
+  "fireVisualMs": 180,
+  "walkCycleWorld": 10,
+  "directions": {
+    "front": {
+      "anchor": [
+        333.5,
+        503
+      ],
+      "bodyHeight": 422,
+      "worldBodyHeight": 84,
+      "mount": [
+        333.5,
+        316
+      ],
+      "hulls": [
+        "assets/tank-layers-r29/front/hull-0.webp",
+        "assets/tank-layers-r29/front/hull-1.webp",
+        "assets/tank-layers-r29/front/hull-2.webp",
+        "assets/tank-layers-r29/front/hull-3.webp",
+        "assets/tank-layers-r29/front/hull-4.webp",
+        "assets/tank-layers-r29/front/hull-5.webp",
+        "assets/tank-layers-r29/front/hull-6.webp"
+      ],
+      "turrets": [
+        "assets/tank-layers-r29/front/turret-0.webp",
+        "assets/tank-layers-r29/front/turret-1.webp",
+        "assets/tank-layers-r29/front/turret-2.webp",
+        "assets/tank-layers-r29/front/turret-3.webp",
+        "assets/tank-layers-r29/front/turret-4.webp",
+        "assets/tank-layers-r29/front/turret-5.webp",
+        "assets/tank-layers-r29/front/turret-6.webp"
+      ],
+      "sourceMouth": [
+        333,
+        290
+      ],
+      "sourceFireMouth": [
+        332.9970238095238,
+        288.7321428571429
+      ]
+    },
+    "back": {
+      "anchor": [
+        320.0,
+        492
+      ],
+      "bodyHeight": 409,
+      "worldBodyHeight": 87,
+      "mount": [
+        320,
+        316
+      ],
+      "hulls": [
+        "assets/tank-layers-r29/back/hull-0.webp",
+        "assets/tank-layers-r29/back/hull-1.webp",
+        "assets/tank-layers-r29/back/hull-2.webp",
+        "assets/tank-layers-r29/back/hull-3.webp",
+        "assets/tank-layers-r29/back/hull-4.webp",
+        "assets/tank-layers-r29/back/hull-5.webp",
+        "assets/tank-layers-r29/back/hull-6.webp"
+      ],
+      "turrets": [
+        "assets/tank-layers-r29/back/turret-0.webp",
+        "assets/tank-layers-r29/back/turret-1.webp",
+        "assets/tank-layers-r29/back/turret-2.webp",
+        "assets/tank-layers-r29/back/turret-3.webp",
+        "assets/tank-layers-r29/back/turret-4.webp",
+        "assets/tank-layers-r29/back/turret-5.webp",
+        "assets/tank-layers-r29/back/turret-6.webp"
+      ],
+      "sourceMouth": [
+        320,
+        126
+      ],
+      "sourceFireMouth": [
+        320.0,
+        155.81460674157307
+      ]
+    },
+    "left": {
+      "anchor": [
+        345.5,
+        499
+      ],
+      "bodyHeight": 415,
+      "worldBodyHeight": 74,
+      "mount": [
+        345.5,
+        308
+      ],
+      "hulls": [
+        "assets/tank-layers-r29/left/hull-0.webp",
+        "assets/tank-layers-r29/left/hull-1.webp",
+        "assets/tank-layers-r29/left/hull-2.webp",
+        "assets/tank-layers-r29/left/hull-3.webp",
+        "assets/tank-layers-r29/left/hull-4.webp",
+        "assets/tank-layers-r29/left/hull-5.webp",
+        "assets/tank-layers-r29/left/hull-6.webp"
+      ],
+      "turrets": [
+        "assets/tank-layers-r29/left/turret-0.webp",
+        "assets/tank-layers-r29/left/turret-1.webp",
+        "assets/tank-layers-r29/left/turret-2.webp",
+        "assets/tank-layers-r29/left/turret-3.webp",
+        "assets/tank-layers-r29/left/turret-4.webp",
+        "assets/tank-layers-r29/left/turret-5.webp",
+        "assets/tank-layers-r29/left/turret-6.webp"
+      ],
+      "sourceMouth": [
+        147,
+        246
+      ],
+      "sourceFireMouth": [
+        147.0,
+        246.0
+      ]
+    },
+    "right": {
+      "anchor": [
+        318.0,
+        505
+      ],
+      "bodyHeight": 419,
+      "worldBodyHeight": 75,
+      "mount": [
+        318,
+        308
+      ],
+      "hulls": [
+        "assets/tank-layers-r29/right/hull-0.webp",
+        "assets/tank-layers-r29/right/hull-1.webp",
+        "assets/tank-layers-r29/right/hull-2.webp",
+        "assets/tank-layers-r29/right/hull-3.webp",
+        "assets/tank-layers-r29/right/hull-4.webp",
+        "assets/tank-layers-r29/right/hull-5.webp",
+        "assets/tank-layers-r29/right/hull-6.webp"
+      ],
+      "turrets": [
+        "assets/tank-layers-r29/right/turret-0.webp",
+        "assets/tank-layers-r29/right/turret-1.webp",
+        "assets/tank-layers-r29/right/turret-2.webp",
+        "assets/tank-layers-r29/right/turret-3.webp",
+        "assets/tank-layers-r29/right/turret-4.webp",
+        "assets/tank-layers-r29/right/turret-5.webp",
+        "assets/tank-layers-r29/right/turret-6.webp"
+      ],
+      "sourceMouth": [
+        489,
+        258
+      ],
+      "sourceFireMouth": [
+        495.3879310344828,
+        248.77298850574715
+      ]
+    }
+  }
+}

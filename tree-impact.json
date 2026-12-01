@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "style": "approved amplified resource tree hit",
+  "reviewOnlyLeadHold": true,
+  "idleFrameUsedOnlyForReview": true,
+  "sourceFile": "exec-19e4358f-bfe9-44c1-a429-f40feb2b9dac.png",
+  "size": [
+    863,
+    629
+  ],
+  "frames": [
+    {
+      "file": "00.png",
+      "holdMs": 680,
+      "anchorX": 431,
+      "anchorY": 605
+    },
+    {
+      "file": "01.png",
+      "holdMs": 130,
+      "anchorX": 431,
+      "anchorY": 605
+    },
+    {
+      "file": "02.png",
+      "holdMs": 105,
+      "anchorX": 431,
+      "anchorY": 605
+    },
+    {
+      "file": "03.png",
+      "holdMs": 610,
+      "anchorX": 431,
+      "anchorY": 605
+    }
+  ]
+}

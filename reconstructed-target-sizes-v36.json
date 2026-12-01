@@ -1,0 +1,869 @@
+{
+  "source": "gallery-v36-source/dist/media/v30-approved-scale-reference.png",
+  "sourceSHA256": "040fda275e47b3573c99c10d25b8906137dce2e7a291f4669309d027635ac70a",
+  "authorization": "Latest recovery instruction permits reconstruction from approved board and seven logged values; not original target table",
+  "targets": [
+    {
+      "key": "elf",
+      "boardBounds": [
+        169,
+        371,
+        251,
+        475
+      ],
+      "boardHeight": 104,
+      "boardWidth": 82,
+      "estimatedScreenHeightAtHalfZoom": 34.667,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 69.333,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 69.333
+    },
+    {
+      "key": "woodcutter",
+      "boardBounds": [
+        484,
+        384,
+        561,
+        463
+      ],
+      "boardHeight": 79,
+      "boardWidth": 77,
+      "estimatedScreenHeightAtHalfZoom": 26.333,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 52.667,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 52.667
+    },
+    {
+      "key": "relic-elf",
+      "boardBounds": [
+        780,
+        335,
+        880,
+        476
+      ],
+      "boardHeight": 141,
+      "boardWidth": 100,
+      "estimatedScreenHeightAtHalfZoom": 47.0,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 94.0,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 94.0
+    },
+    {
+      "key": "ghost-elf",
+      "boardBounds": [
+        1102,
+        312,
+        1178,
+        405
+      ],
+      "boardHeight": 93,
+      "boardWidth": 76,
+      "estimatedScreenHeightAtHalfZoom": 31.0,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 62.0,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 62.0
+    },
+    {
+      "key": "tank",
+      "boardBounds": [
+        1383,
+        340,
+        1517,
+        485
+      ],
+      "boardHeight": 145,
+      "boardWidth": 134,
+      "estimatedScreenHeightAtHalfZoom": 48.333,
+      "knownScreenHeightAtHalfZoom": 48.59,
+      "estimatedWorldHeight": 96.667,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "known-seven-height",
+      "uncertaintyScreenPx": 1.0,
+      "apply": false,
+      "targetWorldHeight": 97.18
+    },
+    {
+      "key": "robot",
+      "boardBounds": [
+        1674,
+        350,
+        1846,
+        510
+      ],
+      "boardHeight": 160,
+      "boardWidth": 172,
+      "estimatedScreenHeightAtHalfZoom": 53.333,
+      "knownScreenHeightAtHalfZoom": 53.5,
+      "estimatedWorldHeight": 106.667,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "known-seven-height",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 107.0
+    },
+    {
+      "key": "ghost-robot",
+      "boardBounds": [
+        1982,
+        243,
+        2158,
+        450
+      ],
+      "boardHeight": 207,
+      "boardWidth": 176,
+      "estimatedScreenHeightAtHalfZoom": 69.0,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 138.0,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 138.0
+    },
+    {
+      "key": "mini",
+      "boardBounds": [
+        174,
+        756,
+        246,
+        846
+      ],
+      "boardHeight": 90,
+      "boardWidth": 72,
+      "estimatedScreenHeightAtHalfZoom": 30.0,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 60.0,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 60.0
+    },
+    {
+      "key": "hound",
+      "boardBounds": [
+        479,
+        770,
+        561,
+        846
+      ],
+      "boardHeight": 76,
+      "boardWidth": 82,
+      "estimatedScreenHeightAtHalfZoom": 25.333,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 50.667,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 50.667
+    },
+    {
+      "key": "slime",
+      "boardBounds": [
+        811,
+        778,
+        849,
+        818
+      ],
+      "boardHeight": 40,
+      "boardWidth": 38,
+      "estimatedScreenHeightAtHalfZoom": 13.333,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 26.667,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 26.667
+    },
+    {
+      "key": "ranged",
+      "boardBounds": [
+        1103,
+        730,
+        1177,
+        808
+      ],
+      "boardHeight": 78,
+      "boardWidth": 74,
+      "estimatedScreenHeightAtHalfZoom": 26.0,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 52.0,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 52.0
+    },
+    {
+      "key": "bat",
+      "boardBounds": [
+        1384,
+        697,
+        1516,
+        800
+      ],
+      "boardHeight": 103,
+      "boardWidth": 132,
+      "estimatedScreenHeightAtHalfZoom": 34.333,
+      "knownScreenHeightAtHalfZoom": 34.25,
+      "estimatedWorldHeight": 68.667,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "known-seven-height",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 68.5
+    },
+    {
+      "key": "griffin",
+      "boardBounds": [
+        1704,
+        668,
+        1816,
+        775
+      ],
+      "boardHeight": 107,
+      "boardWidth": 112,
+      "estimatedScreenHeightAtHalfZoom": 35.667,
+      "knownScreenHeightAtHalfZoom": 36.75,
+      "estimatedWorldHeight": 71.333,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "known-seven-height",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 73.5
+    },
+    {
+      "key": "mammoth",
+      "boardBounds": [
+        1990,
+        686,
+        2150,
+        829
+      ],
+      "boardHeight": 143,
+      "boardWidth": 160,
+      "estimatedScreenHeightAtHalfZoom": 47.667,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 95.333,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 95.333
+    },
+    {
+      "key": "demon-stage1",
+      "boardBounds": [
+        234,
+        1048,
+        418,
+        1228
+      ],
+      "boardHeight": 180,
+      "boardWidth": 184,
+      "estimatedScreenHeightAtHalfZoom": 60.0,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 120.0,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 120.0
+    },
+    {
+      "key": "demon-stage2",
+      "boardBounds": [
+        748,
+        1013,
+        989,
+        1254
+      ],
+      "boardHeight": 241,
+      "boardWidth": 241,
+      "estimatedScreenHeightAtHalfZoom": 80.333,
+      "knownScreenHeightAtHalfZoom": 80.62,
+      "estimatedWorldHeight": 160.667,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "known-seven-height",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 161.24
+    },
+    {
+      "key": "stone",
+      "boardBounds": [
+        1309,
+        999,
+        1513,
+        1173
+      ],
+      "boardHeight": 174,
+      "boardWidth": 204,
+      "estimatedScreenHeightAtHalfZoom": 58.0,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 116.0,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 116.0
+    },
+    {
+      "key": "dragon",
+      "boardBounds": [
+        1774,
+        948,
+        2133,
+        1238
+      ],
+      "boardHeight": 290,
+      "boardWidth": 359,
+      "estimatedScreenHeightAtHalfZoom": 96.667,
+      "knownScreenHeightAtHalfZoom": 96.83,
+      "estimatedWorldHeight": 193.333,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "known-seven-height",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 193.66
+    },
+    {
+      "key": "cannonTower",
+      "boardBounds": [
+        125,
+        1425,
+        295,
+        1567
+      ],
+      "boardHeight": 142,
+      "boardWidth": 170,
+      "estimatedScreenHeightAtHalfZoom": 47.333,
+      "knownScreenHeightAtHalfZoom": 47.5,
+      "estimatedWorldHeight": 94.667,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "known-seven-height",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 95.0
+    },
+    {
+      "key": "tower",
+      "boardBounds": [
+        459,
+        1430,
+        581,
+        1567
+      ],
+      "boardHeight": 137,
+      "boardWidth": 122,
+      "estimatedScreenHeightAtHalfZoom": 45.667,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 91.333,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 91.333
+    },
+    {
+      "key": "iceTower",
+      "boardBounds": [
+        760,
+        1430,
+        900,
+        1567
+      ],
+      "boardHeight": 137,
+      "boardWidth": 140,
+      "estimatedScreenHeightAtHalfZoom": 45.667,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 91.333,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 91.333
+    },
+    {
+      "key": "manaTower",
+      "boardBounds": [
+        1065,
+        1430,
+        1215,
+        1567
+      ],
+      "boardHeight": 137,
+      "boardWidth": 150,
+      "estimatedScreenHeightAtHalfZoom": 45.667,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 91.333,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 91.333
+    },
+    {
+      "key": "watchtower",
+      "boardBounds": [
+        1390,
+        1430,
+        1509,
+        1567
+      ],
+      "boardHeight": 137,
+      "boardWidth": 119,
+      "estimatedScreenHeightAtHalfZoom": 45.667,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 91.333,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 91.333
+    },
+    {
+      "key": "anti",
+      "boardBounds": [
+        1680,
+        1412,
+        1839,
+        1566
+      ],
+      "boardHeight": 154,
+      "boardWidth": 159,
+      "estimatedScreenHeightAtHalfZoom": 51.333,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 102.667,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 102.667
+    },
+    {
+      "key": "net",
+      "boardBounds": [
+        2000,
+        1422,
+        2141,
+        1563
+      ],
+      "boardHeight": 141,
+      "boardWidth": 141,
+      "estimatedScreenHeightAtHalfZoom": 47.0,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 94.0,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 94.0
+    },
+    {
+      "key": "house",
+      "boardBounds": [
+        102,
+        1725,
+        318,
+        1922
+      ],
+      "boardHeight": 197,
+      "boardWidth": 216,
+      "estimatedScreenHeightAtHalfZoom": 65.667,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 131.333,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 131.333
+    },
+    {
+      "key": "wall",
+      "boardBounds": [
+        440,
+        1834,
+        600,
+        1925
+      ],
+      "boardHeight": 91,
+      "boardWidth": 160,
+      "estimatedScreenHeightAtHalfZoom": 30.333,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 60.667,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 60.667
+    },
+    {
+      "key": "goldMine",
+      "boardBounds": [
+        751,
+        1794,
+        909,
+        1922
+      ],
+      "boardHeight": 128,
+      "boardWidth": 158,
+      "estimatedScreenHeightAtHalfZoom": 42.667,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 85.333,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 85.333
+    },
+    {
+      "key": "warehouse",
+      "boardBounds": [
+        1078,
+        1821,
+        1202,
+        1921
+      ],
+      "boardHeight": 100,
+      "boardWidth": 124,
+      "estimatedScreenHeightAtHalfZoom": 33.333,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 66.667,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 66.667
+    },
+    {
+      "key": "altar",
+      "boardBounds": [
+        1370,
+        1807,
+        1530,
+        1927
+      ],
+      "boardHeight": 120,
+      "boardWidth": 160,
+      "estimatedScreenHeightAtHalfZoom": 40.0,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 80.0,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 80.0
+    },
+    {
+      "key": "houseForPeasants",
+      "boardBounds": [
+        1687,
+        1799,
+        1833,
+        1924
+      ],
+      "boardHeight": 125,
+      "boardWidth": 146,
+      "estimatedScreenHeightAtHalfZoom": 41.667,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 83.333,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 83.333
+    },
+    {
+      "key": "exchange",
+      "boardBounds": [
+        2010,
+        1822,
+        2130,
+        1924
+      ],
+      "boardHeight": 102,
+      "boardWidth": 120,
+      "estimatedScreenHeightAtHalfZoom": 34.0,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 68.0,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 68.0
+    },
+    {
+      "key": "repairShop",
+      "boardBounds": [
+        256,
+        2068,
+        396,
+        2180
+      ],
+      "boardHeight": 112,
+      "boardWidth": 140,
+      "estimatedScreenHeightAtHalfZoom": 37.333,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 74.667,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 74.667
+    },
+    {
+      "key": "tankFactory",
+      "boardBounds": [
+        783,
+        2049,
+        955,
+        2179
+      ],
+      "boardHeight": 130,
+      "boardWidth": 172,
+      "estimatedScreenHeightAtHalfZoom": 43.333,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 86.667,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 86.667
+    },
+    {
+      "key": "tankLab",
+      "boardBounds": [
+        1322,
+        2033,
+        1501,
+        2179
+      ],
+      "boardHeight": 146,
+      "boardWidth": 179,
+      "estimatedScreenHeightAtHalfZoom": 48.667,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 97.333,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 97.333
+    },
+    {
+      "key": "robotFactory",
+      "boardBounds": [
+        1873,
+        2037,
+        2035,
+        2178
+      ],
+      "boardHeight": 141,
+      "boardWidth": 162,
+      "estimatedScreenHeightAtHalfZoom": 47.0,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 94.0,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 94.0
+    },
+    {
+      "key": "robotLab",
+      "boardBounds": [
+        498,
+        2458,
+        697,
+        2639
+      ],
+      "boardHeight": 181,
+      "boardWidth": 199,
+      "estimatedScreenHeightAtHalfZoom": 60.333,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 120.667,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": true,
+      "targetWorldHeight": 120.667
+    },
+    {
+      "key": "castle",
+      "boardBounds": [
+        1447,
+        2281,
+        1919,
+        2683
+      ],
+      "boardHeight": 402,
+      "boardWidth": 472,
+      "estimatedScreenHeightAtHalfZoom": 134.0,
+      "knownScreenHeightAtHalfZoom": null,
+      "estimatedWorldHeight": 268.0,
+      "method": "Approved raster design body ink bounds; excludes separate pale shadow; approximate inferred 3x board-to-screen scale",
+      "status": "reconstructed-not-original-table",
+      "uncertaintyScreenPx": 1.0,
+      "apply": false,
+      "targetWorldHeight": 268.0
+    }
+  ],
+  "buildingChanges": [
+    {
+      "key": "house",
+      "oldWorldVisibleHeight": 129.57445392491465,
+      "targetWorldVisibleHeight": 131.333,
+      "factor": 1.0135717035404554,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "houseForPeasants",
+      "oldWorldVisibleHeight": 74.78387096774193,
+      "targetWorldVisibleHeight": 83.333,
+      "factor": 1.1143178190915757,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "goldMine",
+      "oldWorldVisibleHeight": 64.6083751711547,
+      "targetWorldVisibleHeight": 85.333,
+      "factor": 1.3207730386957337,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "warehouse",
+      "oldWorldVisibleHeight": 71.63076923076923,
+      "targetWorldVisibleHeight": 66.667,
+      "factor": 0.9307033934707903,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "exchange",
+      "oldWorldVisibleHeight": 69.37748344370861,
+      "targetWorldVisibleHeight": 68.0,
+      "factor": 0.9801450935471554,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "wall",
+      "oldWorldVisibleHeight": 47.77132229580574,
+      "targetWorldVisibleHeight": 60.667,
+      "factor": 1.269946007027871,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "cannonTower",
+      "oldWorldVisibleHeight": 84.57616161616161,
+      "targetWorldVisibleHeight": 95.0,
+      "factor": 1.1232479481765285,
+      "source": "known-seven-height"
+    },
+    {
+      "key": "tower",
+      "oldWorldVisibleHeight": 73.2804134238143,
+      "targetWorldVisibleHeight": 91.333,
+      "factor": 1.24634940951792,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "iceTower",
+      "oldWorldVisibleHeight": 62.7519192973073,
+      "targetWorldVisibleHeight": 91.333,
+      "factor": 1.4554614587528498,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "manaTower",
+      "oldWorldVisibleHeight": 56.51482220286642,
+      "targetWorldVisibleHeight": 91.333,
+      "factor": 1.6160893096708284,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "watchtower",
+      "oldWorldVisibleHeight": 57.082931324767394,
+      "targetWorldVisibleHeight": 91.333,
+      "factor": 1.6000054285994951,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "anti",
+      "oldWorldVisibleHeight": 87.5376026272578,
+      "targetWorldVisibleHeight": 102.667,
+      "factor": 1.1728331244935322,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "net",
+      "oldWorldVisibleHeight": 84.81148075668625,
+      "targetWorldVisibleHeight": 94.0,
+      "factor": 1.1083405119369922,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "altar",
+      "oldWorldVisibleHeight": 62.86006046511627,
+      "targetWorldVisibleHeight": 80.0,
+      "factor": 1.2726681999358784,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "repairShop",
+      "oldWorldVisibleHeight": 69.5583870967742,
+      "targetWorldVisibleHeight": 74.667,
+      "factor": 1.0734435215715736,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "tankFactory",
+      "oldWorldVisibleHeight": 77.70688524590163,
+      "targetWorldVisibleHeight": 86.667,
+      "factor": 1.115306574517101,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "tankLab",
+      "oldWorldVisibleHeight": 84.0375,
+      "targetWorldVisibleHeight": 97.333,
+      "factor": 1.1582091328276067,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "robotFactory",
+      "oldWorldVisibleHeight": 89.77499999999999,
+      "targetWorldVisibleHeight": 94.0,
+      "factor": 1.0470620996936788,
+      "source": "reconstructed-not-original-table"
+    },
+    {
+      "key": "robotLab",
+      "oldWorldVisibleHeight": 90.22471317026532,
+      "targetWorldVisibleHeight": 120.667,
+      "factor": 1.3374051937664382,
+      "source": "reconstructed-not-original-table"
+    }
+  ],
+  "limits": [
+    "Inference of other heights from supplied approved raster board is explicitly approximate; source target JSON was not recovered.",
+    "Seven recorded heights applied exactly. Castle landmark and unconverted tank unchanged.",
+    "Visual scales only: no entity radius, coordinates, speed, damage, layout/hit-test or camera changes."
+  ]
+}

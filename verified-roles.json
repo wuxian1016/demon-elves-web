@@ -1,0 +1,698 @@
+{
+  "dragon": {
+    "views": [
+      [
+        {
+          "file": "dragon-0-0.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            182,
+            306
+          ],
+          "bodyHeight": 257,
+          "sourceCell": [
+            0,
+            0
+          ],
+          "source": "approved-role-review/v2/dragon-fb-fixed.png",
+          "sha256": "5463ed84cc84244836db78091a0009e9218ce519a3c024b8ab00d5147624ea56"
+        },
+        {
+          "file": "dragon-0-1.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            182,
+            306
+          ],
+          "bodyHeight": 257,
+          "sourceCell": [
+            0,
+            1
+          ],
+          "source": "approved-role-review/v2/dragon-fb-fixed.png",
+          "sha256": "af5c24be475240103eaf53aeb64593dd3bb7c7ffe563fd53c8e2d8c5e31f79cb"
+        },
+        {
+          "file": "dragon-0-2.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            182,
+            306
+          ],
+          "bodyHeight": 257,
+          "sourceCell": [
+            0,
+            2
+          ],
+          "source": "approved-role-review/v2/dragon-fb-fixed.png",
+          "sha256": "c67d59471b4336346af491bfe445fc625a4aa4e9eb3cf30a851a3f3724838dd8"
+        },
+        {
+          "file": "dragon-0-3.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            182,
+            306
+          ],
+          "bodyHeight": 257,
+          "sourceCell": [
+            0,
+            3
+          ],
+          "source": "approved-role-review/v2/dragon-fb-fixed.png",
+          "sha256": "e8ccbcb82691867bd0102c3b9ea8af43b92678ed0ba803cb81273da671141b57"
+        },
+        {
+          "file": "dragon-0-4.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            182,
+            306
+          ],
+          "bodyHeight": 257,
+          "sourceCell": [
+            0,
+            4
+          ],
+          "source": "approved-role-review/v2/dragon-fb-fixed.png",
+          "sha256": "cbad80315aa24198bff6417650cd903147d5391b4a9cfd695728c56ba300a5f5"
+        },
+        {
+          "file": "dragon-0-5.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            182,
+            306
+          ],
+          "bodyHeight": 257,
+          "sourceCell": [
+            0,
+            5
+          ],
+          "source": "approved-role-review/v2/dragon-fb-fixed.png",
+          "sha256": "e5f414684176808e86cb30458b8e36b26a97b39f8eeb06124984ef9b064b2e3a"
+        }
+      ],
+      [
+        {
+          "file": "dragon-1-0.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            182,
+            306
+          ],
+          "bodyHeight": 257,
+          "sourceCell": [
+            1,
+            0
+          ],
+          "source": "approved-role-review/v2/dragon-fb-fixed.png",
+          "sha256": "96ce72240142bc1ac81d2c7c3a5976201fc271fa68066b2c7164969512dce238"
+        },
+        {
+          "file": "dragon-1-1.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            182,
+            306
+          ],
+          "bodyHeight": 257,
+          "sourceCell": [
+            1,
+            1
+          ],
+          "source": "approved-role-review/v2/dragon-fb-fixed.png",
+          "sha256": "09a7e64ad0682abd013db6e2d284fbbc8bfc2ef0d692fe3657d71f10ac270b3c"
+        },
+        {
+          "file": "dragon-1-2.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            182,
+            306
+          ],
+          "bodyHeight": 257,
+          "sourceCell": [
+            1,
+            2
+          ],
+          "source": "approved-role-review/v2/dragon-fb-fixed.png",
+          "sha256": "39ca5f417e89899a8dca9f30ba0de6306434d8728144c293b3a3cb570872d9bc"
+        },
+        {
+          "file": "dragon-1-3.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            182,
+            306
+          ],
+          "bodyHeight": 257,
+          "sourceCell": [
+            1,
+            3
+          ],
+          "source": "approved-role-review/v2/dragon-fb-fixed.png",
+          "sha256": "8ef85dbb75ae30d6c3edb59328b0d5d81a9b4944b8234ce1633593fdf90e7c1b"
+        },
+        {
+          "file": "dragon-1-4.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            182,
+            306
+          ],
+          "bodyHeight": 257,
+          "sourceCell": [
+            1,
+            4
+          ],
+          "source": "approved-role-review/v2/dragon-fb-fixed.png",
+          "sha256": "c2f2ad4c0070f4348672126e6fbd9e52f508835b48fed9be1acc799a0767a126"
+        },
+        {
+          "file": "dragon-1-5.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            182,
+            306
+          ],
+          "bodyHeight": 257,
+          "sourceCell": [
+            1,
+            5
+          ],
+          "source": "approved-role-review/v2/dragon-fb-fixed.png",
+          "sha256": "c7141c71c19ac8a283daf2130399c858c54312252f75035196a4ebaa97ee8d0e"
+        }
+      ],
+      [
+        {
+          "file": "dragon-2-0.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            199,
+            301
+          ],
+          "bodyHeight": 227,
+          "sourceCell": [
+            2,
+            0
+          ],
+          "source": "approved-role-review/v2/dragon-lr-fixed.png",
+          "sha256": "a8d0e4f929c50fa11c6bad2f66cdf8d2f59a21f78bdb55d1eb95c778bd8cb6e0"
+        },
+        {
+          "file": "dragon-2-1.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            199,
+            301
+          ],
+          "bodyHeight": 227,
+          "sourceCell": [
+            2,
+            1
+          ],
+          "source": "approved-role-review/v2/dragon-lr-fixed.png",
+          "sha256": "7a56f68deeee8a2b2f5b90da2287021c75a61edbae1304043aff494e4f6736c7"
+        },
+        {
+          "file": "dragon-2-2.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            199,
+            301
+          ],
+          "bodyHeight": 227,
+          "sourceCell": [
+            2,
+            2
+          ],
+          "source": "approved-role-review/v2/dragon-lr-fixed.png",
+          "sha256": "de732df63283e651839c0d67da4ad7c13ec73d9587e91a03b1ecc596550cf79a"
+        },
+        {
+          "file": "dragon-2-3.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            229,
+            301
+          ],
+          "bodyHeight": 227,
+          "sourceCell": [
+            2,
+            3
+          ],
+          "source": "approved-role-review/v2/dragon-lr-fixed.png",
+          "sha256": "b336ba5c6534d334076295e488ad2cabcf436293a3aa5f3c7f4aedf1a0cf0fa7"
+        },
+        {
+          "file": "dragon-2-4.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            229,
+            301
+          ],
+          "bodyHeight": 227,
+          "sourceCell": [
+            2,
+            4
+          ],
+          "source": "approved-role-review/v2/dragon-lr-fixed.png",
+          "sha256": "bffed647863b26b85c883899b8ecce47296c9ad8ab77e377a9f4adcc115937bd"
+        },
+        {
+          "file": "dragon-2-5.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            199,
+            301
+          ],
+          "bodyHeight": 227,
+          "sourceCell": [
+            2,
+            5
+          ],
+          "source": "approved-role-review/v2/dragon-lr-fixed.png",
+          "sha256": "f63260db38d144e5c7ebb2abf9fc4e38c700852e384aad00fba14695fd902f58"
+        }
+      ],
+      [
+        {
+          "file": "dragon-3-0.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            164,
+            301
+          ],
+          "bodyHeight": 227,
+          "sourceCell": [
+            3,
+            0
+          ],
+          "source": "approved-role-review/v2/dragon-lr-fixed.png",
+          "sha256": "d4001e27e363ac7b6a88633b4fd651d0462265328b4adccb88831134b577eae9"
+        },
+        {
+          "file": "dragon-3-1.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            164,
+            301
+          ],
+          "bodyHeight": 227,
+          "sourceCell": [
+            3,
+            1
+          ],
+          "source": "approved-role-review/v2/dragon-lr-fixed.png",
+          "sha256": "91d1469bde5dec28777f36235bbf8f14888c19494d3e2488745d9295992c2017"
+        },
+        {
+          "file": "dragon-3-2.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            164,
+            301
+          ],
+          "bodyHeight": 227,
+          "sourceCell": [
+            3,
+            2
+          ],
+          "source": "approved-role-review/v2/dragon-lr-fixed.png",
+          "sha256": "ac975df42382ef8ea6c563d89017a10b0bf4fb8805c7bf9985355e4d98f89af2"
+        },
+        {
+          "file": "dragon-3-3.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            134,
+            301
+          ],
+          "bodyHeight": 227,
+          "sourceCell": [
+            3,
+            3
+          ],
+          "source": "approved-role-review/v2/dragon-lr-fixed.png",
+          "sha256": "84888449685f256b756e191e211306592bebdf85d6b4bce184b4f03f50add1b9"
+        },
+        {
+          "file": "dragon-3-4.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            134,
+            301
+          ],
+          "bodyHeight": 227,
+          "sourceCell": [
+            3,
+            4
+          ],
+          "source": "approved-role-review/v2/dragon-lr-fixed.png",
+          "sha256": "4d84935303f08887f4187c14bfeee59f027f1e3fcf5abe12f2e55eba07102740"
+        },
+        {
+          "file": "dragon-3-5.png",
+          "width": 362,
+          "height": 362,
+          "anchor": [
+            164,
+            301
+          ],
+          "bodyHeight": 227,
+          "sourceCell": [
+            3,
+            5
+          ],
+          "source": "approved-role-review/v2/dragon-lr-fixed.png",
+          "sha256": "6aafbe02931d45cef15cd073671951ab9ea254b1f8d73cf81262e92c098696f8"
+        }
+      ]
+    ],
+    "source": "reference-redrawn-v2; fixed independent foot midpoint; complete source cells; no body warps or mirrors"
+  },
+  "demon2": {
+    "views": [
+      [
+        {
+          "file": "demon2-0-0.png",
+          "width": 341,
+          "height": 256,
+          "anchor": [
+            191.5,
+            240
+          ],
+          "bodyHeight": 223,
+          "sourceCell": [
+            0,
+            0
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "de3d91f4ad33c60404c95edfed5b290add8bb0d8f98d6b2f13980cb2a84213ca"
+        },
+        {
+          "file": "demon2-0-1.png",
+          "width": 342,
+          "height": 256,
+          "anchor": [
+            170.5,
+            240
+          ],
+          "bodyHeight": 222,
+          "sourceCell": [
+            0,
+            1
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "b572c2ab728bf1cfe6397aa48c3b5f29d8a81fc6d15c695cdd33a725664ae017"
+        },
+        {
+          "file": "demon2-0-2.png",
+          "width": 341,
+          "height": 256,
+          "anchor": [
+            148.5,
+            240
+          ],
+          "bodyHeight": 222,
+          "sourceCell": [
+            0,
+            2
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "fcc4dcf1ed496547274a8a87a1d7bf64d087727fc1c3db5082eeec019a0fe701"
+        },
+        {
+          "file": "demon2-0-3.png",
+          "width": 341,
+          "height": 256,
+          "anchor": [
+            191.5,
+            239
+          ],
+          "bodyHeight": 220,
+          "sourceCell": [
+            0,
+            3
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "2de1a31ca4ceaed90a135b68815f5ac147766957f0afde64f5ef5bf5f947cb1b"
+        },
+        {
+          "file": "demon2-0-4.png",
+          "width": 342,
+          "height": 256,
+          "anchor": [
+            170.5,
+            239
+          ],
+          "bodyHeight": 220,
+          "sourceCell": [
+            0,
+            4
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "4a8351d44ba73f9e51dc0afa8e995d838dff7e1decf2c90b248db608b4fe9cc0"
+        },
+        {
+          "file": "demon2-0-5.png",
+          "width": 341,
+          "height": 256,
+          "anchor": [
+            149.0,
+            239
+          ],
+          "bodyHeight": 223,
+          "sourceCell": [
+            0,
+            5
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "ecd4eaef33249118e6e271f7b3343db1138b6a8261034796d1832e6d6128454b"
+        }
+      ],
+      [
+        {
+          "file": "demon2-1-0.png",
+          "width": 341,
+          "height": 256,
+          "anchor": [
+            192.0,
+            239
+          ],
+          "bodyHeight": 223,
+          "sourceCell": [
+            1,
+            0
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "e17cf268e63fc93d6a576b8f4e0ca8e8b7b01926e94565d7d3abb6a3bc9ead2a"
+        },
+        {
+          "file": "demon2-1-1.png",
+          "width": 342,
+          "height": 256,
+          "anchor": [
+            172.0,
+            239
+          ],
+          "bodyHeight": 224,
+          "sourceCell": [
+            1,
+            1
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "6bbaf50a8d82d5b5afbcb771529b9178f142e4c8095b80e343dc92436e18217c"
+        },
+        {
+          "file": "demon2-1-2.png",
+          "width": 341,
+          "height": 256,
+          "anchor": [
+            150.0,
+            239
+          ],
+          "bodyHeight": 225,
+          "sourceCell": [
+            1,
+            2
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "2be8beeac563631c67c7362f052e3ec634bd523f0c18983ac950c18c9d8d8a8d"
+        },
+        {
+          "file": "demon2-1-3.png",
+          "width": 341,
+          "height": 256,
+          "anchor": [
+            194.5,
+            238
+          ],
+          "bodyHeight": 220,
+          "sourceCell": [
+            1,
+            3
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "f4a53f1dfa6fb9bdfc85faffb4cd2c3e8bf8e809f3c5fd796e8ffff7836ceb9a"
+        },
+        {
+          "file": "demon2-1-4.png",
+          "width": 342,
+          "height": 256,
+          "anchor": [
+            174.0,
+            238
+          ],
+          "bodyHeight": 219,
+          "sourceCell": [
+            1,
+            4
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "4099657490ee81c6e996036097571677be6ecbd1846dc19b48874d166c0a42d1"
+        },
+        {
+          "file": "demon2-1-5.png",
+          "width": 341,
+          "height": 256,
+          "anchor": [
+            149.0,
+            238
+          ],
+          "bodyHeight": 222,
+          "sourceCell": [
+            1,
+            5
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "7d747f9e677c27a2c1fe73122fff72536b56981684c1b9bf153ec962f62ef4f0"
+        }
+      ],
+      [
+        {
+          "file": "demon2-2-0.png",
+          "width": 341,
+          "height": 256,
+          "anchor": [
+            189.0,
+            230
+          ],
+          "bodyHeight": 221,
+          "sourceCell": [
+            2,
+            0
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "e432292097ed5ba4eaefcc24de8f6db74c903ecbd42a8b48f45e3e5a58cb9675"
+        },
+        {
+          "file": "demon2-2-1.png",
+          "width": 342,
+          "height": 256,
+          "anchor": [
+            168.0,
+            230
+          ],
+          "bodyHeight": 220,
+          "sourceCell": [
+            2,
+            1
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "3687dba6418fb7139bd70f21f8e5f3efc23022c563059fe88b193c689e64a063"
+        },
+        {
+          "file": "demon2-2-2.png",
+          "width": 341,
+          "height": 256,
+          "anchor": [
+            145.0,
+            233
+          ],
+          "bodyHeight": 223,
+          "sourceCell": [
+            2,
+            2
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "23d633097ce6e1abd8dfb7cfcda5f0265a5146d7507d71d631682f9bc5b7afc9"
+        },
+        {
+          "file": "demon2-2-3.png",
+          "width": 341,
+          "height": 256,
+          "anchor": [
+            189.0,
+            231
+          ],
+          "bodyHeight": 219,
+          "sourceCell": [
+            2,
+            3
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "0674ee36f8f1226f011f5571312fb603fa61d54f9e111eaf84002b39a71f4a34"
+        },
+        {
+          "file": "demon2-2-4.png",
+          "width": 342,
+          "height": 256,
+          "anchor": [
+            167.5,
+            231
+          ],
+          "bodyHeight": 220,
+          "sourceCell": [
+            2,
+            4
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "ecd2bcbe2b1719e575780cc0c844c6d87bbf3fdbf857c33ea836509a5a77c9ea"
+        },
+        {
+          "file": "demon2-2-5.png",
+          "width": 341,
+          "height": 256,
+          "anchor": [
+            144.5,
+            234
+          ],
+          "bodyHeight": 224,
+          "sourceCell": [
+            2,
+            5
+          ],
+          "source": "approved-role-review/v2/demon-sheet.png",
+          "sha256": "273d861fb4b49ecc434c8d1a0711af6f5d02bace634633ffdccec7faabf2a71b"
+        }
+      ]
+    ],
+    "source": "reference-redrawn-v2; fixed independent foot midpoint; complete source cells; no body warps or mirrors"
+  }
+}

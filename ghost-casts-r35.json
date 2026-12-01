@@ -1,0 +1,603 @@
+{
+  "revision": "r35-ghost-casts",
+  "height": 138,
+  "foot": 18,
+  "directions": {
+    "front": {
+      "baseFile": "assets/roles/v7/ghostAttack/front/0.png",
+      "baseSHA256": "d549c1f025dcb25e84ab711c88f92db5fc66b8f4339b01bd08d6b2ad17fb58f2",
+      "baseAnchor": [
+        235,
+        241
+      ],
+      "referenceHeight": 216,
+      "resolutionScale": 0.5841184387617766,
+      "frames": [
+        {
+          "file": "assets/ghost-casts-r35/front/0.webp",
+          "index": 0,
+          "source": "generated_images/exec-504edc71-ca76-40f5-b670-87ccc666d624.png",
+          "sourceSHA256": "58f79bc9b1c6a5e4981b24ca36b3231953932ea0bebdefe8a3e1725aaa9696b0",
+          "sourceCrop": [
+            316,
+            7,
+            659,
+            381
+          ],
+          "bbox": [
+            3,
+            3,
+            340,
+            371
+          ],
+          "size": [
+            343,
+            374
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 5906,
+          "handlePaperPixelsRemoved": 0,
+          "chest": [
+            169.0,
+            238.0
+          ],
+          "sha256": "c65b45574438e32dc3eca4eb6018fa585e53ddec129d8d29f353208d813ec683",
+          "resolutionScale": 0.5841184387617766,
+          "anchor": [
+            166.64400921658986,
+            406.9516129032258
+          ]
+        },
+        {
+          "file": "assets/ghost-casts-r35/front/1.webp",
+          "index": 1,
+          "source": "generated_images/exec-504edc71-ca76-40f5-b670-87ccc666d624.png",
+          "sourceSHA256": "58f79bc9b1c6a5e4981b24ca36b3231953932ea0bebdefe8a3e1725aaa9696b0",
+          "sourceCrop": [
+            1075,
+            6,
+            1402,
+            381
+          ],
+          "bbox": [
+            3,
+            3,
+            324,
+            372
+          ],
+          "size": [
+            327,
+            375
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 4773,
+          "handlePaperPixelsRemoved": 0,
+          "chest": [
+            152.0,
+            238.0
+          ],
+          "sha256": "d2f1476f2e1e7573392cbc0e0e220c02c0a7ab024bcca3c71637e4a98d99ab09",
+          "resolutionScale": 0.5841184387617766,
+          "anchor": [
+            151.64400921658986,
+            407.9516129032258
+          ]
+        },
+        {
+          "file": "assets/ghost-casts-r35/front/2.webp",
+          "index": 2,
+          "source": "generated_images/exec-504edc71-ca76-40f5-b670-87ccc666d624.png",
+          "sourceSHA256": "58f79bc9b1c6a5e4981b24ca36b3231953932ea0bebdefe8a3e1725aaa9696b0",
+          "sourceCrop": [
+            320,
+            442,
+            659,
+            822
+          ],
+          "bbox": [
+            3,
+            3,
+            336,
+            377
+          ],
+          "size": [
+            339,
+            380
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 5637,
+          "handlePaperPixelsRemoved": 0,
+          "chest": [
+            165.0,
+            241.0
+          ],
+          "sha256": "48538f73214e8b5dd37bf9055d522ebd6230a9cacbdbdda7ef2e69edc5f49f66",
+          "resolutionScale": 0.5841184387617766,
+          "anchor": [
+            162.64400921658986,
+            412.9516129032258
+          ]
+        },
+        {
+          "file": "assets/ghost-casts-r35/front/3.webp",
+          "index": 3,
+          "source": "generated_images/exec-504edc71-ca76-40f5-b670-87ccc666d624.png",
+          "sourceSHA256": "58f79bc9b1c6a5e4981b24ca36b3231953932ea0bebdefe8a3e1725aaa9696b0",
+          "sourceCrop": [
+            1068,
+            443,
+            1403,
+            823
+          ],
+          "bbox": [
+            3,
+            3,
+            332,
+            377
+          ],
+          "size": [
+            335,
+            380
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 5628,
+          "handlePaperPixelsRemoved": 0,
+          "chest": [
+            159.0,
+            242.0
+          ],
+          "sha256": "7efce124f5d660c3a039accbd765b309b0e7b7cb32c2b35fccea38b6be7ea7fd",
+          "resolutionScale": 0.5841184387617766,
+          "anchor": [
+            155.64400921658986,
+            412.9516129032258
+          ]
+        }
+      ]
+    },
+    "back": {
+      "baseFile": "assets/roles/v7/ghostAttack/back/0.png",
+      "baseSHA256": "5b104e51f13412b9f24a4ee256c71e071ef09a434180503e26c0b1001e61b9ac",
+      "baseAnchor": [
+        235,
+        241
+      ],
+      "referenceHeight": 216,
+      "resolutionScale": 0.5580774365821095,
+      "frames": [
+        {
+          "file": "assets/ghost-casts-r35/back/0.webp",
+          "index": 0,
+          "source": "generated_images/exec-646b4478-84e8-4119-9f40-b5f41315f775.png",
+          "sourceSHA256": "ef2acb7d0d70d5a99592cdecc5464f3c7e7fc145783b75c026a20eb6f2c1453f",
+          "sourceCrop": [
+            282,
+            7,
+            646,
+            386
+          ],
+          "bbox": [
+            3,
+            3,
+            361,
+            376
+          ],
+          "size": [
+            364,
+            379
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 6475,
+          "handlePaperPixelsRemoved": 0,
+          "chest": null,
+          "sha256": "94f08eb051b2c61ba779d7bbad080e2534ef7698d3acccb60c2f604f72ac6dc0",
+          "resolutionScale": 0.5580774365821095,
+          "anchor": [
+            181.20813397129186,
+            413.6291866028708
+          ]
+        },
+        {
+          "file": "assets/ghost-casts-r35/back/1.webp",
+          "index": 1,
+          "source": "generated_images/exec-646b4478-84e8-4119-9f40-b5f41315f775.png",
+          "sourceSHA256": "ef2acb7d0d70d5a99592cdecc5464f3c7e7fc145783b75c026a20eb6f2c1453f",
+          "sourceCrop": [
+            1064,
+            7,
+            1422,
+            386
+          ],
+          "bbox": [
+            3,
+            3,
+            355,
+            376
+          ],
+          "size": [
+            358,
+            379
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 6100,
+          "handlePaperPixelsRemoved": 0,
+          "chest": null,
+          "sha256": "e7cff84c09bcec1660635456ca0989fd8f224d169d5b7445a046a00428aff851",
+          "resolutionScale": 0.5580774365821095,
+          "anchor": [
+            181.20813397129186,
+            413.6291866028708
+          ]
+        },
+        {
+          "file": "assets/ghost-casts-r35/back/2.webp",
+          "index": 2,
+          "source": "generated_images/exec-646b4478-84e8-4119-9f40-b5f41315f775.png",
+          "sourceSHA256": "ef2acb7d0d70d5a99592cdecc5464f3c7e7fc145783b75c026a20eb6f2c1453f",
+          "sourceCrop": [
+            280,
+            466,
+            643,
+            848
+          ],
+          "bbox": [
+            3,
+            3,
+            360,
+            379
+          ],
+          "size": [
+            363,
+            382
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 5762,
+          "handlePaperPixelsRemoved": 0,
+          "chest": null,
+          "sha256": "4f19bfe6f3283f97da22521b08fb211e4df6b4afe53527e5c8bc351526cc5638",
+          "resolutionScale": 0.5580774365821095,
+          "anchor": [
+            184.70813397129186,
+            416.6291866028708
+          ]
+        },
+        {
+          "file": "assets/ghost-casts-r35/back/3.webp",
+          "index": 3,
+          "source": "generated_images/exec-646b4478-84e8-4119-9f40-b5f41315f775.png",
+          "sourceSHA256": "ef2acb7d0d70d5a99592cdecc5464f3c7e7fc145783b75c026a20eb6f2c1453f",
+          "sourceCrop": [
+            1065,
+            466,
+            1435,
+            848
+          ],
+          "bbox": [
+            3,
+            3,
+            367,
+            379
+          ],
+          "size": [
+            370,
+            382
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 6456,
+          "handlePaperPixelsRemoved": 0,
+          "chest": null,
+          "sha256": "f6f5b4294bd44a92113312af12324c28fda4057b21407e4331832be4614dd40b",
+          "resolutionScale": 0.5580774365821095,
+          "anchor": [
+            180.70813397129186,
+            416.6291866028708
+          ]
+        }
+      ]
+    },
+    "left": {
+      "baseFile": "assets/roles/v7/ghostAttack/left/0.png",
+      "baseSHA256": "5f590d74855f207beefebf86d0e9fcbe2203fa138d88e47334cf3defffc3229a",
+      "baseAnchor": [
+        235,
+        256
+      ],
+      "referenceHeight": 216,
+      "resolutionScale": 0.4567404426559356,
+      "frames": [
+        {
+          "file": "assets/ghost-casts-r35/left/0.webp",
+          "index": 0,
+          "source": "generated_images/exec-b32c7868-f82e-4860-90aa-d89a7f73cf7b.png",
+          "sourceSHA256": "8c4d84a01cde8d3224bee639822f75c60fc89a8548f17ed6f6167ca22c943776",
+          "sourceCrop": [
+            183,
+            16,
+            529,
+            519
+          ],
+          "bbox": [
+            3,
+            3,
+            343,
+            500
+          ],
+          "size": [
+            346,
+            503
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 33096,
+          "handlePaperPixelsRemoved": 0,
+          "chest": [
+            45.0,
+            328.0
+          ],
+          "sha256": "3b40258812d82d96c0f6525ef744cde394a67036701c36a4817ba7f2fed84a86",
+          "resolutionScale": 0.4567404426559356,
+          "anchor": [
+            166.12114537444933,
+            548.1674008810572
+          ]
+        },
+        {
+          "file": "assets/ghost-casts-r35/left/1.webp",
+          "index": 1,
+          "source": "generated_images/exec-b32c7868-f82e-4860-90aa-d89a7f73cf7b.png",
+          "sourceSHA256": "8c4d84a01cde8d3224bee639822f75c60fc89a8548f17ed6f6167ca22c943776",
+          "sourceCrop": [
+            790,
+            16,
+            1147,
+            519
+          ],
+          "bbox": [
+            3,
+            3,
+            354,
+            500
+          ],
+          "size": [
+            357,
+            503
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 40330,
+          "handlePaperPixelsRemoved": 0,
+          "chest": [
+            66.0,
+            329.0
+          ],
+          "sha256": "293b8b438f3e85fa048af4fad0afc2e50c2100461bb4f3197d3976a0eab0fcaa",
+          "resolutionScale": 0.4567404426559356,
+          "anchor": [
+            175.12114537444933,
+            548.1674008810572
+          ]
+        },
+        {
+          "file": "assets/ghost-casts-r35/left/2.webp",
+          "index": 2,
+          "source": "generated_images/exec-b32c7868-f82e-4860-90aa-d89a7f73cf7b.png",
+          "sourceSHA256": "8c4d84a01cde8d3224bee639822f75c60fc89a8548f17ed6f6167ca22c943776",
+          "sourceCrop": [
+            163,
+            604,
+            529,
+            1109
+          ],
+          "bbox": [
+            3,
+            3,
+            363,
+            502
+          ],
+          "size": [
+            366,
+            505
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 27394,
+          "handlePaperPixelsRemoved": 0,
+          "chest": [
+            83.0,
+            333.0
+          ],
+          "sha256": "bd555af158998c8a3da07aba5081f98bd0631d8128b6190b29acfb471016c592",
+          "resolutionScale": 0.4567404426559356,
+          "anchor": [
+            186.12114537444933,
+            550.1674008810572
+          ]
+        },
+        {
+          "file": "assets/ghost-casts-r35/left/3.webp",
+          "index": 3,
+          "source": "generated_images/exec-b32c7868-f82e-4860-90aa-d89a7f73cf7b.png",
+          "sourceSHA256": "8c4d84a01cde8d3224bee639822f75c60fc89a8548f17ed6f6167ca22c943776",
+          "sourceCrop": [
+            755,
+            604,
+            1147,
+            1107
+          ],
+          "bbox": [
+            3,
+            3,
+            389,
+            500
+          ],
+          "size": [
+            392,
+            503
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 26716,
+          "handlePaperPixelsRemoved": 0,
+          "chest": [
+            108.0,
+            331.0
+          ],
+          "sha256": "5788ded51affce85e8f55212e6ba48ef4e888baddc0b5329ba0c31f93d8ff31d",
+          "resolutionScale": 0.4567404426559356,
+          "anchor": [
+            212.12114537444933,
+            548.1674008810572
+          ]
+        }
+      ]
+    },
+    "right": {
+      "baseFile": "assets/roles/v7/ghostAttack/right/0.png",
+      "baseSHA256": "5ca01b482cd2eba3c0db6eb415a8ec5775f881639a568d18091001a73e526497",
+      "baseAnchor": [
+        235,
+        256
+      ],
+      "referenceHeight": 216,
+      "resolutionScale": 0.46294416243654823,
+      "frames": [
+        {
+          "file": "assets/ghost-casts-r35/right/0.webp",
+          "index": 0,
+          "source": "generated_images/exec-45be10de-0cea-430f-b76d-fdf405b3634d.png",
+          "sourceSHA256": "19e4b41649ff5d719104e4d029e658ab5b0ba392a122e0bd846d4d87225f3364",
+          "sourceCrop": [
+            179,
+            8,
+            511,
+            507
+          ],
+          "bbox": [
+            3,
+            3,
+            329,
+            496
+          ],
+          "size": [
+            332,
+            499
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 5922,
+          "handlePaperPixelsRemoved": 787,
+          "chest": [
+            306.0,
+            316.0
+          ],
+          "sha256": "1160a8acbc221974e5a1b7bf5542830157550b164f781cd852a8ed4bdfc7aa57",
+          "resolutionScale": 0.46294416243654823,
+          "anchor": [
+            191.40021929824562,
+            543.5219298245614
+          ]
+        },
+        {
+          "file": "assets/ghost-casts-r35/right/1.webp",
+          "index": 1,
+          "source": "generated_images/exec-45be10de-0cea-430f-b76d-fdf405b3634d.png",
+          "sourceSHA256": "19e4b41649ff5d719104e4d029e658ab5b0ba392a122e0bd846d4d87225f3364",
+          "sourceCrop": [
+            780,
+            8,
+            1154,
+            507
+          ],
+          "bbox": [
+            3,
+            3,
+            371,
+            496
+          ],
+          "size": [
+            374,
+            499
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 6422,
+          "handlePaperPixelsRemoved": 771,
+          "chest": [
+            281.0,
+            312.0
+          ],
+          "sha256": "d26b4dcf7d59b67520e4db8abb95c3c36dbf384369991fd54fed614a2abd3b97",
+          "resolutionScale": 0.46294416243654823,
+          "anchor": [
+            209.90021929824562,
+            543.5219298245614
+          ]
+        },
+        {
+          "file": "assets/ghost-casts-r35/right/2.webp",
+          "index": 2,
+          "source": "generated_images/exec-45be10de-0cea-430f-b76d-fdf405b3634d.png",
+          "sourceSHA256": "19e4b41649ff5d719104e4d029e658ab5b0ba392a122e0bd846d4d87225f3364",
+          "sourceCrop": [
+            179,
+            609,
+            564,
+            1107
+          ],
+          "bbox": [
+            3,
+            3,
+            382,
+            495
+          ],
+          "size": [
+            385,
+            498
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 7832,
+          "handlePaperPixelsRemoved": 791,
+          "chest": [
+            277.0,
+            311.0
+          ],
+          "sha256": "7a0d209533c9756571d2ff5c50dd28291e0e2b71d567c2cd6887864953f9a032",
+          "resolutionScale": 0.46294416243654823,
+          "anchor": [
+            209.40021929824562,
+            542.5219298245614
+          ]
+        },
+        {
+          "file": "assets/ghost-casts-r35/right/3.webp",
+          "index": 3,
+          "source": "generated_images/exec-45be10de-0cea-430f-b76d-fdf405b3634d.png",
+          "sourceSHA256": "19e4b41649ff5d719104e4d029e658ab5b0ba392a122e0bd846d4d87225f3364",
+          "sourceCrop": [
+            781,
+            609,
+            1184,
+            1107
+          ],
+          "bbox": [
+            3,
+            3,
+            400,
+            495
+          ],
+          "size": [
+            403,
+            498
+          ],
+          "clipped": false,
+          "haloPixelsRemoved": 9233,
+          "handlePaperPixelsRemoved": 770,
+          "chest": [
+            281.0,
+            311.0
+          ],
+          "sha256": "6dc1a70eb0cb545aa6265701b7011eb5f87f997340d036bf06f66bdee504c363",
+          "resolutionScale": 0.46294416243654823,
+          "anchor": [
+            208.90021929824562,
+            542.5219298245614
+          ]
+        }
+      ]
+    }
+  }
+}

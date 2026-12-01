@@ -1,0 +1,325 @@
+{
+  "scope": "side dragon only; source pixels split into body and effect, no body warp or mirror",
+  "views": {
+    "2": [
+      {
+        "file": "assets/roles/dragon-registered/body-2-0.png",
+        "anchor": [
+          198.5,
+          302
+        ],
+        "mouth": null,
+        "width": 362,
+        "height": 362,
+        "bodyHeight": 227
+      },
+      {
+        "file": "assets/roles/dragon-registered/body-2-1.png",
+        "anchor": [
+          199.0,
+          302
+        ],
+        "mouth": null,
+        "width": 362,
+        "height": 362,
+        "bodyHeight": 227
+      },
+      {
+        "file": "assets/roles/dragon-registered/body-2-2.png",
+        "anchor": [
+          197.5,
+          302
+        ],
+        "mouth": [
+          156,
+          167
+        ],
+        "width": 362,
+        "height": 362,
+        "bodyHeight": 227
+      },
+      {
+        "file": "assets/roles/dragon-registered/body-2-3.png",
+        "anchor": [
+          229.0,
+          302
+        ],
+        "mouth": [
+          189,
+          167
+        ],
+        "width": 362,
+        "height": 362,
+        "bodyHeight": 227
+      },
+      {
+        "file": "assets/roles/dragon-registered/body-2-4.png",
+        "anchor": [
+          228.5,
+          302
+        ],
+        "mouth": [
+          189,
+          167
+        ],
+        "width": 362,
+        "height": 362,
+        "bodyHeight": 227
+      },
+      {
+        "file": "assets/roles/dragon-registered/body-2-5.png",
+        "anchor": [
+          197.5,
+          302
+        ],
+        "mouth": null,
+        "width": 362,
+        "height": 362,
+        "bodyHeight": 227
+      }
+    ],
+    "3": [
+      {
+        "file": "assets/roles/dragon-registered/body-3-0.png",
+        "anchor": [
+          164.0,
+          301
+        ],
+        "mouth": null,
+        "width": 362,
+        "height": 362,
+        "bodyHeight": 227
+      },
+      {
+        "file": "assets/roles/dragon-registered/body-3-1.png",
+        "anchor": [
+          163.0,
+          301
+        ],
+        "mouth": null,
+        "width": 362,
+        "height": 362,
+        "bodyHeight": 227
+      },
+      {
+        "file": "assets/roles/dragon-registered/body-3-2.png",
+        "anchor": [
+          162.0,
+          301
+        ],
+        "mouth": [
+          204,
+          167
+        ],
+        "width": 362,
+        "height": 362,
+        "bodyHeight": 227
+      },
+      {
+        "file": "assets/roles/dragon-registered/body-3-3.png",
+        "anchor": [
+          133.0,
+          302
+        ],
+        "mouth": [
+          174,
+          167
+        ],
+        "width": 362,
+        "height": 362,
+        "bodyHeight": 227
+      },
+      {
+        "file": "assets/roles/dragon-registered/body-3-4.png",
+        "anchor": [
+          132.5,
+          302
+        ],
+        "mouth": [
+          174,
+          167
+        ],
+        "width": 362,
+        "height": 362,
+        "bodyHeight": 227
+      },
+      {
+        "file": "assets/roles/dragon-registered/body-3-5.png",
+        "anchor": [
+          161.5,
+          302
+        ],
+        "mouth": null,
+        "width": 362,
+        "height": 362,
+        "bodyHeight": 227
+      }
+    ]
+  },
+  "fire": {
+    "2": {
+      "file": "assets/roles/dragon-registered/fire-2.png",
+      "width": 133,
+      "height": 87,
+      "mouth": [
+        132,
+        49
+      ],
+      "leftRightSourceIdentical": true
+    },
+    "3": {
+      "file": "assets/roles/dragon-registered/fire-3.png",
+      "width": 175,
+      "height": 118,
+      "mouth": [
+        174,
+        68
+      ],
+      "leftRightSourceIdentical": true
+    },
+    "4": {
+      "file": "assets/roles/dragon-registered/fire-4.png",
+      "width": 190,
+      "height": 156,
+      "mouth": [
+        189,
+        88
+      ],
+      "leftRightSourceIdentical": true
+    }
+  },
+  "checks": [
+    {
+      "view": 2,
+      "frame": 0,
+      "sourceSha256": "3ae852ec332661e7fa055025f3ff90aaf3990dad5cd2259ca103f8402e1c47b3",
+      "reconstructionExact": true,
+      "measuredFoot": [
+        198.5,
+        302
+      ],
+      "firePixels": 0
+    },
+    {
+      "view": 2,
+      "frame": 1,
+      "sourceSha256": "666e701f0dbe573c20671a61685476ae3faa58c225834a18a1f4f82473e3edb8",
+      "reconstructionExact": true,
+      "measuredFoot": [
+        199.0,
+        302
+      ],
+      "firePixels": 0
+    },
+    {
+      "view": 2,
+      "frame": 2,
+      "sourceSha256": "5dcd9dada4ad22e0a573f49434d4c2c57750f4d862ac0d0db3bfd5a78950c49e",
+      "reconstructionExact": true,
+      "measuredFoot": [
+        197.5,
+        302
+      ],
+      "firePixels": 6154
+    },
+    {
+      "view": 2,
+      "frame": 3,
+      "sourceSha256": "ff86242f5952fc5692794f813e4651f63ec590e2a2902b03145e5f2fc9681a8b",
+      "reconstructionExact": true,
+      "measuredFoot": [
+        229.0,
+        302
+      ],
+      "firePixels": 11349
+    },
+    {
+      "view": 2,
+      "frame": 4,
+      "sourceSha256": "0f52d32fc9d30596f64dbaa2770171d2f1235205fc99eb5bf99aa71cb1f42373",
+      "reconstructionExact": true,
+      "measuredFoot": [
+        228.5,
+        302
+      ],
+      "firePixels": 14424
+    },
+    {
+      "view": 2,
+      "frame": 5,
+      "sourceSha256": "bfff5b5f4df49ed787508d368e5d634422ac68528fb5ebc44ee57ebc1b1909c0",
+      "reconstructionExact": true,
+      "measuredFoot": [
+        197.5,
+        302
+      ],
+      "firePixels": 0
+    },
+    {
+      "view": 3,
+      "frame": 0,
+      "sourceSha256": "ae81c5c1be6d61df79e280c8b8d5105f4a969a07b4fec8e3632a244fbc7ce510",
+      "reconstructionExact": true,
+      "measuredFoot": [
+        164.0,
+        301
+      ],
+      "firePixels": 0
+    },
+    {
+      "view": 3,
+      "frame": 1,
+      "sourceSha256": "d0c553b3a4b2d1c56fa436d80f3aea550392c284a1660187e6b0b7dfb3f1d2a4",
+      "reconstructionExact": true,
+      "measuredFoot": [
+        163.0,
+        301
+      ],
+      "firePixels": 0
+    },
+    {
+      "view": 3,
+      "frame": 2,
+      "sourceSha256": "df12fbc9b96e3f5b4a2a78239bb97b48711edf89275d9595257b5b448451b4f8",
+      "reconstructionExact": true,
+      "measuredFoot": [
+        162.0,
+        301
+      ],
+      "firePixels": 6351
+    },
+    {
+      "view": 3,
+      "frame": 3,
+      "sourceSha256": "312c67f3d9b07702329dce72917ac9c23bb7f0deca04ce652b0667ffed87107d",
+      "reconstructionExact": true,
+      "measuredFoot": [
+        133.0,
+        302
+      ],
+      "firePixels": 11132
+    },
+    {
+      "view": 3,
+      "frame": 4,
+      "sourceSha256": "f4ef82c882d3614e98098dbf18e8f28e314cdaf583bc5987e2617494ff09c86f",
+      "reconstructionExact": true,
+      "measuredFoot": [
+        132.5,
+        302
+      ],
+      "firePixels": 14782
+    },
+    {
+      "view": 3,
+      "frame": 5,
+      "sourceSha256": "00d6e18bdc722f281c824ce044c9c0541285aa85d0ed44d67a55366ce88bef0e",
+      "reconstructionExact": true,
+      "measuredFoot": [
+        161.5,
+        302
+      ],
+      "firePixels": 0
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "elf-wood": {
+    "front": [
+      {
+        "file": "elf-wood-front-0.png",
+        "anchor": [
+          99,
+          250
+        ],
+        "size": [
+          183,
+          252
+        ],
+        "pose": "ready"
+      },
+      {
+        "file": "elf-wood-front-1.png",
+        "anchor": [
+          106,
+          253
+        ],
+        "size": [
+          197,
+          255
+        ],
+        "pose": "windup"
+      },
+      {
+        "file": "elf-wood-front-2.png",
+        "anchor": [
+          62,
+          261
+        ],
+        "size": [
+          157,
+          265
+        ],
+        "pose": "contact"
+      },
+      {
+        "file": "elf-wood-front-3.png",
+        "anchor": [
+          65,
+          250
+        ],
+        "size": [
+          169,
+          252
+        ],
+        "pose": "recover"
+      }
+    ],
+    "right": [
+      {
+        "file": "elf-wood-right-0.png",
+        "anchor": [
+          81,
+          246
+        ],
+        "size": [
+          195,
+          248
+        ],
+        "pose": "ready"
+      },
+      {
+        "file": "elf-wood-right-1.png",
+        "anchor": [
+          120,
+          251
+        ],
+        "size": [
+          186,
+          253
+        ],
+        "pose": "windup"
+      },
+      {
+        "file": "elf-wood-right-2.png",
+        "anchor": [
+          67,
+          247
+        ],
+        "size": [
+          171,
+          250
+        ],
+        "pose": "contact"
+      },
+      {
+        "file": "elf-wood-right-3.png",
+        "anchor": [
+          79,
+          246
+        ],
+        "size": [
+          210,
+          248
+        ],
+        "pose": "recover"
+      }
+    ],
+    "back": [
+      {
+        "file": "elf-wood-back-0.png",
+        "anchor": [
+          111,
+          247
+        ],
+        "size": [
+          194,
+          249
+        ],
+        "pose": "ready"
+      },
+      {
+        "file": "elf-wood-back-1.png",
+        "anchor": [
+          83,
+          251
+        ],
+        "size": [
+          200,
+          252
+        ],
+        "pose": "windup"
+      },
+      {
+        "file": "elf-wood-back-2.png",
+        "anchor": [
+          83,
+          241
+        ],
+        "size": [
+          158,
+          244
+        ],
+        "pose": "contact"
+      },
+      {
+        "file": "elf-wood-back-3.png",
+        "anchor": [
+          67,
+          247
+        ],
+        "size": [
+          198,
+          249
+        ],
+        "pose": "recover"
+      }
+    ]
+  },
+  "worker-wood": {
+    "front": [
+      {
+        "file": "worker-wood-front-0.png",
+        "anchor": [
+          89,
+          259
+        ],
+        "size": [
+          185,
+          261
+        ],
+        "pose": "ready"
+      },
+      {
+        "file": "worker-wood-front-1.png",
+        "anchor": [
+          138,
+          259
+        ],
+        "size": [
+          216,
+          261
+        ],
+        "pose": "windup"
+      },
+      {
+        "file": "worker-wood-front-2.png",
+        "anchor": [
+          98,
+          250
+        ],
+        "size": [
+          176,
+          255
+        ],
+        "pose": "contact"
+      },
+      {
+        "file": "worker-wood-front-3.png",
+        "anchor": [
+          64,
+          259
+        ],
+        "size": [
+          184,
+          261
+        ],
+        "pose": "recover"
+      }
+    ],
+    "right": [
+      {
+        "file": "worker-wood-right-0.png",
+        "anchor": [
+          84,
+          266
+        ],
+        "size": [
+          208,
+          269
+        ],
+        "pose": "ready"
+      },
+      {
+        "file": "worker-wood-right-1.png",
+        "anchor": [
+          128,
+          268
+        ],
+        "size": [
+          204,
+          271
+        ],
+        "pose": "windup"
+      },
+      {
+        "file": "worker-wood-right-2.png",
+        "anchor": [
+          79,
+          250
+        ],
+        "size": [
+          223,
+          256
+        ],
+        "pose": "contact"
+      },
+      {
+        "file": "worker-wood-right-3.png",
+        "anchor": [
+          82,
+          260
+        ],
+        "size": [
+          208,
+          263
+        ],
+        "pose": "recover"
+      }
+    ],
+    "back": [
+      {
+        "file": "worker-wood-back-0.png",
+        "anchor": [
+          74,
+          261
+        ],
+        "size": [
+          195,
+          264
+        ],
+        "pose": "ready"
+      },
+      {
+        "file": "worker-wood-back-1.png",
+        "anchor": [
+          87,
+          263
+        ],
+        "size": [
+          217,
+          265
+        ],
+        "pose": "windup"
+      },
+      {
+        "file": "worker-wood-back-2.png",
+        "anchor": [
+          78,
+          246
+        ],
+        "size": [
+          213,
+          249
+        ],
+        "pose": "contact"
+      },
+      {
+        "file": "worker-wood-back-3.png",
+        "anchor": [
+          80,
+          261
+        ],
+        "size": [
+          195,
+          264
+        ],
+        "pose": "recover"
+      }
+    ]
+  },
+  "elf-gold": {
+    "front": [
+      {
+        "file": "elf-gold-front-0.png",
+        "anchor": [
+          85,
+          267
+        ],
+        "size": [
+          168,
+          270
+        ],
+        "pose": "ready"
+      },
+      {
+        "file": "elf-gold-front-1.png",
+        "anchor": [
+          82,
+          268
+        ],
+        "size": [
+          193,
+          271
+        ],
+        "pose": "windup"
+      },
+      {
+        "file": "elf-gold-front-2.png",
+        "anchor": [
+          124,
+          251
+        ],
+        "size": [
+          172,
+          257
+        ],
+        "pose": "contact"
+      },
+      {
+        "file": "elf-gold-front-3.png",
+        "anchor": [
+          74,
+          267
+        ],
+        "size": [
+          177,
+          270
+        ],
+        "pose": "recover"
+      }
+    ],
+    "right": [
+      {
+        "file": "elf-gold-right-0.png",
+        "anchor": [
+          91,
+          254
+        ],
+        "size": [
+          183,
+          257
+        ],
+        "pose": "ready"
+      },
+      {
+        "file": "elf-gold-right-1.png",
+        "anchor": [
+          101,
+          256
+        ],
+        "size": [
+          213,
+          258
+        ],
+        "pose": "windup"
+      },
+      {
+        "file": "elf-gold-right-2.png",
+        "anchor": [
+          77,
+          235
+        ],
+        "size": [
+          186,
+          238
+        ],
+        "pose": "contact"
+      },
+      {
+        "file": "elf-gold-right-3.png",
+        "anchor": [
+          89,
+          253
+        ],
+        "size": [
+          196,
+          256
+        ],
+        "pose": "recover"
+      }
+    ],
+    "back": [
+      {
+        "file": "elf-gold-back-0.png",
+        "anchor": [
+          89,
+          274
+        ],
+        "size": [
+          181,
+          275
+        ],
+        "pose": "ready"
+      },
+      {
+        "file": "elf-gold-back-1.png",
+        "anchor": [
+          75,
+          275
+        ],
+        "size": [
+          191,
+          276
+        ],
+        "pose": "windup"
+      },
+      {
+        "file": "elf-gold-back-2.png",
+        "anchor": [
+          80,
+          241
+        ],
+        "size": [
+          173,
+          244
+        ],
+        "pose": "contact"
+      },
+      {
+        "file": "elf-gold-back-3.png",
+        "anchor": [
+          89,
+          267
+        ],
+        "size": [
+          190,
+          269
+        ],
+        "pose": "recover"
+      }
+    ]
+  }
+}

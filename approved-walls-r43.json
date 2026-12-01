@@ -1,0 +1,197 @@
+[
+  {
+    "level": 1,
+    "width": 106,
+    "height": 70,
+    "finalPixels": [
+      212,
+      140
+    ],
+    "baseline": 469,
+    "source": "exec-44983e94-c33b-411e-a464-2f70720061ea.png",
+    "file": "assets/r43-approved-walls/wall-1.png",
+    "alphaSpeckPixelsRemoved": 120,
+    "alphaFringeDecontaminated": 1392,
+    "seamPixelsRemoved": 205
+  },
+  {
+    "level": 2,
+    "width": 107,
+    "height": 71,
+    "finalPixels": [
+      214,
+      142
+    ],
+    "baseline": 469,
+    "source": "exec-44983e94-c33b-411e-a464-2f70720061ea.png",
+    "file": "assets/r43-approved-walls/wall-2.png",
+    "alphaSpeckPixelsRemoved": 81,
+    "alphaFringeDecontaminated": 1776,
+    "seamPixelsRemoved": 0
+  },
+  {
+    "level": 3,
+    "width": 108,
+    "height": 72,
+    "finalPixels": [
+      216,
+      144
+    ],
+    "baseline": 469,
+    "source": "exec-44983e94-c33b-411e-a464-2f70720061ea.png",
+    "file": "assets/r43-approved-walls/wall-3.png",
+    "alphaSpeckPixelsRemoved": 128,
+    "alphaFringeDecontaminated": 1766,
+    "seamPixelsRemoved": 0
+  },
+  {
+    "level": 4,
+    "width": 109,
+    "height": 73,
+    "finalPixels": [
+      218,
+      146
+    ],
+    "baseline": 790,
+    "source": "exec-44983e94-c33b-411e-a464-2f70720061ea.png",
+    "file": "assets/r43-approved-walls/wall-4.png",
+    "alphaSpeckPixelsRemoved": 115,
+    "alphaFringeDecontaminated": 1935,
+    "seamPixelsRemoved": 0
+  },
+  {
+    "level": 5,
+    "width": 110,
+    "height": 75,
+    "finalPixels": [
+      220,
+      150
+    ],
+    "baseline": 790,
+    "source": "exec-44983e94-c33b-411e-a464-2f70720061ea.png",
+    "file": "assets/r43-approved-walls/wall-5.png",
+    "alphaSpeckPixelsRemoved": 110,
+    "alphaFringeDecontaminated": 1966,
+    "seamPixelsRemoved": 0
+  },
+  {
+    "level": 6,
+    "width": 111,
+    "height": 76,
+    "finalPixels": [
+      222,
+      152
+    ],
+    "baseline": 790,
+    "source": "exec-44983e94-c33b-411e-a464-2f70720061ea.png",
+    "file": "assets/r43-approved-walls/wall-6.png",
+    "alphaSpeckPixelsRemoved": 69,
+    "alphaFringeDecontaminated": 1874,
+    "seamPixelsRemoved": 0
+  },
+  {
+    "level": 7,
+    "width": 112,
+    "height": 77,
+    "finalPixels": [
+      224,
+      154
+    ],
+    "baseline": 1111,
+    "source": "exec-44983e94-c33b-411e-a464-2f70720061ea.png",
+    "file": "assets/r43-approved-walls/wall-7.png",
+    "alphaSpeckPixelsRemoved": 89,
+    "alphaFringeDecontaminated": 1847,
+    "seamPixelsRemoved": 0
+  },
+  {
+    "level": 8,
+    "width": 114,
+    "height": 78,
+    "finalPixels": [
+      228,
+      156
+    ],
+    "baseline": 1111,
+    "source": "exec-44983e94-c33b-411e-a464-2f70720061ea.png",
+    "file": "assets/r43-approved-walls/wall-8.png",
+    "alphaSpeckPixelsRemoved": 165,
+    "alphaFringeDecontaminated": 2216,
+    "seamPixelsRemoved": 0
+  },
+  {
+    "level": 9,
+    "width": 116,
+    "height": 79,
+    "finalPixels": [
+      232,
+      158
+    ],
+    "baseline": 1111,
+    "source": "exec-44983e94-c33b-411e-a464-2f70720061ea.png",
+    "file": "assets/r43-approved-walls/wall-9.png",
+    "alphaSpeckPixelsRemoved": 171,
+    "alphaFringeDecontaminated": 2258,
+    "seamPixelsRemoved": 0
+  },
+  {
+    "level": 10,
+    "width": 118.5,
+    "height": 80,
+    "finalPixels": [
+      237,
+      160
+    ],
+    "baseline": 1432,
+    "source": "exec-44983e94-c33b-411e-a464-2f70720061ea.png",
+    "file": "assets/r43-approved-walls/wall-10.png",
+    "alphaSpeckPixelsRemoved": 112,
+    "alphaFringeDecontaminated": 2159,
+    "seamPixelsRemoved": 0
+  },
+  {
+    "level": 11,
+    "width": 121,
+    "height": 81,
+    "finalPixels": [
+      242,
+      162
+    ],
+    "baseline": 1432,
+    "source": "exec-44983e94-c33b-411e-a464-2f70720061ea.png",
+    "file": "assets/r43-approved-walls/wall-11.png",
+    "alphaSpeckPixelsRemoved": 197,
+    "alphaFringeDecontaminated": 2317,
+    "seamPixelsRemoved": 0
+  },
+  {
+    "level": 12,
+    "width": 123.5,
+    "height": 82,
+    "finalPixels": [
+      247,
+      164
+    ],
+    "baseline": 1432,
+    "source": "exec-44983e94-c33b-411e-a464-2f70720061ea.png",
+    "file": "assets/r43-approved-walls/wall-12.png",
+    "alphaSpeckPixelsRemoved": 217,
+    "alphaFringeDecontaminated": 2261,
+    "seamPixelsRemoved": 0
+  },
+  {
+    "level": 13,
+    "width": 138,
+    "height": 91,
+    "finalPixels": [
+      276,
+      182
+    ],
+    "baseline": 1753,
+    "source": "exec-44983e94-c33b-411e-a464-2f70720061ea.png",
+    "file": "assets/r43-approved-walls/wall-13.png",
+    "alphaSpeckPixelsRemoved": 106,
+    "alphaFringeDecontaminated": 4458,
+    "seamPixelsRemoved": 0
+  }
+]

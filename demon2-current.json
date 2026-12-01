@@ -1,0 +1,1066 @@
+{
+  "revision": "r27-demon2-current",
+  "walkCycleWorld": 24,
+  "worldBodyHeight": 161.24,
+  "directions": {
+    "front": {
+      "worldBodyHeight": 161.24,
+      "worldFootOffset": 64,
+      "centerOffset": -1.5,
+      "walk": [
+        {
+          "file": "assets/demon2-current/front/walk-00.webp",
+          "anchor": [
+            193.5,
+            381.0
+          ],
+          "size": [
+            388,
+            385
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-fcf4aa75-3994-43a9-8e31-4e4da654131c.png",
+          "sourceSHA256": "4757e36b2abf47cac7fbcde21c565382dc78921c7eff848947d49cd80b1737bd",
+          "sourceCrop": [
+            78,
+            29,
+            466,
+            414
+          ],
+          "sha256": "f59e9ff682fb1fecacf752ce97a88bfe18bf0528d176d47b40dc696b0a605491",
+          "index": 0
+        },
+        {
+          "file": "assets/demon2-current/front/walk-01.webp",
+          "anchor": [
+            197.0,
+            381.0
+          ],
+          "size": [
+            393,
+            385
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-fcf4aa75-3994-43a9-8e31-4e4da654131c.png",
+          "sourceSHA256": "4757e36b2abf47cac7fbcde21c565382dc78921c7eff848947d49cd80b1737bd",
+          "sourceCrop": [
+            574,
+            29,
+            967,
+            414
+          ],
+          "sha256": "1aa587429f6d85cb492e3afa835cb992f29f4885fabef7aa0aff3e757e60e46f",
+          "index": 1
+        },
+        {
+          "file": "assets/demon2-current/front/walk-02.webp",
+          "anchor": [
+            201.0,
+            381.0
+          ],
+          "size": [
+            397,
+            381
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-fcf4aa75-3994-43a9-8e31-4e4da654131c.png",
+          "sourceSHA256": "4757e36b2abf47cac7fbcde21c565382dc78921c7eff848947d49cd80b1737bd",
+          "sourceCrop": [
+            1069,
+            27,
+            1466,
+            408
+          ],
+          "sha256": "82d549e721e6f131995a549297da658727189aa21e9928bda96b1e8b2c36e865",
+          "index": 2
+        },
+        {
+          "file": "assets/demon2-current/front/walk-03.webp",
+          "anchor": [
+            199.0,
+            381.0
+          ],
+          "size": [
+            390,
+            386
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-fcf4aa75-3994-43a9-8e31-4e4da654131c.png",
+          "sourceSHA256": "4757e36b2abf47cac7fbcde21c565382dc78921c7eff848947d49cd80b1737bd",
+          "sourceCrop": [
+            72,
+            538,
+            462,
+            924
+          ],
+          "sha256": "10d8a99ae1cc598027dca68c6bb80155c04e9922b50b3fcf15c5ad3332ba7770",
+          "index": 3
+        },
+        {
+          "file": "assets/demon2-current/front/walk-04.webp",
+          "anchor": [
+            203.5,
+            381.0
+          ],
+          "size": [
+            397,
+            388
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-fcf4aa75-3994-43a9-8e31-4e4da654131c.png",
+          "sourceSHA256": "4757e36b2abf47cac7fbcde21c565382dc78921c7eff848947d49cd80b1737bd",
+          "sourceCrop": [
+            566,
+            537,
+            963,
+            925
+          ],
+          "sha256": "90130f60f804974ff4bde361f719abab4a0247f1dcaf1faafc5e7def46e6183a",
+          "index": 4
+        },
+        {
+          "file": "assets/demon2-current/front/walk-05.webp",
+          "anchor": [
+            198.5,
+            381.0
+          ],
+          "size": [
+            394,
+            387
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-fcf4aa75-3994-43a9-8e31-4e4da654131c.png",
+          "sourceSHA256": "4757e36b2abf47cac7fbcde21c565382dc78921c7eff848947d49cd80b1737bd",
+          "sourceCrop": [
+            1072,
+            539,
+            1466,
+            926
+          ],
+          "sha256": "437777054cca036788cbbb1553cd1ea40604b4ea487560214a622c14edbbaf55",
+          "index": 5
+        }
+      ],
+      "attack": [
+        {
+          "file": "assets/demon2-current/front/attack-00.webp",
+          "anchor": [
+            203.0,
+            378.7151515151515
+          ],
+          "size": [
+            408,
+            402
+          ],
+          "resolutionScale": 1.0060975609756098,
+          "source": "generated_images/exec-e1080dd5-87a5-4989-ae7e-a031044c5900.png",
+          "sourceSHA256": "915eae4d053860bb889a2d74ff3bb91a17ce705034d80d9f4fc915cf8f4eb218",
+          "sourceCrop": [
+            54,
+            23,
+            462,
+            425
+          ],
+          "sha256": "01e56fdccae1fec09185931dda08a69eef61d389f7bd76ba5cd73cebe8e2d268",
+          "index": 0
+        },
+        {
+          "file": "assets/demon2-current/front/attack-01.webp",
+          "anchor": [
+            207.5,
+            378.7151515151515
+          ],
+          "size": [
+            409,
+            401
+          ],
+          "resolutionScale": 1.0060975609756098,
+          "source": "generated_images/exec-e1080dd5-87a5-4989-ae7e-a031044c5900.png",
+          "sourceSHA256": "915eae4d053860bb889a2d74ff3bb91a17ce705034d80d9f4fc915cf8f4eb218",
+          "sourceCrop": [
+            550,
+            24,
+            959,
+            425
+          ],
+          "sha256": "a78b2e3c1aa92c2bbc953df1c9cfa28f13989c1538a5aaefa56ccfb21baebcba",
+          "index": 1
+        },
+        {
+          "file": "assets/demon2-current/front/attack-02.webp",
+          "anchor": [
+            206.5,
+            378.7151515151515
+          ],
+          "size": [
+            409,
+            403
+          ],
+          "resolutionScale": 1.0060975609756098,
+          "source": "generated_images/exec-e1080dd5-87a5-4989-ae7e-a031044c5900.png",
+          "sourceSHA256": "915eae4d053860bb889a2d74ff3bb91a17ce705034d80d9f4fc915cf8f4eb218",
+          "sourceCrop": [
+            1075,
+            22,
+            1484,
+            425
+          ],
+          "sha256": "39df532c6e9e131d376b945477427fb06e032b16d03d3cac150f65fef1e09f70",
+          "index": 2
+        },
+        {
+          "file": "assets/demon2-current/front/attack-03.webp",
+          "anchor": [
+            222.5,
+            378.7151515151515
+          ],
+          "size": [
+            422,
+            403
+          ],
+          "resolutionScale": 1.0060975609756098,
+          "source": "generated_images/exec-e1080dd5-87a5-4989-ae7e-a031044c5900.png",
+          "sourceSHA256": "915eae4d053860bb889a2d74ff3bb91a17ce705034d80d9f4fc915cf8f4eb218",
+          "sourceCrop": [
+            37,
+            535,
+            459,
+            938
+          ],
+          "sha256": "170cc52db9fa5c6b9fa1dc019e54ef125a1cf39a5bebdc5522ec2d37ba1c9f23",
+          "index": 3
+        },
+        {
+          "file": "assets/demon2-current/front/attack-04.webp",
+          "anchor": [
+            209.5,
+            378.7151515151515
+          ],
+          "size": [
+            414,
+            400
+          ],
+          "resolutionScale": 1.0060975609756098,
+          "source": "generated_images/exec-e1080dd5-87a5-4989-ae7e-a031044c5900.png",
+          "sourceSHA256": "915eae4d053860bb889a2d74ff3bb91a17ce705034d80d9f4fc915cf8f4eb218",
+          "sourceCrop": [
+            549,
+            537,
+            963,
+            937
+          ],
+          "sha256": "3a084ded53afab2e668e0dd60470f88547a9d3c805e2ea6f0a1d102debe28d0b",
+          "index": 4
+        },
+        {
+          "file": "assets/demon2-current/front/attack-05.webp",
+          "anchor": [
+            202.0,
+            378.7151515151515
+          ],
+          "size": [
+            407,
+            402
+          ],
+          "resolutionScale": 1.0060975609756098,
+          "source": "generated_images/exec-e1080dd5-87a5-4989-ae7e-a031044c5900.png",
+          "sourceSHA256": "915eae4d053860bb889a2d74ff3bb91a17ce705034d80d9f4fc915cf8f4eb218",
+          "sourceCrop": [
+            1081,
+            536,
+            1488,
+            938
+          ],
+          "sha256": "5fe5846f1de3bea489b48d2c54b865c1907785a2ae6cedd2b8739d29dd094dc3",
+          "index": 5
+        }
+      ],
+      "walkResolutionScale": 1,
+      "attackResolutionScale": 1.0060975609756098,
+      "referenceBodyHeight": 377,
+      "rest": {
+        "file": "assets/demon2-current/front/walk-00.webp",
+        "anchor": [
+          193.5,
+          381.0
+        ],
+        "size": [
+          388,
+          385
+        ],
+        "resolutionScale": 1,
+        "source": "generated_images/exec-fcf4aa75-3994-43a9-8e31-4e4da654131c.png",
+        "sourceSHA256": "4757e36b2abf47cac7fbcde21c565382dc78921c7eff848947d49cd80b1737bd",
+        "sourceCrop": [
+          78,
+          29,
+          466,
+          414
+        ],
+        "sha256": "f59e9ff682fb1fecacf752ce97a88bfe18bf0528d176d47b40dc696b0a605491",
+        "index": 0
+      }
+    },
+    "back": {
+      "worldBodyHeight": 161.24,
+      "worldFootOffset": 64,
+      "centerOffset": 6,
+      "walk": [
+        {
+          "file": "assets/demon2-current/back/walk-00.webp",
+          "anchor": [
+            207.0,
+            407.0
+          ],
+          "size": [
+            417,
+            411
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-900ecd1c-e6fc-4cee-9c01-db521009e92b.png",
+          "sourceSHA256": "dd0f15bec94a51a1367f091d8f29352dba6603698a274da0ffac57773d26ee2e",
+          "sourceCrop": [
+            48,
+            17,
+            465,
+            428
+          ],
+          "sha256": "50b1364b16aae782b76a11762ccb910d1ab20ebe425458ad741df210ca160e47",
+          "index": 0
+        },
+        {
+          "file": "assets/demon2-current/back/walk-01.webp",
+          "anchor": [
+            201.0,
+            407.0
+          ],
+          "size": [
+            409,
+            416
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-900ecd1c-e6fc-4cee-9c01-db521009e92b.png",
+          "sourceSHA256": "dd0f15bec94a51a1367f091d8f29352dba6603698a274da0ffac57773d26ee2e",
+          "sourceCrop": [
+            565,
+            17,
+            974,
+            433
+          ],
+          "sha256": "73f49d97360f962f2c96cf77906988a606912fac1edc7f9545fdde54f2bcde93",
+          "index": 1
+        },
+        {
+          "file": "assets/demon2-current/back/walk-02.webp",
+          "anchor": [
+            203.5,
+            407.0
+          ],
+          "size": [
+            411,
+            409
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-900ecd1c-e6fc-4cee-9c01-db521009e92b.png",
+          "sourceSHA256": "dd0f15bec94a51a1367f091d8f29352dba6603698a274da0ffac57773d26ee2e",
+          "sourceCrop": [
+            1074,
+            18,
+            1485,
+            427
+          ],
+          "sha256": "cceb7285c97d2743dada1b58c7e08f43ec8b55cf89e98614b404a65f5000a223",
+          "index": 2
+        },
+        {
+          "file": "assets/demon2-current/back/walk-03.webp",
+          "anchor": [
+            205.5,
+            407.0
+          ],
+          "size": [
+            408,
+            409
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-900ecd1c-e6fc-4cee-9c01-db521009e92b.png",
+          "sourceSHA256": "dd0f15bec94a51a1367f091d8f29352dba6603698a274da0ffac57773d26ee2e",
+          "sourceCrop": [
+            52,
+            529,
+            460,
+            938
+          ],
+          "sha256": "850b0fa2d1920651ec3677ed1e848048bf136ca5be9cf58cc0a9fc40661acf4e",
+          "index": 3
+        },
+        {
+          "file": "assets/demon2-current/back/walk-04.webp",
+          "anchor": [
+            202.5,
+            407.0
+          ],
+          "size": [
+            408,
+            408
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-900ecd1c-e6fc-4cee-9c01-db521009e92b.png",
+          "sourceSHA256": "dd0f15bec94a51a1367f091d8f29352dba6603698a274da0ffac57773d26ee2e",
+          "sourceCrop": [
+            563,
+            527,
+            971,
+            935
+          ],
+          "sha256": "6726916f6785cf244c12ed7ed696aa838fe94df0f213747f25b36e99d0bb145d",
+          "index": 4
+        },
+        {
+          "file": "assets/demon2-current/back/walk-05.webp",
+          "anchor": [
+            205.5,
+            407.0
+          ],
+          "size": [
+            411,
+            411
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-900ecd1c-e6fc-4cee-9c01-db521009e92b.png",
+          "sourceSHA256": "dd0f15bec94a51a1367f091d8f29352dba6603698a274da0ffac57773d26ee2e",
+          "sourceCrop": [
+            1074,
+            529,
+            1485,
+            940
+          ],
+          "sha256": "50b8f1bd001fe324f65aa99979a0ab9b9c8d6a80056cfa03d444af26cb4b6d83",
+          "index": 5
+        }
+      ],
+      "attack": [],
+      "walkResolutionScale": 1,
+      "referenceBodyHeight": 403,
+      "rest": {
+        "file": "assets/demon2-current/back/walk-00.webp",
+        "anchor": [
+          207.0,
+          407.0
+        ],
+        "size": [
+          417,
+          411
+        ],
+        "resolutionScale": 1,
+        "source": "generated_images/exec-900ecd1c-e6fc-4cee-9c01-db521009e92b.png",
+        "sourceSHA256": "dd0f15bec94a51a1367f091d8f29352dba6603698a274da0ffac57773d26ee2e",
+        "sourceCrop": [
+          48,
+          17,
+          465,
+          428
+        ],
+        "sha256": "50b1364b16aae782b76a11762ccb910d1ab20ebe425458ad741df210ca160e47",
+        "index": 0
+      }
+    },
+    "left": {
+      "worldBodyHeight": 161.24,
+      "worldFootOffset": 68,
+      "centerOffset": -16.5,
+      "walk": [
+        {
+          "file": "assets/demon2-current/left/walk-00.webp",
+          "anchor": [
+            120.0,
+            420.0
+          ],
+          "size": [
+            277,
+            424
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-3d8cf11e-c3cb-4519-b758-66e773ecd719.png",
+          "sourceSHA256": "5008d56cac69b34a27e49c02f51aef1673267e36133d115cdce1c900abca9edf",
+          "sourceCrop": [
+            157,
+            10,
+            434,
+            434
+          ],
+          "sha256": "da3e94c0510687db08aba9076a6c4d7ed9d1bae9e1d5ac7d7e604e002808f276",
+          "index": 0
+        },
+        {
+          "file": "assets/demon2-current/left/walk-01.webp",
+          "anchor": [
+            116.0,
+            420.0
+          ],
+          "size": [
+            277,
+            411
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-3d8cf11e-c3cb-4519-b758-66e773ecd719.png",
+          "sourceSHA256": "5008d56cac69b34a27e49c02f51aef1673267e36133d115cdce1c900abca9edf",
+          "sourceCrop": [
+            644,
+            11,
+            921,
+            422
+          ],
+          "sha256": "ac8b57b8e8dedac1279052d9e003df698c03cadb36a85f924d02ef1975d98299",
+          "index": 1
+        },
+        {
+          "file": "assets/demon2-current/left/walk-02.webp",
+          "anchor": [
+            119.0,
+            420.0
+          ],
+          "size": [
+            283,
+            396
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-3d8cf11e-c3cb-4519-b758-66e773ecd719.png",
+          "sourceSHA256": "5008d56cac69b34a27e49c02f51aef1673267e36133d115cdce1c900abca9edf",
+          "sourceCrop": [
+            1124,
+            11,
+            1407,
+            407
+          ],
+          "sha256": "aae1ab6bea02451cc018d48717e2852702f14878f147c9d15c63b44af1fca86e",
+          "index": 2
+        },
+        {
+          "file": "assets/demon2-current/left/walk-03.webp",
+          "anchor": [
+            117.5,
+            420.0
+          ],
+          "size": [
+            281,
+            410
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-3d8cf11e-c3cb-4519-b758-66e773ecd719.png",
+          "sourceSHA256": "5008d56cac69b34a27e49c02f51aef1673267e36133d115cdce1c900abca9edf",
+          "sourceCrop": [
+            164,
+            525,
+            445,
+            935
+          ],
+          "sha256": "51095237eb649e9938b191bd87e96ec545218cf9cd227592711dc786e38f67a6",
+          "index": 3
+        },
+        {
+          "file": "assets/demon2-current/left/walk-04.webp",
+          "anchor": [
+            117.0,
+            420.0
+          ],
+          "size": [
+            275,
+            419
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-3d8cf11e-c3cb-4519-b758-66e773ecd719.png",
+          "sourceSHA256": "5008d56cac69b34a27e49c02f51aef1673267e36133d115cdce1c900abca9edf",
+          "sourceCrop": [
+            638,
+            525,
+            913,
+            944
+          ],
+          "sha256": "f3566ced69e75c6c853463e792651501c3ec746d1786a4288c59c7c6bf96c0ed",
+          "index": 4
+        },
+        {
+          "file": "assets/demon2-current/left/walk-05.webp",
+          "anchor": [
+            118.5,
+            420.0
+          ],
+          "size": [
+            278,
+            419
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-3d8cf11e-c3cb-4519-b758-66e773ecd719.png",
+          "sourceSHA256": "5008d56cac69b34a27e49c02f51aef1673267e36133d115cdce1c900abca9edf",
+          "sourceCrop": [
+            1117,
+            525,
+            1395,
+            944
+          ],
+          "sha256": "47da69f263d27e6d096d0151ee42b4b357cb7ebcb6505abe53f3cc6dfb1e5dee",
+          "index": 5
+        }
+      ],
+      "attack": [
+        {
+          "file": "assets/demon2-current/left/attack-00.webp",
+          "anchor": [
+            120.0,
+            433.27659574468083
+          ],
+          "size": [
+            286,
+            429
+          ],
+          "resolutionScale": 0.9690721649484536,
+          "source": "generated_images/exec-97f12262-4dea-441e-babd-72c42b91850a.png",
+          "sourceSHA256": "c3f92a948791aac6656ea27bafdcafda7350483d171dbf70bd05494f9eab75d7",
+          "sourceCrop": [
+            142,
+            15,
+            428,
+            444
+          ],
+          "sha256": "77ead459eb9d6910e47a7028148bd20a14a42df2df7921a97c69cf4b2e218a38",
+          "index": 0
+        },
+        {
+          "file": "assets/demon2-current/left/attack-01.webp",
+          "anchor": [
+            120.0,
+            433.27659574468083
+          ],
+          "size": [
+            287,
+            429
+          ],
+          "resolutionScale": 0.9690721649484536,
+          "source": "generated_images/exec-97f12262-4dea-441e-babd-72c42b91850a.png",
+          "sourceSHA256": "c3f92a948791aac6656ea27bafdcafda7350483d171dbf70bd05494f9eab75d7",
+          "sourceCrop": [
+            654,
+            15,
+            941,
+            444
+          ],
+          "sha256": "420becd8a8a5288359e5ca6b19e0238c1b8d08241af0bb3b5b707e6f61c9ed5d",
+          "index": 1
+        },
+        {
+          "file": "assets/demon2-current/left/attack-02.webp",
+          "anchor": [
+            211.5,
+            433.27659574468083
+          ],
+          "size": [
+            379,
+            429
+          ],
+          "resolutionScale": 0.9690721649484536,
+          "source": "generated_images/exec-97f12262-4dea-441e-babd-72c42b91850a.png",
+          "sourceSHA256": "c3f92a948791aac6656ea27bafdcafda7350483d171dbf70bd05494f9eab75d7",
+          "sourceCrop": [
+            1075,
+            15,
+            1454,
+            444
+          ],
+          "sha256": "d4d93bf4e8701c7fa9a0de82ad93b352a196c9f1e43cae5c630def821dff8034",
+          "index": 2
+        },
+        {
+          "file": "assets/demon2-current/left/attack-03.webp",
+          "anchor": [
+            209.5,
+            433.27659574468083
+          ],
+          "size": [
+            375,
+            429
+          ],
+          "resolutionScale": 0.9690721649484536,
+          "source": "generated_images/exec-97f12262-4dea-441e-babd-72c42b91850a.png",
+          "sourceSHA256": "c3f92a948791aac6656ea27bafdcafda7350483d171dbf70bd05494f9eab75d7",
+          "sourceCrop": [
+            53,
+            527,
+            428,
+            956
+          ],
+          "sha256": "23383b9d83c5ce088f783b61c657ea9d8dc9a578b318d6a7ce93897bdbf45f0f",
+          "index": 3
+        },
+        {
+          "file": "assets/demon2-current/left/attack-04.webp",
+          "anchor": [
+            120.5,
+            433.27659574468083
+          ],
+          "size": [
+            286,
+            429
+          ],
+          "resolutionScale": 0.9690721649484536,
+          "source": "generated_images/exec-97f12262-4dea-441e-babd-72c42b91850a.png",
+          "sourceSHA256": "c3f92a948791aac6656ea27bafdcafda7350483d171dbf70bd05494f9eab75d7",
+          "sourceCrop": [
+            654,
+            527,
+            940,
+            956
+          ],
+          "sha256": "4eb3f0874fc2c089354b050778529ad6aee912ffc0e4da8205bdec528d214788",
+          "index": 4
+        },
+        {
+          "file": "assets/demon2-current/left/attack-05.webp",
+          "anchor": [
+            120.5,
+            433.27659574468083
+          ],
+          "size": [
+            286,
+            429
+          ],
+          "resolutionScale": 0.9690721649484536,
+          "source": "generated_images/exec-97f12262-4dea-441e-babd-72c42b91850a.png",
+          "sourceSHA256": "c3f92a948791aac6656ea27bafdcafda7350483d171dbf70bd05494f9eab75d7",
+          "sourceCrop": [
+            1166,
+            527,
+            1452,
+            956
+          ],
+          "sha256": "9249b683679ca0aaf46c245b4eee552ddc972fd2438f97fd2cfd7d3d33f8b2a6",
+          "index": 5
+        }
+      ],
+      "walkResolutionScale": 1,
+      "attackResolutionScale": 0.9690721649484536,
+      "referenceBodyHeight": 416,
+      "rest": {
+        "file": "assets/demon2-current/left/walk-00.webp",
+        "anchor": [
+          120.0,
+          420.0
+        ],
+        "size": [
+          277,
+          424
+        ],
+        "resolutionScale": 1,
+        "source": "generated_images/exec-3d8cf11e-c3cb-4519-b758-66e773ecd719.png",
+        "sourceSHA256": "5008d56cac69b34a27e49c02f51aef1673267e36133d115cdce1c900abca9edf",
+        "sourceCrop": [
+          157,
+          10,
+          434,
+          434
+        ],
+        "sha256": "da3e94c0510687db08aba9076a6c4d7ed9d1bae9e1d5ac7d7e604e002808f276",
+        "index": 0
+      }
+    },
+    "right": {
+      "worldBodyHeight": 161.24,
+      "worldFootOffset": 68,
+      "centerOffset": 15.5,
+      "walk": [
+        {
+          "file": "assets/demon2-current/right/walk-00.webp",
+          "anchor": [
+            170.0,
+            440.0
+          ],
+          "size": [
+            299,
+            444
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-b1ccc111-ca77-489a-8c69-3ae388a8c98f.png",
+          "sourceSHA256": "68d36f85b7d2c5b1bea51f211d4d1bef50a6762e95cb8217faf0f151d607ad32",
+          "sourceCrop": [
+            130,
+            10,
+            429,
+            454
+          ],
+          "sha256": "20c780e09687b9372ae6a70e36628eed9649d05c2a3300629587da89f047ee5d",
+          "index": 0
+        },
+        {
+          "file": "assets/demon2-current/right/walk-01.webp",
+          "anchor": [
+            163.5,
+            440.0
+          ],
+          "size": [
+            293,
+            454
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-b1ccc111-ca77-489a-8c69-3ae388a8c98f.png",
+          "sourceSHA256": "68d36f85b7d2c5b1bea51f211d4d1bef50a6762e95cb8217faf0f151d607ad32",
+          "sourceCrop": [
+            616,
+            10,
+            909,
+            464
+          ],
+          "sha256": "fd9ced659b03b3cc183535e3e705b3984dd5683465880c17ff6575924ee6990c",
+          "index": 1
+        },
+        {
+          "file": "assets/demon2-current/right/walk-02.webp",
+          "anchor": [
+            183.5,
+            440.0
+          ],
+          "size": [
+            312,
+            466
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-b1ccc111-ca77-489a-8c69-3ae388a8c98f.png",
+          "sourceSHA256": "68d36f85b7d2c5b1bea51f211d4d1bef50a6762e95cb8217faf0f151d607ad32",
+          "sourceCrop": [
+            1077,
+            10,
+            1389,
+            476
+          ],
+          "sha256": "d572ab21d396fb2f6af2b539f80f0212bbdf059f0e19a25660d5392af106d49c",
+          "index": 2
+        },
+        {
+          "file": "assets/demon2-current/right/walk-03.webp",
+          "anchor": [
+            188.5,
+            440.0
+          ],
+          "size": [
+            316,
+            459
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-b1ccc111-ca77-489a-8c69-3ae388a8c98f.png",
+          "sourceSHA256": "68d36f85b7d2c5b1bea51f211d4d1bef50a6762e95cb8217faf0f151d607ad32",
+          "sourceCrop": [
+            113,
+            524,
+            429,
+            983
+          ],
+          "sha256": "1351d95271f1a8f2e36cbe0f1239f6f717dae7bb237bc0ae3ceb46b2302a4bd0",
+          "index": 3
+        },
+        {
+          "file": "assets/demon2-current/right/walk-04.webp",
+          "anchor": [
+            170.5,
+            440.0
+          ],
+          "size": [
+            299,
+            446
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-b1ccc111-ca77-489a-8c69-3ae388a8c98f.png",
+          "sourceSHA256": "68d36f85b7d2c5b1bea51f211d4d1bef50a6762e95cb8217faf0f151d607ad32",
+          "sourceCrop": [
+            610,
+            523,
+            909,
+            969
+          ],
+          "sha256": "a5ce2e7cde5850270f409bcbee42f83477bdbdb8f85473534b6ab483533eae01",
+          "index": 4
+        },
+        {
+          "file": "assets/demon2-current/right/walk-05.webp",
+          "anchor": [
+            171.0,
+            440.0
+          ],
+          "size": [
+            299,
+            444
+          ],
+          "resolutionScale": 1,
+          "source": "generated_images/exec-b1ccc111-ca77-489a-8c69-3ae388a8c98f.png",
+          "sourceSHA256": "68d36f85b7d2c5b1bea51f211d4d1bef50a6762e95cb8217faf0f151d607ad32",
+          "sourceCrop": [
+            1091,
+            523,
+            1390,
+            967
+          ],
+          "sha256": "ef3d62114a26d395f51f97f278df806b3c7e7939c0a0ccdb974ae258eb62ea0e",
+          "index": 5
+        }
+      ],
+      "attack": [
+        {
+          "file": "assets/demon2-current/right/attack-00.webp",
+          "anchor": [
+            167.5,
+            438.94939759036146
+          ],
+          "size": [
+            293,
+            450
+          ],
+          "resolutionScale": 1.002415458937198,
+          "source": "generated_images/exec-1b1482f7-d3c0-47bc-9633-22906b386a17.png",
+          "sourceSHA256": "0d453430be67892a068ab8b4e9921a084903d89eff5d9d3a9258a6a7b0ec07ed",
+          "sourceCrop": [
+            126,
+            8,
+            419,
+            458
+          ],
+          "sha256": "0665f40a8a2f846179bd6637caa577de3c086dda33b1d580c225dec821b90d78",
+          "index": 0
+        },
+        {
+          "file": "assets/demon2-current/right/attack-01.webp",
+          "anchor": [
+            182.0,
+            438.94939759036146
+          ],
+          "size": [
+            306,
+            449
+          ],
+          "resolutionScale": 1.002415458937198,
+          "source": "generated_images/exec-1b1482f7-d3c0-47bc-9633-22906b386a17.png",
+          "sourceSHA256": "0d453430be67892a068ab8b4e9921a084903d89eff5d9d3a9258a6a7b0ec07ed",
+          "sourceCrop": [
+            587,
+            9,
+            893,
+            458
+          ],
+          "sha256": "58c5f6b40ed3b145a18686bf4ec235784bd7940e0e852759b51a25f52b84fc7b",
+          "index": 1
+        },
+        {
+          "file": "assets/demon2-current/right/attack-02.webp",
+          "anchor": [
+            172.0,
+            438.94939759036146
+          ],
+          "size": [
+            412,
+            450
+          ],
+          "resolutionScale": 1.002415458937198,
+          "source": "generated_images/exec-1b1482f7-d3c0-47bc-9633-22906b386a17.png",
+          "sourceSHA256": "0d453430be67892a068ab8b4e9921a084903d89eff5d9d3a9258a6a7b0ec07ed",
+          "sourceCrop": [
+            1058,
+            8,
+            1470,
+            458
+          ],
+          "sha256": "e738fa34e5b3b11c40f35e605a22ca972ab0a5a3168105962c37fdfbfccbfd8c",
+          "index": 2
+        },
+        {
+          "file": "assets/demon2-current/right/attack-03.webp",
+          "anchor": [
+            174.5,
+            438.94939759036146
+          ],
+          "size": [
+            417,
+            449
+          ],
+          "resolutionScale": 1.002415458937198,
+          "source": "generated_images/exec-1b1482f7-d3c0-47bc-9633-22906b386a17.png",
+          "sourceSHA256": "0d453430be67892a068ab8b4e9921a084903d89eff5d9d3a9258a6a7b0ec07ed",
+          "sourceCrop": [
+            110,
+            521,
+            527,
+            970
+          ],
+          "sha256": "b7348aace2df3dd70899de434eb0cd3906b0f8581afb4c67456b7ef7ff787e28",
+          "index": 3
+        },
+        {
+          "file": "assets/demon2-current/right/attack-04.webp",
+          "anchor": [
+            180.0,
+            438.94939759036146
+          ],
+          "size": [
+            304,
+            448
+          ],
+          "resolutionScale": 1.002415458937198,
+          "source": "generated_images/exec-1b1482f7-d3c0-47bc-9633-22906b386a17.png",
+          "sourceSHA256": "0d453430be67892a068ab8b4e9921a084903d89eff5d9d3a9258a6a7b0ec07ed",
+          "sourceCrop": [
+            589,
+            522,
+            893,
+            970
+          ],
+          "sha256": "dcbf400c092a02596f6504d27224980a1e98f88630d5560b4306c8266dfda378",
+          "index": 4
+        },
+        {
+          "file": "assets/demon2-current/right/attack-05.webp",
+          "anchor": [
+            170.0,
+            438.94939759036146
+          ],
+          "size": [
+            300,
+            450
+          ],
+          "resolutionScale": 1.002415458937198,
+          "source": "generated_images/exec-1b1482f7-d3c0-47bc-9633-22906b386a17.png",
+          "sourceSHA256": "0d453430be67892a068ab8b4e9921a084903d89eff5d9d3a9258a6a7b0ec07ed",
+          "sourceCrop": [
+            1064,
+            520,
+            1364,
+            970
+          ],
+          "sha256": "3a35f9fa8f9c594ba0011e67eb1b345f208c03fa3f4ba1fe572aa0c455911029",
+          "index": 5
+        }
+      ],
+      "walkResolutionScale": 1,
+      "attackResolutionScale": 1.002415458937198,
+      "referenceBodyHeight": 436,
+      "rest": {
+        "file": "assets/demon2-current/right/walk-00.webp",
+        "anchor": [
+          170.0,
+          440.0
+        ],
+        "size": [
+          299,
+          444
+        ],
+        "resolutionScale": 1,
+        "source": "generated_images/exec-b1ccc111-ca77-489a-8c69-3ae388a8c98f.png",
+        "sourceSHA256": "68d36f85b7d2c5b1bea51f211d4d1bef50a6762e95cb8217faf0f151d607ad32",
+        "sourceCrop": [
+          130,
+          10,
+          429,
+          454
+        ],
+        "sha256": "20c780e09687b9372ae6a70e36628eed9649d05c2a3300629587da89f047ee5d",
+        "index": 0
+      }
+    }
+  },
+  "walkCycleProvenance": "Native Troll.poseKey -> walkKey(base,12), two original frames =24 world units; six new poses subdivide same travel cycle."
+}
