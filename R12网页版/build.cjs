@@ -1,5 +1,5 @@
 'use strict';
-// 把 R12-PF3 微信客户端（client/，一个字节不改）打成可以放到网页上的几个分包。
+// 把 R12 微信客户端（client/，一个字节不改）打成可以放到网页上的几个分包。
 // 用法：node build.cjs <client 目录> <输出目录>
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const [, , CLIENT, OUT] = process.argv;
@@ -25,7 +25,8 @@ for (const f of all) (f.endsWith('.js') ? owner(f).js : owner(f).data).push(f);
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(path.join(OUT, 'p'), { recursive: true });
 const emit = (dir, stem, ext, buf) => { const n = dir + stem + '-' + hash(buf) + ext; fs.writeFileSync(path.join(OUT, n), buf); return n; };
-const M = { build: JSON.parse(fs.readFileSync(path.join(CLIENT, 'release.json'), 'utf8')).diagnosticBuild, appid: JSON.parse(fs.readFileSync(path.join(CLIENT, 'project.config.json'), 'utf8')).appid, types: ['', 'image/png', 'image/jpeg', 'image/webp'], packs: {}, chunks: [], files: {} };
+const VERSION = /R12-\w+(?=-CLAUDE)/.exec(fs.readFileSync(path.join(CLIENT, 'single-player-build.js'), 'utf8'))[0];
+const M = { version: VERSION, build: JSON.parse(fs.readFileSync(path.join(CLIENT, 'release.json'), 'utf8')).diagnosticBuild, appid: JSON.parse(fs.readFileSync(path.join(CLIENT, 'project.config.json'), 'utf8')).appid, types: ['', 'image/png', 'image/jpeg', 'image/webp'], packs: {}, chunks: [], files: {} };
 for (const p of packs) {
   const stem = p.name || 'main', entry = M.packs[p.name] = { root: p.root, code: null, codeBytes: 0, chunks: [] };
   if (p.js.length) {
@@ -49,6 +50,6 @@ for (const p of packs) {
 for (const f of all) if (f.endsWith('.js')) M.files[f] = [-1, 0, fs.statSync(path.join(CLIENT, f)).size, 0];
 const man = emit('', 'manifest', '.js', Buffer.from('window.R12_MANIFEST=' + JSON.stringify(M) + ';\n'));
 const host = emit('', 'host', '.js', fs.readFileSync(path.join(HERE, 'host.js')));
-fs.writeFileSync(path.join(OUT, 'index.html'), fs.readFileSync(path.join(HERE, 'index.html'), 'utf8').replace('%MANIFEST%', man).replace('%HOST%', host));
+fs.writeFileSync(path.join(OUT, 'index.html'), fs.readFileSync(path.join(HERE, 'index.html'), 'utf8').replace('%MANIFEST%', man).replace('%HOST%', host).replace(/%VERSION%/g, VERSION));
 const bytes = walk(OUT).reduce((n, f) => n + fs.statSync(f).size, 0);
 console.log(all.length + ' 个客户端文件 → ' + walk(OUT).length + ' 个网页文件，' + (bytes / 1e6).toFixed(1) + ' MB');

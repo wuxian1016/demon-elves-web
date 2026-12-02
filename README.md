@@ -4,7 +4,7 @@
 
 | 试玩 | 是什么 | 说明在哪 |
 |---|---|---|
-| <https://wuxian1016.github.io/demon-elves-web/r12/> | 微信小游戏 **R12-PF3** 的网页测试版：客户端代码和素材与微信版逐字节相同，只在外面加了一层浏览器外壳 | `R12网页版/README.md` |
+| <https://wuxian1016.github.io/demon-elves-web/r12/> | 微信小游戏 **R12-PF4** 的网页测试版：客户端代码和素材与微信版逐字节相同，只在外面加了一层浏览器外壳 | `R12网页版/README.md` |
 | <https://wuxian1016.github.io/demon-elves-web/> | 新画面网页版 **R79-PF1** | 本文件下面 |
 
 # 新画面网页版 R79-PF1

@@ -2,6 +2,7 @@
 
 试玩：<https://wuxian1016.github.io/demon-elves-web/r12/>（iPhone Safari、电脑浏览器都可以）。
 
+- 当前版本：R12-PF4。
 - 游戏代码和素材来自微信客户端（公开仓库 `wuxian1016/demon-and-elves` 的 `client/`），**一个字节不改**，只是打成了分包。`verify.cjs` 会逐文件核对。
 - `host.js` 是浏览器外壳：在网页里提供游戏用到的微信接口（画布、触摸、存档、声音、弹窗、分包下载）。没有联机、分享、广告。
 - 存档只存在浏览器里（IndexedDB 和 localStorage），和微信版、R79 网页版隔离。

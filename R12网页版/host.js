@@ -1,9 +1,9 @@
 'use strict';
-// R12-PF3 网页外壳：在普通浏览器里提供游戏用到的微信接口。游戏代码和素材来自微信客户端，一个字节不改。
+// R12 网页外壳：在普通浏览器里提供游戏用到的微信接口。游戏代码和素材来自微信客户端，一个字节不改。
 // 网址参数：?canvas=cpu 让所有画布走 CPU；?redraw=off 关掉「省电重画」（用来前后对比）。
 (function () {
   const M = window.R12_MANIFEST, Q = new URLSearchParams(location.search), CPU = Q.get('canvas') === 'cpu', REDRAW_OFF = Q.get('redraw') === 'off';
-  const PREFIX = 'demon-elves-r12:', USER = 'wxfile://usr', LABEL = 'R12-PF3-CLAUDE · 单人测试 · 模式待确认';
+  const PREFIX = 'demon-elves-r12:', USER = 'wxfile://usr', LABEL = /^(R12-\w+)-CLAUDE · 单人测试 · 模式待确认/;
   const $ = id => document.getElementById(id), sleep = ms => new Promise(r => setTimeout(r, ms));
 
   // ---- 加载界面 ----
@@ -289,7 +289,8 @@
     defs[key].call(undefined, n => { const p = norm(dir + n); return run(/\.[a-z0-9]+$/i.test(p.slice(p.lastIndexOf('/') + 1)) && defs[p] ? p : p + '.js'); }, m, m.exports);
     if (key === 'runtime.js') {
       const rt = m.exports.runtime, text = rt.nativeText;
-      rt.nativeText = v => text(typeof v === 'string' && v.startsWith(LABEL) ? 'R12-PF3 网页测试版' + v.slice(LABEL.length) : v); // 首页标签写明是网页
+      const label = v => { v = v.replace(LABEL, '$1 网页测试版'); return REDRAW_OFF ? v.replace('关(不支持)', '关(手动)') : v; };
+      rt.nativeText = v => text(typeof v === 'string' && v.startsWith('R12-') ? label(v) : v); // 首页标签写明是网页
       if (REDRAW_OFF) m.exports.window.dirtyRedrawOffBN = true;
       window.r12Web = { build: M.build, env: m.exports, get game() { return m.exports.window.game; } }; // 调试用
     }
