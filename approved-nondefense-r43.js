@@ -5,7 +5,10 @@ window.installApprovedNonDefenseR43=async function({win,g,manifest,load}){
   // original silhouette, ink, highlights, roof hue and translucent ground.
   const toneAudit=[];
   const smooth=q=>{q=Math.max(0,Math.min(1,q));return q*q*(3-2*q)};
-  for(const [level,seq] of Object.entries(families.exchange||{}))if(+level<=3)for(const z of seq){
+  // R79-PF3: the exchange files now carry the town palette themselves (HQ moss-green roof, warm cream stone,
+  // honey wood at the family's brightness), so this midtone lift would only wash them out. Off.
+  const exchangeToneLiftR79PF3=false;
+  for(const [level,seq] of Object.entries(exchangeToneLiftR79PF3?(families.exchange||{}):{}))if(+level<=3)for(const z of seq){
     const old=images.get(z.path),density=old.width/z.size[0],raster=document.createElement('canvas');
     const w=raster.width=old.width,h=raster.height=old.height,rc=raster.getContext('2d',{willReadFrequently:true});
     rc.imageSmoothingEnabled=false;rc.drawImage(old,0,0);

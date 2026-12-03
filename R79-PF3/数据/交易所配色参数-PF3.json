@@ -1,0 +1,182 @@
+{
+ "revision": "R79-PF3",
+ "roofRamp": "moss-green tiles sampled from assets/r43-approved-nondefense/house-1-0.png (HQ), luminance-percentile mapped",
+ "stoneWarm": {
+  "hue": 19,
+  "satAdd": 40,
+  "amount": 1.0
+ },
+ "common": {
+  "wood_lift": [
+   1.08,
+   10
+  ],
+  "shadow_lift": 18,
+  "sat_all": 1.0,
+  "gold": [
+   1.06,
+   8
+  ],
+  "cream": 4
+ },
+ "perLevel": {
+  "1": {
+   "shadow_lift": 18,
+   "wood_lift": [
+    1.08,
+    10
+   ],
+   "cream": 4,
+   "sat_all": 1.0,
+   "gold": [
+    1.06,
+    8
+   ]
+  },
+  "2": {
+   "shadow_lift": 18,
+   "wood_lift": [
+    1.08,
+    10
+   ],
+   "interior": [
+    118,
+    150,
+    16
+   ],
+   "gold": [
+    1.06,
+    8
+   ],
+   "cream": 4,
+   "sat_all": 1.0
+  },
+  "3": {
+   "shadow_lift": 18,
+   "wood_lift": [
+    1.08,
+    10
+   ],
+   "interior": [
+    124,
+    140,
+    18
+   ],
+   "gold": [
+    1.06,
+    8
+   ],
+   "roof_min_s": 14,
+   "cream": 4,
+   "sat_all": 1.0
+  }
+ },
+ "runtimeMidtoneLift": "off (approved-nondefense-r43.js) - the files carry the final colours",
+ "files": [
+  {
+   "file": "assets/r43-approved-nondefense/exchange-1-0.png",
+   "level": 1,
+   "source": "art/exchange/orig/r43-approved-nondefense__exchange-1-0.png",
+   "edgePass": false,
+   "bytes": 63399
+  },
+  {
+   "file": "assets/r43-approved-nondefense/exchange-1-1.png",
+   "level": 1,
+   "source": "art/exchange/orig/r43-approved-nondefense__exchange-1-1.png",
+   "edgePass": false,
+   "bytes": 58396
+  },
+  {
+   "file": "assets/r43-approved-nondefense/exchange-1-2.png",
+   "level": 1,
+   "source": "art/exchange/orig/r43-approved-nondefense__exchange-1-2.png",
+   "edgePass": false,
+   "bytes": 62285
+  },
+  {
+   "file": "assets/r43-approved-nondefense/exchange-1-3.png",
+   "level": 1,
+   "source": "art/exchange/orig/r43-approved-nondefense__exchange-1-3.png",
+   "edgePass": false,
+   "bytes": 63434
+  },
+  {
+   "file": "assets/r43-approved-nondefense/exchange-2-0.png",
+   "level": 2,
+   "source": "art/exchange/orig/r43-approved-nondefense__exchange-2-0.png",
+   "edgePass": false,
+   "bytes": 74320
+  },
+  {
+   "file": "assets/r43-approved-nondefense/exchange-3-0.png",
+   "level": 3,
+   "source": "art/exchange/orig/r43-approved-nondefense__exchange-3-0.png",
+   "edgePass": false,
+   "bytes": 82543
+  },
+  {
+   "file": "assets/buildings/exchange-1.webp",
+   "level": 1,
+   "source": "art/exchange/orig/buildings__exchange-1.webp",
+   "edgePass": false,
+   "bytes": 147390
+  },
+  {
+   "file": "assets/buildings/exchange-2.webp",
+   "level": 2,
+   "source": "art/exchange/orig/buildings__exchange-2.webp",
+   "edgePass": false,
+   "bytes": 286720
+  },
+  {
+   "file": "assets/buildings/exchange-3.webp",
+   "level": 3,
+   "source": "art/exchange/orig/buildings__exchange-3.webp",
+   "edgePass": false,
+   "bytes": 260032
+  },
+  {
+   "file": "assets/placement/exchange/00.webp",
+   "level": 1,
+   "source": "art/exchange/orig/placement__exchange__00.webp",
+   "edgePass": true,
+   "bytes": 89506
+  },
+  {
+   "file": "assets/placement/exchange/01.webp",
+   "level": 1,
+   "source": "art/exchange/orig/placement__exchange__01.webp",
+   "edgePass": true,
+   "bytes": 84956
+  },
+  {
+   "file": "assets/placement/exchange/02.webp",
+   "level": 1,
+   "source": "art/exchange/orig/placement__exchange__02.webp",
+   "edgePass": true,
+   "bytes": 87866
+  },
+  {
+   "file": "assets/placement/exchange/03.webp",
+   "level": 1,
+   "source": "art/exchange/orig/placement__exchange__03.webp",
+   "edgePass": true,
+   "bytes": 89310
+  },
+  {
+   "file": "assets/static-v20/exchange-2.png",
+   "level": 2,
+   "source": "art/exchange/orig/static-v20__exchange-2.png",
+   "edgePass": true,
+   "bytes": 190053
+  },
+  {
+   "file": "assets/static-v20/exchange-3.png",
+   "level": 3,
+   "source": "art/exchange/orig/static-v20__exchange-3.png",
+   "edgePass": true,
+   "bytes": 316737
+  }
+ ]
+}

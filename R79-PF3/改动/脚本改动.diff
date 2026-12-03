@@ -1,0 +1,25 @@
+--- R79-PF2/approved-nondefense-r43.js	2026-12-03 21:31:32
++++ R79-PF3/approved-nondefense-r43.js	2026-12-03 21:31:32
+@@ -5,7 +5,10 @@
+   // original silhouette, ink, highlights, roof hue and translucent ground.
+   const toneAudit=[];
+   const smooth=q=>{q=Math.max(0,Math.min(1,q));return q*q*(3-2*q)};
+-  for(const [level,seq] of Object.entries(families.exchange||{}))if(+level<=3)for(const z of seq){
++  // R79-PF3: the exchange files now carry the town palette themselves (HQ moss-green roof, warm cream stone,
++  // honey wood at the family's brightness), so this midtone lift would only wash them out. Off.
++  const exchangeToneLiftR79PF3=false;
++  for(const [level,seq] of Object.entries(exchangeToneLiftR79PF3?(families.exchange||{}):{}))if(+level<=3)for(const z of seq){
+     const old=images.get(z.path),density=old.width/z.size[0],raster=document.createElement('canvas');
+     const w=raster.width=old.width,h=raster.height=old.height,rc=raster.getContext('2d',{willReadFrequently:true});
+     rc.imageSmoothingEnabled=false;rc.drawImage(old,0,0);
+--- R79-PF2/web-host.js	2026-12-03 21:31:32
++++ R79-PF3/web-host.js	2026-12-03 21:31:32
+@@ -86,7 +86,7 @@
+ await webLoadProgress.loadScript('copy-dragon-r65.js');window.copyDragonHookR65=prepareCopyDragonR65(ENGINE_MODULES);await webLoadProgress.loadScript('guide-dragon-r66.js');window.guideDragonHookR66=prepareGuideDragonR66(ENGINE_MODULES);
+ requireModule('game.js');const runtime=requireModule('runtime.js');
+ // Web-only build label; native engine and save namespace are unchanged.
+-const releaseTextR64=runtime.runtime.nativeText;runtime.runtime.nativeText=function(text,...args){return releaseTextR64.call(this,text==='网页新画面 R58 · 单人测试'?'网页新画面 R79-PF2 · 单人测试':text,...args)};runtime.runtime.releaseLabel='网页新画面 R79-PF2 · 单人测试';
++const releaseTextR64=runtime.runtime.nativeText;runtime.runtime.nativeText=function(text,...args){return releaseTextR64.call(this,text==='网页新画面 R58 · 单人测试'?'网页新画面 R79-PF3 · 单人测试':text,...args)};runtime.runtime.releaseLabel='网页新画面 R79-PF3 · 单人测试';
+ window.previewEngine={audit,get game(){return runtime.window.game},runtime};
+ let preparation;ensureVisuals=()=>preparation??=(async()=>{const g=runtime.window.game,T=runtime.window.originalNetwork627.types;
+ await window.loadGuardR70.step('读取初始化依赖',()=>webLoadProgress.prepareDependencies());

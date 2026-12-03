@@ -1,0 +1,63 @@
+{
+ "1": {
+  "roof_hue": 101,
+  "roof_sat": 1.22,
+  "roof_val": [
+   1.16,
+   26
+  ],
+  "shadow_lift": 46,
+  "wood_lift": [
+   1.24,
+   28
+  ],
+  "cream": 8
+ },
+ "2": {
+  "roof_hue": 178,
+  "roof_sat": 1.48,
+  "roof_val": [
+   1.0,
+   4
+  ],
+  "shadow_lift": 52,
+  "wood_lift": [
+   1.26,
+   30
+  ],
+  "interior": [
+   118,
+   150,
+   16
+  ],
+  "gold": [
+   1.12,
+   14
+  ],
+  "cream": 8
+ },
+ "3": {
+  "roof_hue": 135,
+  "roof_sat": 1.25,
+  "roof_val": [
+   1.14,
+   22
+  ],
+  "shadow_lift": 52,
+  "wood_lift": [
+   1.26,
+   30
+  ],
+  "interior": [
+   124,
+   140,
+   18
+  ],
+  "gold": [
+   1.14,
+   18
+  ],
+  "roof_min_s": 14,
+  "cream": 10
+ }
+}

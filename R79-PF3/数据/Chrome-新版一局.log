@@ -1,0 +1,6 @@
+match at 7.0s ['crazy', 8, 0.5, 0.5]
+exchanges [[2063, 3255, 1], [5123, 766, 1], [5432, 7003, 1]] {'wave': 6, 'state': 'hunt', 'hunt': 152}
+draws {"assets/r43-approved-nondefense/exchange-1-0.png L1":111,"assets/r43-approved-nondefense/exchange-2-0.png L2":103,"assets/r43-approved-nondefense/exchange-3-0.png L3":111}
+tone []
+label 网页新画面 R58 · 单人测试
+errors ["console Failed to load resource: the server responded with a status of 404 (File not found)"]

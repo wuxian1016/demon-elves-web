@@ -1,0 +1,6 @@
+ephemeral data store
+occlusion detection off
+T2 {"state":"start","phase":"正在准备首页","hidden":true,"failed":false}
+clicked
+SUMMARY {"done":{"ok":true,"s":{"state":"prep","phase":"正在加载游戏 100%","hidden":true,"failed":false},"matchSec":9},"errs":[],"guard":{"stage":"安装画面 · ghostMechFxR79PF2","failed":false,"errorCode":null,"failureContext":null},"tone":0,"cels":{"1":{"path":"assets/r43-approved-nondefense/exchange-1-0.png","w":244,"h":200,"sat":5456,"green":34,"blue":0,"purple":0,"red":0},"2":{"path":"assets/r43-approved-nondefense/exchange-2-0.png","w":210,"h":202,"sat":6346,"green":32,"blue":0,"purple":0,"red":0},"3":{"path":"assets/r43-approved-nondefense/exchange-3-0.png","w":232,"h":206,"sat":5670,"green":35,"blue":0,"purple":0,"red":0}}}
+RESULT written
