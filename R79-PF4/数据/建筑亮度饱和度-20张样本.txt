@@ -1,0 +1,21 @@
+r43-approved-nondefense__house-1-0             V 161->146  S50 214->149  S90 247->188
+r43-approved-nondefense__houseForPeasants-1-0  V 184->167  S50 202->149  S90 241->183
+r43-approved-nondefense__warehouse-2-0         V 140->129  S50 200->157  S90 250->197
+r43-approved-nondefense__goldMine-1-0          V 157->147  S50 178->132  S90 242->184
+r43-approved-nondefense__exchange-2-0          V 187->168  S50 200->138  S90 255->190
+cannon-l1__0                                   V 186->168  S50 175->130  S90 233->181
+r43-approved-walls__wall-10                    V 188->169  S50 173->123  S90 246->181
+static-staged__iceTower-4                      V 190->178  S50 100-> 78  S90 207->146
+magic-net-l1__mana-rest                        V 200->185  S50 153->114  S90 219->169
+r43-approved-nondefense__repairShop-2-0        V 160->149  S50 116-> 92  S90 239->182
+r43-approved-nondefense__castle-1-0            V 119->115  S50  28-> 31  S90 171->140
+static-staged__tower-4                         V 146->130  S50 182->144  S90 204->165
+r43-approved-nondefense__robotLab-1-0          V 181->167  S50 159->133  S90 249->188
+r43-approved-nondefense__tankFactory-1-0       V 172->157  S50 157->109  S90 230->174
+flags__house-2-3                               V 178->164  S50 169->105  S90 229->174
+static-staged__altar-4                         V 210->189  S50 140->104  S90 231->167
+static-staged__anti-5                          V 164->155  S50 154->113  S90 235->176
+r43-approved-nondefense__goldMine-3-0          V 169->155  S50 188->140  S90 245->190
+static-staged__net-4                           V 156->141  S50 212->147  S90 242->187
+r43-approved-nondefense__house-3-0             V 174->156  S50 186->130  S90 250->188
+mean  V 171->157 (-8%)  S50 164->121 (-26%)  S90 233->178

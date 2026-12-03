@@ -1,0 +1,4 @@
+draws after live {"shots":1141,"draws":257,"impacts":1135,"suppressed":2029,"tankDrawRemoved":0,"errors":0,"lastError":null}
+tank save {"shells":1,"ownDraw":0,"save":"serialized 1243873"}
+audit {"shots":1141,"draws":257,"impacts":1135,"suppressed":2029,"tankDrawRemoved":1,"errors":0,"lastError":null}
+palette {"m":16,"g":113,"s":46,"miss":2,"hooks":[["paintUiFrame588(c,x,y,w,h,badge=true",1],["uiButton504(c,b,color='#284554',orna",1],["drawPressedButton(b){",1],["this.drawSettingsGear514(c,b,G.land?",1],["const maxTitleW=cw-32;",1],["px monospace`",2],["ctx.arc(kx,ky,joy.r*0.42,0,Math.PI*2",1],["b.slot===panel.selected?'#315b43':'#",1]],"err":[]}

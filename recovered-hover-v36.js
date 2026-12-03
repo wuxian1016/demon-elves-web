@@ -21,5 +21,5 @@ window.installRecoveredHoverV36=async function({g,win,load,manifest:M}){
  const gd=win.ghostDirectionalBN,oldElf=gd.drawElf,oldMech=gd.drawMech;
  gd.drawElf=function(c,a,lift,motion,...args){if(a.actionAnim>0)return oldElf.call(this,c,a,lift,motion,...args);return paint(c,a,'ghostelf',lift,motion)};
  gd.drawMech=function(c,a,...args){if(!a.ghostMechBN||a.actionAnim>0||g.ghostCopyBN?.busy(a)||a.ghostRelocateCastBN>0||a.flameTimer>0)return oldMech.call(this,c,a,...args);return paint(c,a,'ghostmech')};
- return {audit,images};
+ return {audit,images,crisp};
 };

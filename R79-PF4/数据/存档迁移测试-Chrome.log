@@ -1,0 +1,34 @@
+old save 1 slot 1 已保存到 1 号档案 · 1 秒 ls 458576
+old save 2 slot 2 已保存到 2 号档案 · 1 秒 ls 920644
+old save 3 slot 3 已保存到 3 号档案 · 1 秒 ls 1377901
+old save 4 slot 1 已保存到 1 号档案 · 1 秒 ls 1922314
+old save 5 slot 2 已保存到 2 号档案 · 1 秒 ls 2470374
+old save 6 slot 3 已保存到 3 号档案 · 1 秒 ls 3020207
+old save 7 slot 1 已保存到 1 号档案 · 1 秒 ls 3567342
+old save 8 slot 2 已保存到 2 号档案 · 1 秒 ls 4105216
+old save 9 slot 3 已保存到 3 号档案 · 1 秒 ls 4652758
+old save 10 slot 1 操作失败，原档案未删除：保存失败，请检查微信存储空间；原存档未覆盖 ls 5200645
+old save 11 slot 2 操作失败，原档案未删除：请检查存储空间 ls 5200645
+old: localStorage files {"resource-three-tier-originals-AZ1/slot-3-1796310336524-3.json": 532183, "forest-saves-v1/slot-1-1796310336845-7.json": 470552, "resource-three-tier-originals-AZ1/slot-3-1796310337462-6.json": 552066, "resource-three-tier-originals-AZ1/slot-1-1796310335881-1.json": 531847, "resource-three-tier-originals-AZ1/slot-1-1796310336843-4.json": 545542, "resource-three-tier-originals-AZ1/slot-1-1796310337721-7.json": 547776, "resource-three-tier-originals-AZ1/slot-2-1796310337155-5.json": 549309, "resource-three-tier-originals-AZ1/slot-2-1796310336221-2.json": 535955, "forest-saves-v1/slot-2-1796310337158-8.json": 460675, "forest-saves-v1/slot-3-1796310337464-9.json": 469919}
+old: list {"notice": "选择要继续游玩的档案", "slots": [{"label": "疯狂 · 无限", "savedAt": 1796310336843, "elapsed": 214}, {"label": "疯狂 · 无限", "savedAt": 1796310337155, "elapsed": 254}, {"label": "疯狂 · 无限", "savedAt": 1796310337462, "elapsed": 294}, null, null, null, null, null, null, null]}
+fix: after migration localStorage {"chars": 4850, "keys": 6, "big": {}} file keys {}
+fix: idb {"forest-saves-v1/slot-1-1796310336845-7.json": 432044, "forest-saves-v1/slot-2-1796310337158-8.json": 423139, "forest-saves-v1/slot-3-1796310337464-9.json": 431653, "resource-three-tier-originals-AZ1/slot-1-1796310335881-1.json": 456797, "resource-three-tier-originals-AZ1/slot-1-1796310336843-4.json": 469252, "resource-three-tier-originals-AZ1/slot-1-1796310337721-7.json": 470734, "resource-three-tier-originals-AZ1/slot-2-1796310336221-2.json": 460409, "resource-three-tier-originals-AZ1/slot-2-1796310337155-5.json": 472403, "resource-three-tier-originals-AZ1/slot-3-1796310336524-3.json": 457197, "resource-three-tier-originals-AZ1/slot-3-1796310337462-6.json": 474736}
+fix: list {"notice": "选择要继续游玩的档案", "slots": [{"label": "疯狂 · 无限", "savedAt": 1796310336843, "elapsed": 214}, {"label": "疯狂 · 无限", "savedAt": 1796310337155, "elapsed": 254}, {"label": "疯狂 · 无限", "savedAt": 1796310337462, "elapsed": 294}, null, null, null, null, null, null, null]}
+fix: load slot 1 {"notice": "已读取 1 号档案 · 4 秒", "saveNotice": "已读取 1 号档案 · 4 秒，点击继续游戏", "state": "hunt", "panelOpen": false}
+fix save slot 4 已保存到 4 号档案 · 1 秒 bytes 435397
+fix save slot 5 已保存到 5 号档案 · 1 秒 bytes 435363
+fix save slot 6 已保存到 6 号档案 · 1 秒 bytes 435254
+fix save slot 7 已保存到 7 号档案 · 1 秒 bytes 435394
+fix save slot 8 已保存到 8 号档案 · 1 秒 bytes 409238
+fix save slot 9 已保存到 9 号档案 · 1 秒 bytes 409411
+fix save slot 10 已保存到 10 号档案 · 1 秒 bytes 409364
+fix save slot 1 已保存到 1 号档案 · 1 秒 bytes 409119
+fix save slot 2 已保存到 2 号档案 · 1 秒 bytes 409214
+fix save slot 3 已保存到 3 号档案 · 1 秒 bytes 409328
+fix save slot 1 已保存到 1 号档案 · 1 秒 bytes 409484
+fix save slot 2 已保存到 2 号档案 · 1 秒 bytes 409306
+fix: localStorage {"chars": 6711, "keys": 6, "big": {}}
+fix: idb {"forest-saves-v1/slot-1-1796310345759-11.json": 409484, "forest-saves-v1/slot-10-1796310345352-7.json": 409364, "forest-saves-v1/slot-2-1796310345863-12.json": 409306, "forest-saves-v1/slot-3-1796310345657-10.json": 409328, "forest-saves-v1/slot-4-1796310344701-1.json": 435397, "forest-saves-v1/slot-5-1796310344825-2.json": 435363, "forest-saves-v1/slot-6-1796310344937-3.json": 435254, "forest-saves-v1/slot-7-1796310345045-4.json": 435394, "forest-saves-v1/slot-8-1796310345148-5.json": 409238, "forest-saves-v1/slot-9-1796310345250-6.json": 409411, "resource-three-tier-originals-AZ1/slot-1-1796310335881-1.json": 456797, "resource-three-tier-originals-AZ1/slot-1-1796310336843-4.json": 469252, "resource-three-tier-originals-AZ1/slot-1-1796310337721-7.json": 470734, "resource-three-tier-originals-AZ1/slot-2-1796310336221-2.json": 460409, "resource-three-tier-originals-AZ1/slot-2-1796310337155-5.json": 472403, "resource-three-tier-originals-AZ1/slot-3-1796310336524-3.json": 457197, "resource-three-tier-originals-AZ1/slot-3-1796310337462-6.json": 474736}
+fix reload: list {"notice": "选择要继续游玩的档案", "slots": [{"label": "疯狂 · 无限", "savedAt": 1796310345759, "elapsed": 389}, {"label": "疯狂 · 无限", "savedAt": 1796310345862, "elapsed": 404}, {"label": "疯狂 · 无限", "savedAt": 1796310345655, "elapsed": 374}, {"label": "疯狂 · 无限", "savedAt": 1796310344701, "elapsed": 239}, {"label": "疯狂 · 无限", "savedAt": 1796310344825, "elapsed": 254}, {"label": "疯狂 · 无限", "savedAt": 1796310344937, "elapsed": 269}, {"label": "疯狂 · 无限", "savedAt": 1796310345045, "elapsed": 284}, {"label": "疯狂 · 无限", "savedAt": 1796310345148, "elapsed": 299}, {"label": "疯狂 · 无限", "savedAt": 1796310345250, "elapsed": 314}, {"label": "疯狂 · 无限", "savedAt": 1796310345352, "elapsed": 329}]}
+fix reload: load slot 10 {"notice": "已读取 10 号档案 · 4 秒", "saveNotice": "已读取 10 号档案 · 4 秒，点击继续游戏", "state": "hunt", "panelOpen": false}
+errors ["console.error Failed to load resource: the server responded with a status of 404 (File not found)"]

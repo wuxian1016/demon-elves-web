@@ -1,0 +1,24 @@
+<!doctype html><html><body style="margin:0"><iframe id="f" style="width:390px;height:844px;border:0"></iframe><script>
+// R79-PF3 WebKit probe: from-zero start with 8 allies; done only when the loading screen is gone (or failed);
+// then checks the exchange cels decoded in WebKit and their roofs are the new moss green (not PF2 blue/red/purple).
+const send = s => window.webkit?.messageHandlers?.log?.postMessage(String(s)); const sleep = ms => new Promise(r => setTimeout(r, ms));
+const f = document.getElementById('f'); f.src = 'index.html' + location.search;
+(async () => { const errs = []; const t0 = performance.now();
+ f.addEventListener('load', () => { try { f.contentWindow.addEventListener('error', e => errs.push('E ' + e.message + ' @' + e.filename + ':' + e.lineno)); f.contentWindow.addEventListener('unhandledrejection', e => errs.push('R ' + String(e.reason && (e.reason.stack || e.reason)).slice(0, 300))); } catch (e) { errs.push('X ' + e); } });
+ const st = () => { try { const W = f.contentWindow; return { state: W.previewEngine?.game?.state, phase: W.document.getElementById('load-phase')?.textContent, hidden: W.document.getElementById('loading')?.hidden, failed: W.document.getElementById('loading')?.classList.contains('failed') }; } catch (e) { return { err: String(e) }; } };
+ let clicked = false, tClick = 0, done = null;
+ for (let i = 0; i < 120; i++) { await sleep(2000); const s = st();
+  if (i % 5 === 0) send('T' + Math.round((performance.now() - t0) / 1000) + ' ' + JSON.stringify(s));
+  if (!clicked && s.hidden && s.state === 'start') { clicked = true; tClick = performance.now(); const W = f.contentWindow, g = W.previewEngine.game; for (let k = 0; k < 8; k++) if (!g.allySlots[k]) g.toggleAllySlot(k, true); const b = g.getStartActionButtons().find(x => x.id === 'startGame'), c = W.document.getElementById('game'), PE = W.PointerEvent; c.dispatchEvent(new PE('pointerdown', { pointerId: 7, clientX: b.x + b.w / 2, clientY: b.y + b.h / 2, bubbles: true, isPrimary: true, pointerType: 'touch' })); c.dispatchEvent(new PE('pointerup', { pointerId: 7, clientX: b.x + b.w / 2, clientY: b.y + b.h / 2, bubbles: true, isPrimary: true, pointerType: 'touch' })); send('clicked'); continue; }
+  if (clicked && s.failed) { done = { ok: false, s }; break; }
+  if (clicked && s.hidden && (s.state === 'prep' || s.state === 'hunt')) { await sleep(3000); const s2 = st(); done = { ok: !s2.failed && s2.hidden, s: s2, matchSec: Math.round((performance.now() - tClick) / 100) / 10 }; break; } }
+ const W = f.contentWindow, out = { done, errs: errs.slice(0, 8) };
+ try { const G = W.loadGuardR70; out.guard = G && G.snapshot ? (({ stage, failed, errorCode, failureContext }) => ({ stage, failed, errorCode, failureContext }))(G.snapshot()) : null; } catch (e) { out.guard = String(e); }
+ try { const a = W.previewEngine.runtime.window.confirmedNonDefenseArtR43; out.tone = a.toneAudit.length; out.cels = {};
+  for (const lv of ['1', '2', '3']) { const z = a.manifest.families.exchange[lv][0], im = a.images.get(z.path); const w = im.naturalWidth || im.width, h = im.naturalHeight || im.height;
+   const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'); x.drawImage(im, 0, 0); const d = x.getImageData(0, 0, w, Math.round(h * 0.45)).data;
+   let n = 0, green = 0, blue = 0, red = 0, purple = 0; for (let i = 0; i < d.length; i += 4) { if (d[i + 3] < 250) continue; const r = d[i], g = d[i + 1], b = d[i + 2], mx = Math.max(r, g, b), mn = Math.min(r, g, b); if (mx - mn < 60) continue; n++; let hh; if (mx === r) hh = ((g - b) / (mx - mn)) * 60; else if (mx === g) hh = (2 + (b - r) / (mx - mn)) * 60; else hh = (4 + (r - g) / (mx - mn)) * 60; if (hh < 0) hh += 360; if (hh >= 55 && hh < 95) green++; else if (hh >= 190 && hh < 245) blue++; else if (hh >= 255 && hh < 300) purple++; else if (hh >= 330 || hh < 8) red++; }
+   out.cels[lv] = { path: z.path, w, h, sat: n, green: Math.round(100 * green / n), blue: Math.round(100 * blue / n), purple: Math.round(100 * purple / n), red: Math.round(100 * red / n) }; } } catch (e) { out.celErr = String(e); }
+ try { const g = W.previewEngine.game; for (let i = 0; i < 95; i++) { await sleep(1000); } const A = W.uiPaletteAuditR79PF4 || W.previewEngine.runtime.window.uiPaletteAuditR79PF4; out.palette = A && { modules: A.modules, global: A.global, scoped: A.scoped, miss: A.scopedMissed, hooks: A.hooks.map(h => h[1]), errors: A.errors }; out.proj = W.projArtR79PF4 && W.projArtR79PF4.audit; out.state = g.state; out.hunt = Math.round(g.huntElapsed || 0); } catch (e) { out.auditErr = String(e); }
+ send('SUMMARY ' + JSON.stringify(out)); send('RESULT ' + JSON.stringify(out)); send('__DONE__'); })();
+</script></body></html>

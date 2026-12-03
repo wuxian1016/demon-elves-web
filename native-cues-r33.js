@@ -14,7 +14,8 @@ window.installNativeCuesR33=function({g,T,win,demon2Current}){
   // Native blitCenter('miniRobot') passes a position-only object and scale .25.
   // v7 discarded that argument, drawing full-size escorts over the ghost caster.
   // Honor only that exact native companion route, without changing actors or timing.
-  if(row===3&&args[0]===.25&&!(a instanceof T.Robot)&&Object.keys(a).every(k=>k==='x'||k==='y')){audit.miniNativeScales++;c.save();c.translate(a.x,a.y);c.scale(.25,.25);c.translate(-a.x,-a.y);try{return oldCharacter.call(this,c,a,row,...args)}finally{c.restore()}}
+  // Escorts paint on the bare context: the R46 body measure must not treat orbiting escorts as the robot's body.
+  if(row===3&&args[0]===.25&&!(a instanceof T.Robot)&&Object.keys(a).every(k=>k==='x'||k==='y')){audit.miniNativeScales++;const e=c.canvas?.getContext?.('2d')||c;e.save();e.translate(a.x,a.y);e.scale(.25,.25);e.translate(-a.x,-a.y);try{return oldCharacter.call(this,e,a,row,...args)}finally{e.restore()}}
   if(row!==2||!a.isGhostCopyBN||!a.evolved||a.dragonEvolved)return oldCharacter.call(this,c,a,row,...args);
   const v=demon2Current.select(a),z=v.z,im=demon2Current.images.get(z.file),M=demon2Current.manifest;
   if(!im)throw Error('Missing predecoded stage-two copy body '+z.file);
