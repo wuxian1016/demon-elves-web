@@ -1,0 +1,6870 @@
+[
+ {
+  "file": "aa-higher/L2/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   103462,
+   104932
+  ],
+  "V_median": [
+   157.0,
+   156.0
+  ],
+  "S_median": [
+   154.0,
+   155.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L2/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   103958,
+   105250
+  ],
+  "V_median": [
+   158.0,
+   157.0
+  ],
+  "S_median": [
+   154.0,
+   155.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L2/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   105490,
+   107190
+  ],
+  "V_median": [
+   158.0,
+   156.0
+  ],
+  "S_median": [
+   155.0,
+   156.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L2/04.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   106208,
+   108240
+  ],
+  "V_median": [
+   158.0,
+   157.0
+  ],
+  "S_median": [
+   156.0,
+   157.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L3/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   124404,
+   127062
+  ],
+  "V_median": [
+   159.0,
+   159.0
+  ],
+  "S_median": [
+   163.0,
+   163.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L3/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   125894,
+   127942
+  ],
+  "V_median": [
+   159.0,
+   158.0
+  ],
+  "S_median": [
+   163.0,
+   163.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L3/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   128258,
+   130094
+  ],
+  "V_median": [
+   160.0,
+   159.0
+  ],
+  "S_median": [
+   163.0,
+   163.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L3/04.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   127894,
+   130550
+  ],
+  "V_median": [
+   160.0,
+   159.0
+  ],
+  "S_median": [
+   164.0,
+   164.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L4/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   138554,
+   142088
+  ],
+  "V_median": [
+   162.0,
+   161.0
+  ],
+  "S_median": [
+   171.0,
+   172.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L4/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   139722,
+   142884
+  ],
+  "V_median": [
+   162.0,
+   161.0
+  ],
+  "S_median": [
+   171.0,
+   172.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L4/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   139522,
+   143492
+  ],
+  "V_median": [
+   162.0,
+   160.0
+  ],
+  "S_median": [
+   171.0,
+   172.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L4/04.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   142904,
+   144296
+  ],
+  "V_median": [
+   162.0,
+   161.0
+  ],
+  "S_median": [
+   172.0,
+   172.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L5/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   177366,
+   180384
+  ],
+  "V_median": [
+   159.0,
+   156.0
+  ],
+  "S_median": [
+   163.0,
+   163.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L5/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   179476,
+   181322
+  ],
+  "V_median": [
+   159.0,
+   156.0
+  ],
+  "S_median": [
+   163.0,
+   163.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L5/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   180104,
+   186134
+  ],
+  "V_median": [
+   158.0,
+   156.0
+  ],
+  "S_median": [
+   163.0,
+   163.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L5/04.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   180906,
+   185954
+  ],
+  "V_median": [
+   158.0,
+   156.0
+  ],
+  "S_median": [
+   164.0,
+   164.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L6/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   220096,
+   228262
+  ],
+  "V_median": [
+   160.0,
+   157.0
+  ],
+  "S_median": [
+   167.0,
+   165.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L6/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   218424,
+   228524
+  ],
+  "V_median": [
+   160.0,
+   157.0
+  ],
+  "S_median": [
+   167.0,
+   165.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L6/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   228416,
+   234470
+  ],
+  "V_median": [
+   160.0,
+   158.0
+  ],
+  "S_median": [
+   167.0,
+   165.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "aa-higher/L6/04.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   225764,
+   236166
+  ],
+  "V_median": [
+   160.0,
+   157.0
+  ],
+  "S_median": [
+   168.0,
+   165.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "approved-base-r6/house-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   302190,
+   316344
+  ],
+  "V_median": [
+   171.0,
+   167.0
+  ],
+  "S_median": [
+   204.0,
+   202.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "approved-base-r6/house-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   385846,
+   400890
+  ],
+  "V_median": [
+   180.0,
+   177.0
+  ],
+  "S_median": [
+   176.0,
+   175.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-aa-l1/anti-0.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   85714,
+   92168
+  ],
+  "V_median": [
+   181.0,
+   178.0
+  ],
+  "S_median": [
+   153.0,
+   154.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-aa-l1/anti-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   81956,
+   88166
+  ],
+  "V_median": [
+   179.0,
+   177.0
+  ],
+  "S_median": [
+   152.0,
+   153.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-aa-l1/anti-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   83576,
+   89438
+  ],
+  "V_median": [
+   179.0,
+   177.0
+  ],
+  "S_median": [
+   153.0,
+   154.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-aa-l1/anti-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   82190,
+   88504
+  ],
+  "V_median": [
+   179.0,
+   177.0
+  ],
+  "S_median": [
+   152.0,
+   153.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-aa-l1/anti-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   83466,
+   89808
+  ],
+  "V_median": [
+   179.0,
+   178.0
+  ],
+  "S_median": [
+   153.0,
+   153.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-aa-l1/tower-0.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   76370,
+   83930
+  ],
+  "V_median": [
+   173.0,
+   169.0
+  ],
+  "S_median": [
+   202.0,
+   199.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-aa-l1/tower-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   79244,
+   88904
+  ],
+  "V_median": [
+   171.0,
+   168.0
+  ],
+  "S_median": [
+   203.0,
+   201.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-aa-l1/tower-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   79204,
+   86876
+  ],
+  "V_median": [
+   172.0,
+   168.0
+  ],
+  "S_median": [
+   203.0,
+   201.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-aa-l1/tower-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   80248,
+   87732
+  ],
+  "V_median": [
+   171.0,
+   168.0
+  ],
+  "S_median": [
+   204.0,
+   201.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-aa-l1/tower-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   80912,
+   88638
+  ],
+  "V_median": [
+   172.0,
+   169.0
+  ],
+  "S_median": [
+   203.0,
+   201.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L2/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   105534,
+   110282
+  ],
+  "V_median": [
+   150.0,
+   146.0
+  ],
+  "S_median": [
+   184.0,
+   184.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L2/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   101684,
+   106726
+  ],
+  "V_median": [
+   148.0,
+   145.0
+  ],
+  "S_median": [
+   185.0,
+   185.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L2/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   100490,
+   106194
+  ],
+  "V_median": [
+   149.0,
+   145.0
+  ],
+  "S_median": [
+   185.0,
+   184.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L2/04.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   101982,
+   106684
+  ],
+  "V_median": [
+   149.0,
+   145.0
+  ],
+  "S_median": [
+   185.0,
+   185.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L3/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   125946,
+   132216
+  ],
+  "V_median": [
+   152.0,
+   148.0
+  ],
+  "S_median": [
+   181.0,
+   180.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L3/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   123982,
+   132120
+  ],
+  "V_median": [
+   150.0,
+   147.0
+  ],
+  "S_median": [
+   182.0,
+   181.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L3/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   123038,
+   131598
+  ],
+  "V_median": [
+   151.0,
+   148.0
+  ],
+  "S_median": [
+   182.0,
+   180.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L3/04.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   124084,
+   132776
+  ],
+  "V_median": [
+   151.0,
+   148.0
+  ],
+  "S_median": [
+   182.0,
+   180.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L4/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   150672,
+   156272
+  ],
+  "V_median": [
+   145.0,
+   142.0
+  ],
+  "S_median": [
+   182.0,
+   181.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L4/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   147058,
+   153112
+  ],
+  "V_median": [
+   144.0,
+   142.0
+  ],
+  "S_median": [
+   183.0,
+   182.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L4/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   149472,
+   154734
+  ],
+  "V_median": [
+   144.0,
+   141.0
+  ],
+  "S_median": [
+   182.0,
+   181.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L4/04.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   149262,
+   154692
+  ],
+  "V_median": [
+   145.0,
+   143.0
+  ],
+  "S_median": [
+   182.0,
+   181.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L5/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   187468,
+   201156
+  ],
+  "V_median": [
+   136.0,
+   133.0
+  ],
+  "S_median": [
+   180.0,
+   179.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L5/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   182740,
+   194762
+  ],
+  "V_median": [
+   135.0,
+   132.0
+  ],
+  "S_median": [
+   181.0,
+   180.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L5/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   182812,
+   193646
+  ],
+  "V_median": [
+   136.0,
+   133.0
+  ],
+  "S_median": [
+   182.0,
+   180.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L5/04.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   184046,
+   195224
+  ],
+  "V_median": [
+   136.0,
+   133.0
+  ],
+  "S_median": [
+   181.0,
+   179.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L6/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   223598,
+   238586
+  ],
+  "V_median": [
+   141.0,
+   138.0
+  ],
+  "S_median": [
+   156.0,
+   157.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L6/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   219938,
+   234560
+  ],
+  "V_median": [
+   140.0,
+   136.0
+  ],
+  "S_median": [
+   157.0,
+   159.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L6/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   221226,
+   236182
+  ],
+  "V_median": [
+   141.0,
+   138.0
+  ],
+  "S_median": [
+   160.0,
+   161.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "arrow-higher/L6/04.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   222824,
+   237186
+  ],
+  "V_median": [
+   141.0,
+   137.0
+  ],
+  "S_median": [
+   155.0,
+   157.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "base-L1-r14/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   201028,
+   208854
+  ],
+  "V_median": [
+   166.0,
+   161.0
+  ],
+  "S_median": [
+   205.0,
+   203.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "base-L1-r14/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   160652,
+   167550
+  ],
+  "V_median": [
+   175.0,
+   170.0
+  ],
+  "S_median": [
+   209.0,
+   207.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "base-L1-r14/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   168496,
+   178500
+  ],
+  "V_median": [
+   177.0,
+   173.0
+  ],
+  "S_median": [
+   212.0,
+   210.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "base-L1-r14/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   179236,
+   188708
+  ],
+  "V_median": [
+   175.0,
+   171.0
+  ],
+  "S_median": [
+   210.0,
+   208.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/altar-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   97742,
+   99120
+  ],
+  "V_median": [
+   203.0,
+   200.0
+  ],
+  "S_median": [
+   79.0,
+   78.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/altar-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   253748,
+   279220
+  ],
+  "V_median": [
+   207.0,
+   203.0
+  ],
+  "S_median": [
+   97.0,
+   97.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/altar-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   260714,
+   284864
+  ],
+  "V_median": [
+   210.0,
+   206.0
+  ],
+  "S_median": [
+   98.0,
+   96.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/altar-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   274632,
+   292398
+  ],
+  "V_median": [
+   218.0,
+   213.0
+  ],
+  "S_median": [
+   104.0,
+   102.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/altar-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   271258,
+   289434
+  ],
+  "V_median": [
+   221.0,
+   214.0
+  ],
+  "S_median": [
+   108.0,
+   106.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/altar-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   284064,
+   302882
+  ],
+  "V_median": [
+   220.0,
+   215.0
+  ],
+  "S_median": [
+   109.0,
+   106.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/anti-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   108344,
+   112222
+  ],
+  "V_median": [
+   151.0,
+   148.0
+  ],
+  "S_median": [
+   74.0,
+   74.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/anti-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   114126,
+   123040
+  ],
+  "V_median": [
+   147.0,
+   145.0
+  ],
+  "S_median": [
+   72.0,
+   72.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/anti-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   123436,
+   132624
+  ],
+  "V_median": [
+   147.0,
+   145.0
+  ],
+  "S_median": [
+   71.0,
+   71.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/anti-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   145798,
+   153758
+  ],
+  "V_median": [
+   154.0,
+   154.0
+  ],
+  "S_median": [
+   71.0,
+   72.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/anti-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   147256,
+   156042
+  ],
+  "V_median": [
+   152.0,
+   151.0
+  ],
+  "S_median": [
+   73.0,
+   73.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/anti-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   183848,
+   202126
+  ],
+  "V_median": [
+   151.0,
+   151.0
+  ],
+  "S_median": [
+   73.0,
+   74.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/cannonTower-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   113426,
+   120222
+  ],
+  "V_median": [
+   154.0,
+   151.0
+  ],
+  "S_median": [
+   91.0,
+   91.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/cannonTower-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   150854,
+   160208
+  ],
+  "V_median": [
+   157.0,
+   154.0
+  ],
+  "S_median": [
+   111.0,
+   111.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/cannonTower-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   160376,
+   168644
+  ],
+  "V_median": [
+   151.0,
+   148.0
+  ],
+  "S_median": [
+   60.0,
+   62.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/cannonTower-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   197152,
+   206470
+  ],
+  "V_median": [
+   151.0,
+   149.0
+  ],
+  "S_median": [
+   58.0,
+   59.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/cannonTower-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   205304,
+   217356
+  ],
+  "V_median": [
+   147.0,
+   144.0
+  ],
+  "S_median": [
+   67.0,
+   68.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/cannonTower-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   261872,
+   272018
+  ],
+  "V_median": [
+   154.0,
+   151.0
+  ],
+  "S_median": [
+   59.0,
+   59.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/castle-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   166898,
+   170760
+  ],
+  "V_median": [
+   113.0,
+   111.0
+  ],
+  "S_median": [
+   24.0,
+   26.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/castle-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   241236,
+   250658
+  ],
+  "V_median": [
+   110.0,
+   109.0
+  ],
+  "S_median": [
+   23.0,
+   24.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/castle-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   246694,
+   252658
+  ],
+  "V_median": [
+   113.0,
+   111.0
+  ],
+  "S_median": [
+   24.0,
+   25.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/exchange-1.webp",
+  "source": "R79-PF2 彩色交易所",
+  "bytes": [
+   147390,
+   156630
+  ],
+  "V_median": [
+   202.0,
+   199.0
+  ],
+  "S_median": [
+   76.0,
+   77.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/exchange-2.webp",
+  "source": "R79-PF2 彩色交易所",
+  "bytes": [
+   286720,
+   315394
+  ],
+  "V_median": [
+   212.0,
+   206.0
+  ],
+  "S_median": [
+   140.0,
+   142.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/exchange-3.webp",
+  "source": "R79-PF2 彩色交易所",
+  "bytes": [
+   260032,
+   288052
+  ],
+  "V_median": [
+   213.0,
+   208.0
+  ],
+  "S_median": [
+   104.0,
+   103.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/goldMine-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   456058,
+   479640
+  ],
+  "V_median": [
+   139.0,
+   137.0
+  ],
+  "S_median": [
+   154.0,
+   155.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/goldMine-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   632486,
+   668964
+  ],
+  "V_median": [
+   109.0,
+   106.0
+  ],
+  "S_median": [
+   164.0,
+   164.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/goldMine-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   786416,
+   814264
+  ],
+  "V_median": [
+   106.0,
+   103.0
+  ],
+  "S_median": [
+   173.0,
+   173.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/house-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   216272,
+   219706
+  ],
+  "V_median": [
+   158.0,
+   155.0
+  ],
+  "S_median": [
+   125.0,
+   125.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/house-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   283224,
+   298572
+  ],
+  "V_median": [
+   165.0,
+   162.0
+  ],
+  "S_median": [
+   133.0,
+   135.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/house-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   285412,
+   295242
+  ],
+  "V_median": [
+   173.0,
+   171.0
+  ],
+  "S_median": [
+   85.0,
+   85.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/houseForPeasants-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   231286,
+   245258
+  ],
+  "V_median": [
+   189.0,
+   184.0
+  ],
+  "S_median": [
+   146.0,
+   146.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/houseForPeasants-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   249428,
+   262232
+  ],
+  "V_median": [
+   196.0,
+   192.0
+  ],
+  "S_median": [
+   188.0,
+   183.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/houseForPeasants-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   269402,
+   285234
+  ],
+  "V_median": [
+   192.0,
+   187.0
+  ],
+  "S_median": [
+   161.0,
+   158.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/iceTower-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   102546,
+   108534
+  ],
+  "V_median": [
+   193.0,
+   190.0
+  ],
+  "S_median": [
+   43.0,
+   43.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/iceTower-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   111550,
+   121292
+  ],
+  "V_median": [
+   199.0,
+   196.0
+  ],
+  "S_median": [
+   46.0,
+   46.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/iceTower-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   130616,
+   140674
+  ],
+  "V_median": [
+   197.0,
+   193.0
+  ],
+  "S_median": [
+   43.0,
+   44.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/iceTower-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   167152,
+   177818
+  ],
+  "V_median": [
+   197.0,
+   192.0
+  ],
+  "S_median": [
+   31.0,
+   32.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/iceTower-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   154840,
+   164458
+  ],
+  "V_median": [
+   197.0,
+   193.0
+  ],
+  "S_median": [
+   44.0,
+   44.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/iceTower-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   224880,
+   237730
+  ],
+  "V_median": [
+   197.0,
+   192.0
+  ],
+  "S_median": [
+   40.0,
+   40.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/manaTower-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   112476,
+   118856
+  ],
+  "V_median": [
+   175.0,
+   173.0
+  ],
+  "S_median": [
+   77.0,
+   77.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/manaTower-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   125156,
+   136038
+  ],
+  "V_median": [
+   183.0,
+   179.0
+  ],
+  "S_median": [
+   90.0,
+   90.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/manaTower-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   227034,
+   249962
+  ],
+  "V_median": [
+   193.0,
+   189.0
+  ],
+  "S_median": [
+   97.0,
+   96.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/manaTower-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   175194,
+   187534
+  ],
+  "V_median": [
+   179.0,
+   176.0
+  ],
+  "S_median": [
+   89.0,
+   89.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/manaTower-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   250570,
+   272482
+  ],
+  "V_median": [
+   192.0,
+   188.0
+  ],
+  "S_median": [
+   87.0,
+   87.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/manaTower-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   225838,
+   233628
+  ],
+  "V_median": [
+   178.0,
+   175.0
+  ],
+  "S_median": [
+   85.0,
+   85.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/net-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   116850,
+   120304
+  ],
+  "V_median": [
+   146.0,
+   145.0
+  ],
+  "S_median": [
+   111.0,
+   112.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/net-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   152096,
+   157862
+  ],
+  "V_median": [
+   145.0,
+   141.0
+  ],
+  "S_median": [
+   134.0,
+   137.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/net-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   189578,
+   196670
+  ],
+  "V_median": [
+   141.0,
+   137.0
+  ],
+  "S_median": [
+   135.0,
+   137.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/net-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   237112,
+   245456
+  ],
+  "V_median": [
+   139.0,
+   136.0
+  ],
+  "S_median": [
+   122.0,
+   122.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/net-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   225170,
+   233050
+  ],
+  "V_median": [
+   144.0,
+   140.0
+  ],
+  "S_median": [
+   111.0,
+   111.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/net-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   285858,
+   294436
+  ],
+  "V_median": [
+   148.0,
+   146.0
+  ],
+  "S_median": [
+   116.0,
+   118.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/repairShop-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   217872,
+   230194
+  ],
+  "V_median": [
+   144.0,
+   143.0
+  ],
+  "S_median": [
+   60.0,
+   60.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/repairShop-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   255428,
+   274710
+  ],
+  "V_median": [
+   144.0,
+   141.0
+  ],
+  "S_median": [
+   86.0,
+   88.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/repairShop-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   249896,
+   267132
+  ],
+  "V_median": [
+   142.0,
+   139.0
+  ],
+  "S_median": [
+   74.0,
+   75.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/robotFactory-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   141302,
+   142480
+  ],
+  "V_median": [
+   146.0,
+   144.0
+  ],
+  "S_median": [
+   52.0,
+   52.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/robotLab-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   121628,
+   126296
+  ],
+  "V_median": [
+   169.0,
+   164.0
+  ],
+  "S_median": [
+   74.0,
+   73.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/tankFactory-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   208452,
+   219836
+  ],
+  "V_median": [
+   154.0,
+   151.0
+  ],
+  "S_median": [
+   98.0,
+   98.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/tankLab-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   106002,
+   110786
+  ],
+  "V_median": [
+   154.0,
+   151.0
+  ],
+  "S_median": [
+   65.0,
+   66.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/tower-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   105244,
+   109986
+  ],
+  "V_median": [
+   147.0,
+   143.0
+  ],
+  "S_median": [
+   94.0,
+   95.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/tower-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   113190,
+   120112
+  ],
+  "V_median": [
+   138.0,
+   134.0
+  ],
+  "S_median": [
+   105.0,
+   106.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/tower-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   130980,
+   140492
+  ],
+  "V_median": [
+   139.0,
+   136.0
+  ],
+  "S_median": [
+   89.0,
+   89.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/tower-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   140906,
+   146686
+  ],
+  "V_median": [
+   126.0,
+   124.0
+  ],
+  "S_median": [
+   74.0,
+   75.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/tower-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   162944,
+   170456
+  ],
+  "V_median": [
+   120.0,
+   117.0
+  ],
+  "S_median": [
+   78.0,
+   79.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/tower-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   217510,
+   227174
+  ],
+  "V_median": [
+   123.0,
+   120.0
+  ],
+  "S_median": [
+   68.0,
+   69.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/wall-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   163726,
+   170260
+  ],
+  "V_median": [
+   170.0,
+   171.0
+  ],
+  "S_median": [
+   67.0,
+   68.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/wall-10.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   354696,
+   354832
+  ],
+  "V_median": [
+   162.0,
+   159.0
+  ],
+  "S_median": [
+   27.0,
+   29.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/wall-11.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   240766,
+   246376
+  ],
+  "V_median": [
+   144.0,
+   142.0
+  ],
+  "S_median": [
+   28.0,
+   30.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/wall-12.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   265602,
+   276660
+  ],
+  "V_median": [
+   141.0,
+   138.0
+  ],
+  "S_median": [
+   16.0,
+   17.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/wall-13.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   303508,
+   311486
+  ],
+  "V_median": [
+   154.0,
+   151.0
+  ],
+  "S_median": [
+   23.0,
+   24.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/wall-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   206846,
+   214862
+  ],
+  "V_median": [
+   164.0,
+   161.0
+  ],
+  "S_median": [
+   34.0,
+   35.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/wall-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   213552,
+   216242
+  ],
+  "V_median": [
+   156.0,
+   153.0
+  ],
+  "S_median": [
+   19.0,
+   19.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/wall-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   189258,
+   200244
+  ],
+  "V_median": [
+   185.0,
+   181.0
+  ],
+  "S_median": [
+   77.0,
+   76.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/wall-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   239370,
+   250602
+  ],
+  "V_median": [
+   173.0,
+   173.0
+  ],
+  "S_median": [
+   56.0,
+   56.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/wall-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   248774,
+   257570
+  ],
+  "V_median": [
+   164.0,
+   163.0
+  ],
+  "S_median": [
+   56.0,
+   56.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/wall-7.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   266510,
+   271774
+  ],
+  "V_median": [
+   169.0,
+   169.0
+  ],
+  "S_median": [
+   59.0,
+   60.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/wall-8.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   284904,
+   292882
+  ],
+  "V_median": [
+   167.0,
+   164.0
+  ],
+  "S_median": [
+   43.0,
+   44.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/wall-9.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   303052,
+   311290
+  ],
+  "V_median": [
+   168.0,
+   165.0
+  ],
+  "S_median": [
+   42.0,
+   43.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/warehouse-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   502198,
+   539374
+  ],
+  "V_median": [
+   173.0,
+   167.0
+  ],
+  "S_median": [
+   174.0,
+   172.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/warehouse-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   715678,
+   763056
+  ],
+  "V_median": [
+   131.0,
+   128.0
+  ],
+  "S_median": [
+   200.0,
+   202.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/warehouse-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   767988,
+   809786
+  ],
+  "V_median": [
+   122.0,
+   119.0
+  ],
+  "S_median": [
+   195.0,
+   196.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/watchtower-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   103886,
+   109326
+  ],
+  "V_median": [
+   148.0,
+   144.0
+  ],
+  "S_median": [
+   93.0,
+   93.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/watchtower-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   136718,
+   143232
+  ],
+  "V_median": [
+   143.0,
+   140.0
+  ],
+  "S_median": [
+   105.0,
+   105.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/watchtower-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   161614,
+   172852
+  ],
+  "V_median": [
+   135.0,
+   133.0
+  ],
+  "S_median": [
+   93.0,
+   93.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/watchtower-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   188100,
+   199440
+  ],
+  "V_median": [
+   142.0,
+   140.0
+  ],
+  "S_median": [
+   86.0,
+   88.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/watchtower-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   186350,
+   192668
+  ],
+  "V_median": [
+   139.0,
+   135.0
+  ],
+  "S_median": [
+   98.0,
+   99.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "buildings/watchtower-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   191336,
+   199558
+  ],
+  "V_median": [
+   142.0,
+   141.0
+  ],
+  "S_median": [
+   82.0,
+   82.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L2/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   109748,
+   117214
+  ],
+  "V_median": [
+   171.0,
+   167.0
+  ],
+  "S_median": [
+   193.0,
+   189.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L2/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   109480,
+   116116
+  ],
+  "V_median": [
+   172.0,
+   168.0
+  ],
+  "S_median": [
+   194.0,
+   190.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L2/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   107740,
+   114640
+  ],
+  "V_median": [
+   173.0,
+   169.0
+  ],
+  "S_median": [
+   195.0,
+   191.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L2/04.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   109618,
+   116504
+  ],
+  "V_median": [
+   171.0,
+   167.0
+  ],
+  "S_median": [
+   194.0,
+   190.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L3/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   135456,
+   140084
+  ],
+  "V_median": [
+   162.0,
+   158.0
+  ],
+  "S_median": [
+   142.0,
+   144.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L3/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   134454,
+   140490
+  ],
+  "V_median": [
+   162.0,
+   157.0
+  ],
+  "S_median": [
+   145.0,
+   146.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L3/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   132922,
+   137558
+  ],
+  "V_median": [
+   162.0,
+   158.0
+  ],
+  "S_median": [
+   146.0,
+   146.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L3/04.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   135394,
+   140064
+  ],
+  "V_median": [
+   161.0,
+   157.0
+  ],
+  "S_median": [
+   146.0,
+   147.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L4/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   156020,
+   162990
+  ],
+  "V_median": [
+   162.0,
+   160.0
+  ],
+  "S_median": [
+   143.0,
+   144.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L4/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   152574,
+   163010
+  ],
+  "V_median": [
+   162.0,
+   160.0
+  ],
+  "S_median": [
+   144.0,
+   144.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L4/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   153138,
+   159840
+  ],
+  "V_median": [
+   162.0,
+   160.0
+  ],
+  "S_median": [
+   146.0,
+   146.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L4/04.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   153160,
+   161550
+  ],
+  "V_median": [
+   162.0,
+   160.0
+  ],
+  "S_median": [
+   144.0,
+   144.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L5/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   177566,
+   186550
+  ],
+  "V_median": [
+   158.0,
+   155.0
+  ],
+  "S_median": [
+   157.0,
+   157.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L5/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   174834,
+   185850
+  ],
+  "V_median": [
+   158.0,
+   155.0
+  ],
+  "S_median": [
+   159.0,
+   158.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L5/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   171552,
+   182768
+  ],
+  "V_median": [
+   159.0,
+   156.0
+  ],
+  "S_median": [
+   162.0,
+   160.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L5/04.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   174676,
+   186114
+  ],
+  "V_median": [
+   158.0,
+   155.0
+  ],
+  "S_median": [
+   158.0,
+   157.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L6/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   229436,
+   242770
+  ],
+  "V_median": [
+   168.0,
+   165.0
+  ],
+  "S_median": [
+   109.0,
+   110.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L6/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   229376,
+   240446
+  ],
+  "V_median": [
+   168.0,
+   165.0
+  ],
+  "S_median": [
+   110.0,
+   110.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L6/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   227270,
+   237568
+  ],
+  "V_median": [
+   169.0,
+   165.0
+  ],
+  "S_median": [
+   110.0,
+   110.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-higher/L6/04.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   227658,
+   240146
+  ],
+  "V_median": [
+   168.0,
+   165.0
+  ],
+  "S_median": [
+   110.0,
+   110.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-l1/0.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   80748,
+   87506
+  ],
+  "V_median": [
+   179.0,
+   174.0
+  ],
+  "S_median": [
+   180.0,
+   176.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-l1/1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   77002,
+   84038
+  ],
+  "V_median": [
+   181.0,
+   177.0
+  ],
+  "S_median": [
+   187.0,
+   181.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-l1/2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   76218,
+   83372
+  ],
+  "V_median": [
+   187.0,
+   181.0
+  ],
+  "S_median": [
+   191.0,
+   185.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-l1/3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   76430,
+   83408
+  ],
+  "V_median": [
+   186.0,
+   180.0
+  ],
+  "S_median": [
+   192.0,
+   186.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-l1/4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   78576,
+   85448
+  ],
+  "V_median": [
+   181.0,
+   177.0
+  ],
+  "S_median": [
+   183.0,
+   178.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-overlap-combined/compressed-fire.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   86660,
+   93096
+  ],
+  "V_median": [
+   191.0,
+   183.0
+  ],
+  "S_median": [
+   189.0,
+   184.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-overlap-combined/rebound-fire.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   81950,
+   87344
+  ],
+  "V_median": [
+   188.0,
+   182.0
+  ],
+  "S_median": [
+   191.0,
+   185.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-overlap-combined/rebound-recoil.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   81720,
+   87068
+  ],
+  "V_median": [
+   186.0,
+   181.0
+  ],
+  "S_median": [
+   193.0,
+   188.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-overlap/base-0.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   60514,
+   66530
+  ],
+  "V_median": [
+   189.0,
+   182.0
+  ],
+  "S_median": [
+   186.0,
+   180.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-overlap/base-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   63562,
+   70224
+  ],
+  "V_median": [
+   189.0,
+   181.0
+  ],
+  "S_median": [
+   187.0,
+   181.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-overlap/base-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   57684,
+   65070
+  ],
+  "V_median": [
+   186.0,
+   180.0
+  ],
+  "S_median": [
+   190.0,
+   185.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-overlap/base-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   60554,
+   66364
+  ],
+  "V_median": [
+   189.0,
+   182.0
+  ],
+  "S_median": [
+   186.0,
+   179.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-overlap/upper-0.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   21556,
+   22494
+  ],
+  "V_median": [
+   148.0,
+   143.5
+  ],
+  "S_median": [
+   141.0,
+   144.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-overlap/upper-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   17626,
+   18702
+  ],
+  "V_median": [
+   164.0,
+   155.0
+  ],
+  "S_median": [
+   192.0,
+   193.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-overlap/upper-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   16822,
+   18148
+  ],
+  "V_median": [
+   181.0,
+   176.0
+  ],
+  "S_median": [
+   214.0,
+   214.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-overlap/upper-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   17112,
+   18064
+  ],
+  "V_median": [
+   179.0,
+   171.0
+  ],
+  "S_median": [
+   231.0,
+   228.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "cannon-overlap/upper-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   19474,
+   20298
+  ],
+  "V_median": [
+   160.0,
+   154.0
+  ],
+  "S_median": [
+   172.0,
+   172.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-1-0.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   215882,
+   219868
+  ],
+  "V_median": [
+   161.0,
+   159.0
+  ],
+  "S_median": [
+   125.0,
+   125.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-1-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   215192,
+   219344
+  ],
+  "V_median": [
+   161.0,
+   159.0
+  ],
+  "S_median": [
+   125.0,
+   126.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-1-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   216002,
+   219966
+  ],
+  "V_median": [
+   161.0,
+   159.0
+  ],
+  "S_median": [
+   125.0,
+   125.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-1-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   215978,
+   219746
+  ],
+  "V_median": [
+   161.0,
+   159.0
+  ],
+  "S_median": [
+   125.0,
+   126.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-1-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   215956,
+   219638
+  ],
+  "V_median": [
+   161.0,
+   159.0
+  ],
+  "S_median": [
+   116.0,
+   118.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-1-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   215294,
+   218930
+  ],
+  "V_median": [
+   161.0,
+   159.0
+  ],
+  "S_median": [
+   116.0,
+   116.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-2-0.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   284368,
+   300624
+  ],
+  "V_median": [
+   167.0,
+   163.0
+  ],
+  "S_median": [
+   131.0,
+   132.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-2-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   282950,
+   298916
+  ],
+  "V_median": [
+   167.0,
+   163.0
+  ],
+  "S_median": [
+   134.0,
+   135.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-2-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   284412,
+   299884
+  ],
+  "V_median": [
+   166.0,
+   162.0
+  ],
+  "S_median": [
+   127.0,
+   128.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-2-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   283450,
+   299078
+  ],
+  "V_median": [
+   167.0,
+   163.0
+  ],
+  "S_median": [
+   134.0,
+   135.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-2-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   284472,
+   299380
+  ],
+  "V_median": [
+   166.0,
+   162.0
+  ],
+  "S_median": [
+   125.0,
+   127.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-2-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   284862,
+   299660
+  ],
+  "V_median": [
+   167.0,
+   163.0
+  ],
+  "S_median": [
+   125.0,
+   127.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-3-0.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   284190,
+   297618
+  ],
+  "V_median": [
+   175.0,
+   172.0
+  ],
+  "S_median": [
+   85.0,
+   85.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-3-1.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   283796,
+   295284
+  ],
+  "V_median": [
+   175.0,
+   172.0
+  ],
+  "S_median": [
+   85.0,
+   85.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-3-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   284380,
+   296150
+  ],
+  "V_median": [
+   174.0,
+   171.0
+  ],
+  "S_median": [
+   84.0,
+   84.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-3-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   286294,
+   295622
+  ],
+  "V_median": [
+   175.0,
+   172.0
+  ],
+  "S_median": [
+   85.0,
+   85.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-3-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   285872,
+   295610
+  ],
+  "V_median": [
+   174.0,
+   171.0
+  ],
+  "S_median": [
+   84.0,
+   84.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "flags/house-3-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   283702,
+   297366
+  ],
+  "V_median": [
+   175.0,
+   172.0
+  ],
+  "S_median": [
+   83.0,
+   83.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "magic-net-l1/mana-rest.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   81946,
+   90586
+  ],
+  "V_median": [
+   198.0,
+   193.0
+  ],
+  "S_median": [
+   157.0,
+   157.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "mana-placement-repaired/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   81976,
+   90712
+  ],
+  "V_median": [
+   198.0,
+   193.0
+  ],
+  "S_median": [
+   157.0,
+   156.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "mana-placement-repaired/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   85582,
+   92410
+  ],
+  "V_median": [
+   198.0,
+   193.0
+  ],
+  "S_median": [
+   157.0,
+   157.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "mana-placement-repaired/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   77502,
+   85666
+  ],
+  "V_median": [
+   196.0,
+   191.0
+  ],
+  "S_median": [
+   159.0,
+   158.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "mana-placement-repaired/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   81728,
+   90494
+  ],
+  "V_median": [
+   197.0,
+   192.0
+  ],
+  "S_median": [
+   156.0,
+   155.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/altar/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   78678,
+   85832
+  ],
+  "V_median": [
+   206.0,
+   203.0
+  ],
+  "S_median": [
+   140.0,
+   140.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/altar/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   77698,
+   84454
+  ],
+  "V_median": [
+   207.0,
+   204.0
+  ],
+  "S_median": [
+   144.0,
+   144.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/altar/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   77962,
+   85068
+  ],
+  "V_median": [
+   207.0,
+   203.0
+  ],
+  "S_median": [
+   142.0,
+   141.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/altar/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   77976,
+   85356
+  ],
+  "V_median": [
+   206.0,
+   202.0
+  ],
+  "S_median": [
+   140.0,
+   140.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/anti/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   80790,
+   86444
+  ],
+  "V_median": [
+   172.0,
+   169.0
+  ],
+  "S_median": [
+   168.0,
+   169.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/anti/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   78082,
+   83166
+  ],
+  "V_median": [
+   171.0,
+   166.0
+  ],
+  "S_median": [
+   165.0,
+   166.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/anti/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   80794,
+   86272
+  ],
+  "V_median": [
+   173.0,
+   169.0
+  ],
+  "S_median": [
+   161.0,
+   163.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/cannonTower/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   82496,
+   89996
+  ],
+  "V_median": [
+   179.0,
+   174.0
+  ],
+  "S_median": [
+   181.0,
+   178.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/cannonTower/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   77918,
+   84006
+  ],
+  "V_median": [
+   177.0,
+   173.0
+  ],
+  "S_median": [
+   183.0,
+   179.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/cannonTower/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   81088,
+   87516
+  ],
+  "V_median": [
+   179.0,
+   174.0
+  ],
+  "S_median": [
+   181.0,
+   175.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/exchange/00.webp",
+  "source": "R79-PF2 彩色交易所",
+  "bytes": [
+   89506,
+   96206
+  ],
+  "V_median": [
+   214.0,
+   208.0
+  ],
+  "S_median": [
+   192.0,
+   188.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/exchange/01.webp",
+  "source": "R79-PF2 彩色交易所",
+  "bytes": [
+   84956,
+   90936
+  ],
+  "V_median": [
+   214.0,
+   208.0
+  ],
+  "S_median": [
+   195.0,
+   190.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/exchange/02.webp",
+  "source": "R79-PF2 彩色交易所",
+  "bytes": [
+   87866,
+   94346
+  ],
+  "V_median": [
+   214.0,
+   209.0
+  ],
+  "S_median": [
+   192.0,
+   188.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/exchange/03.webp",
+  "source": "R79-PF2 彩色交易所",
+  "bytes": [
+   89310,
+   95776
+  ],
+  "V_median": [
+   214.0,
+   208.0
+  ],
+  "S_median": [
+   192.0,
+   187.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/goldMine/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   103254,
+   105618
+  ],
+  "V_median": [
+   156.0,
+   154.0
+  ],
+  "S_median": [
+   170.0,
+   170.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/goldMine/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   100628,
+   102878
+  ],
+  "V_median": [
+   157.0,
+   154.0
+  ],
+  "S_median": [
+   170.0,
+   170.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/goldMine/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   100104,
+   102120
+  ],
+  "V_median": [
+   155.0,
+   152.0
+  ],
+  "S_median": [
+   169.0,
+   169.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/goldMine/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   102556,
+   106480
+  ],
+  "V_median": [
+   158.0,
+   155.0
+  ],
+  "S_median": [
+   170.0,
+   169.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/houseForPeasants/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   71996,
+   79982
+  ],
+  "V_median": [
+   189.0,
+   186.0
+  ],
+  "S_median": [
+   197.0,
+   184.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/houseForPeasants/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   79332,
+   85678
+  ],
+  "V_median": [
+   187.0,
+   184.0
+  ],
+  "S_median": [
+   197.0,
+   185.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/houseForPeasants/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   71734,
+   79570
+  ],
+  "V_median": [
+   188.0,
+   184.0
+  ],
+  "S_median": [
+   198.0,
+   185.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/houseForPeasants/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   72632,
+   80528
+  ],
+  "V_median": [
+   189.0,
+   185.0
+  ],
+  "S_median": [
+   197.0,
+   184.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/iceTower/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   76088,
+   82658
+  ],
+  "V_median": [
+   199.0,
+   196.0
+  ],
+  "S_median": [
+   121.0,
+   120.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/iceTower/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   76712,
+   83440
+  ],
+  "V_median": [
+   200.0,
+   197.0
+  ],
+  "S_median": [
+   118.0,
+   116.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/iceTower/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   74374,
+   79680
+  ],
+  "V_median": [
+   198.0,
+   195.0
+  ],
+  "S_median": [
+   121.0,
+   120.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/iceTower/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   76536,
+   83128
+  ],
+  "V_median": [
+   199.0,
+   195.0
+  ],
+  "S_median": [
+   120.0,
+   120.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/manaTower/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   74284,
+   81602
+  ],
+  "V_median": [
+   192.0,
+   186.0
+  ],
+  "S_median": [
+   157.0,
+   159.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/manaTower/01.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   129518,
+   140233
+  ],
+  "V_median": [
+   198.0,
+   193.0
+  ],
+  "S_median": [
+   157.0,
+   159.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/manaTower/02.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   113451,
+   120805
+  ],
+  "V_median": [
+   190.0,
+   183.0
+  ],
+  "S_median": [
+   159.0,
+   161.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/manaTower/03.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   119243,
+   127632
+  ],
+  "V_median": [
+   191.0,
+   185.0
+  ],
+  "S_median": [
+   156.0,
+   159.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/net/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   89418,
+   93360
+  ],
+  "V_median": [
+   161.0,
+   157.0
+  ],
+  "S_median": [
+   207.0,
+   206.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/net/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   97806,
+   103088
+  ],
+  "V_median": [
+   155.0,
+   150.0
+  ],
+  "S_median": [
+   210.0,
+   209.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/net/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   90456,
+   93354
+  ],
+  "V_median": [
+   149.0,
+   146.0
+  ],
+  "S_median": [
+   212.0,
+   212.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/net/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   96012,
+   99606
+  ],
+  "V_median": [
+   151.0,
+   146.0
+  ],
+  "S_median": [
+   211.0,
+   211.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/repairShop/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   87470,
+   94966
+  ],
+  "V_median": [
+   156.0,
+   152.0
+  ],
+  "S_median": [
+   144.0,
+   147.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/repairShop/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   86274,
+   93270
+  ],
+  "V_median": [
+   158.0,
+   154.0
+  ],
+  "S_median": [
+   146.0,
+   150.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/repairShop/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   86698,
+   93976
+  ],
+  "V_median": [
+   156.0,
+   152.0
+  ],
+  "S_median": [
+   145.0,
+   147.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/repairShop/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   87190,
+   94660
+  ],
+  "V_median": [
+   157.0,
+   153.0
+  ],
+  "S_median": [
+   145.0,
+   147.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/robotFactory/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   91918,
+   95564
+  ],
+  "V_median": [
+   161.0,
+   159.0
+  ],
+  "S_median": [
+   139.0,
+   141.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/robotFactory/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   92958,
+   97270
+  ],
+  "V_median": [
+   160.0,
+   157.0
+  ],
+  "S_median": [
+   141.0,
+   142.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/robotFactory/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   91368,
+   95240
+  ],
+  "V_median": [
+   159.0,
+   157.0
+  ],
+  "S_median": [
+   141.0,
+   143.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/robotFactory/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   91570,
+   95696
+  ],
+  "V_median": [
+   162.0,
+   160.0
+  ],
+  "S_median": [
+   139.0,
+   140.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/robotLab/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   97746,
+   104526
+  ],
+  "V_median": [
+   194.0,
+   189.0
+  ],
+  "S_median": [
+   151.0,
+   151.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/robotLab/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   91428,
+   98666
+  ],
+  "V_median": [
+   185.0,
+   178.0
+  ],
+  "S_median": [
+   155.0,
+   155.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/robotLab/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   86514,
+   93890
+  ],
+  "V_median": [
+   186.0,
+   179.0
+  ],
+  "S_median": [
+   155.0,
+   156.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/robotLab/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   92744,
+   97876
+  ],
+  "V_median": [
+   186.0,
+   180.0
+  ],
+  "S_median": [
+   153.0,
+   154.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/tankFactory/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   85746,
+   90194
+  ],
+  "V_median": [
+   177.0,
+   173.0
+  ],
+  "S_median": [
+   172.0,
+   171.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/tankFactory/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   80954,
+   87518
+  ],
+  "V_median": [
+   175.0,
+   172.0
+  ],
+  "S_median": [
+   172.0,
+   170.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/tankFactory/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   84046,
+   88736
+  ],
+  "V_median": [
+   176.0,
+   172.0
+  ],
+  "S_median": [
+   173.0,
+   173.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/tankFactory/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   85226,
+   90062
+  ],
+  "V_median": [
+   178.0,
+   174.0
+  ],
+  "S_median": [
+   173.0,
+   172.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/tankLab/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   85684,
+   91192
+  ],
+  "V_median": [
+   177.0,
+   174.0
+  ],
+  "S_median": [
+   140.0,
+   143.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/tankLab/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   86586,
+   92138
+  ],
+  "V_median": [
+   177.0,
+   174.0
+  ],
+  "S_median": [
+   143.0,
+   145.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/tankLab/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   86026,
+   91358
+  ],
+  "V_median": [
+   176.0,
+   173.0
+  ],
+  "S_median": [
+   142.0,
+   145.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/tankLab/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   86114,
+   90990
+  ],
+  "V_median": [
+   177.0,
+   175.0
+  ],
+  "S_median": [
+   139.0,
+   142.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/tower/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   78220,
+   85268
+  ],
+  "V_median": [
+   173.0,
+   168.0
+  ],
+  "S_median": [
+   202.0,
+   200.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/tower/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   73400,
+   79926
+  ],
+  "V_median": [
+   170.0,
+   167.0
+  ],
+  "S_median": [
+   202.0,
+   201.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/tower/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   76878,
+   83784
+  ],
+  "V_median": [
+   174.0,
+   169.0
+  ],
+  "S_median": [
+   201.0,
+   198.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/wall/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   56578,
+   66088
+  ],
+  "V_median": [
+   180.0,
+   180.0
+  ],
+  "S_median": [
+   139.0,
+   138.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/wall/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   56432,
+   65700
+  ],
+  "V_median": [
+   179.0,
+   180.0
+  ],
+  "S_median": [
+   139.0,
+   138.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/wall/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   56188,
+   65018
+  ],
+  "V_median": [
+   181.0,
+   180.0
+  ],
+  "S_median": [
+   134.0,
+   134.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/wall/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   56514,
+   65920
+  ],
+  "V_median": [
+   181.0,
+   181.0
+  ],
+  "S_median": [
+   138.0,
+   137.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/warehouse/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   196398,
+   223168
+  ],
+  "V_median": [
+   179.0,
+   177.0
+  ],
+  "S_median": [
+   201.0,
+   194.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/warehouse/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   181636,
+   203702
+  ],
+  "V_median": [
+   174.0,
+   172.0
+  ],
+  "S_median": [
+   204.0,
+   199.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/warehouse/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   184532,
+   206120
+  ],
+  "V_median": [
+   176.0,
+   173.0
+  ],
+  "S_median": [
+   204.0,
+   199.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/warehouse/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   194962,
+   219950
+  ],
+  "V_median": [
+   180.0,
+   178.0
+  ],
+  "S_median": [
+   201.0,
+   196.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/watchtower/00.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   68194,
+   75878
+  ],
+  "V_median": [
+   156.0,
+   153.0
+  ],
+  "S_median": [
+   199.0,
+   196.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/watchtower/01.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   73642,
+   82218
+  ],
+  "V_median": [
+   156.0,
+   154.0
+  ],
+  "S_median": [
+   200.0,
+   196.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/watchtower/02.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   63970,
+   70782
+  ],
+  "V_median": [
+   155.0,
+   152.0
+  ],
+  "S_median": [
+   199.0,
+   196.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "placement/watchtower/03.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   67712,
+   74962
+  ],
+  "V_median": [
+   157.0,
+   154.0
+  ],
+  "S_median": [
+   199.0,
+   196.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/castle-1-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   366328,
+   448256
+  ],
+  "V_median": [
+   106.0,
+   103.0
+  ],
+  "S_median": [
+   25.0,
+   26.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/castle-2-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   434183,
+   530726
+  ],
+  "V_median": [
+   103.0,
+   101.0
+  ],
+  "S_median": [
+   24.0,
+   26.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/castle-3-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   486479,
+   590235
+  ],
+  "V_median": [
+   106.0,
+   103.0
+  ],
+  "S_median": [
+   26.0,
+   27.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/exchange-1-0.png",
+  "source": "R79-PF2 彩色交易所",
+  "bytes": [
+   63399,
+   67195
+  ],
+  "V_median": [
+   209.0,
+   201.0
+  ],
+  "S_median": [
+   214.0,
+   209.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/exchange-1-1.png",
+  "source": "R79-PF2 彩色交易所",
+  "bytes": [
+   58396,
+   61922
+  ],
+  "V_median": [
+   209.0,
+   201.0
+  ],
+  "S_median": [
+   217.0,
+   213.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/exchange-1-2.png",
+  "source": "R79-PF2 彩色交易所",
+  "bytes": [
+   62285,
+   65988
+  ],
+  "V_median": [
+   209.0,
+   201.0
+  ],
+  "S_median": [
+   214.0,
+   209.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/exchange-1-3.png",
+  "source": "R79-PF2 彩色交易所",
+  "bytes": [
+   63434,
+   67328
+  ],
+  "V_median": [
+   209.0,
+   201.0
+  ],
+  "S_median": [
+   214.0,
+   210.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/exchange-2-0.png",
+  "source": "R79-PF2 彩色交易所",
+  "bytes": [
+   74320,
+   78376
+  ],
+  "V_median": [
+   203.0,
+   196.0
+  ],
+  "S_median": [
+   182.0,
+   182.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/exchange-3-0.png",
+  "source": "R79-PF2 彩色交易所",
+  "bytes": [
+   82543,
+   87832
+  ],
+  "V_median": [
+   205.0,
+   198.0
+  ],
+  "S_median": [
+   126.0,
+   128.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/goldMine-1-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   70192,
+   75965
+  ],
+  "V_median": [
+   147.0,
+   144.0
+  ],
+  "S_median": [
+   170.0,
+   170.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/goldMine-1-1.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   67906,
+   73003
+  ],
+  "V_median": [
+   148.0,
+   145.0
+  ],
+  "S_median": [
+   170.0,
+   171.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/goldMine-1-2.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   68158,
+   73484
+  ],
+  "V_median": [
+   146.0,
+   143.0
+  ],
+  "S_median": [
+   169.0,
+   170.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/goldMine-1-3.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   70882,
+   76558
+  ],
+  "V_median": [
+   149.0,
+   146.0
+  ],
+  "S_median": [
+   170.0,
+   170.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/goldMine-2-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   83713,
+   90240
+  ],
+  "V_median": [
+   140.0,
+   138.0
+  ],
+  "S_median": [
+   196.0,
+   194.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/goldMine-3-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   98686,
+   105801
+  ],
+  "V_median": [
+   168.0,
+   165.0
+  ],
+  "S_median": [
+   188.0,
+   186.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/house-1-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   138024,
+   150351
+  ],
+  "V_median": [
+   159.0,
+   155.0
+  ],
+  "S_median": [
+   214.0,
+   211.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/house-1-1.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   123898,
+   134692
+  ],
+  "V_median": [
+   167.0,
+   163.0
+  ],
+  "S_median": [
+   219.0,
+   216.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/house-1-2.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   130182,
+   141930
+  ],
+  "V_median": [
+   169.0,
+   166.0
+  ],
+  "S_median": [
+   222.0,
+   219.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/house-1-3.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   137231,
+   149557
+  ],
+  "V_median": [
+   167.0,
+   164.0
+  ],
+  "S_median": [
+   217.0,
+   215.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/house-2-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   174873,
+   194615
+  ],
+  "V_median": [
+   164.0,
+   161.0
+  ],
+  "S_median": [
+   212.0,
+   210.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/house-3-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   202053,
+   227467
+  ],
+  "V_median": [
+   172.0,
+   169.0
+  ],
+  "S_median": [
+   185.0,
+   184.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/houseForPeasants-1-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   60045,
+   67737
+  ],
+  "V_median": [
+   180.0,
+   177.0
+  ],
+  "S_median": [
+   200.0,
+   190.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/houseForPeasants-1-1.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   63068,
+   71145
+  ],
+  "V_median": [
+   178.0,
+   175.0
+  ],
+  "S_median": [
+   200.0,
+   190.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/houseForPeasants-1-2.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   59898,
+   67419
+  ],
+  "V_median": [
+   179.0,
+   176.0
+  ],
+  "S_median": [
+   202.0,
+   191.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/houseForPeasants-1-3.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   60456,
+   68168
+  ],
+  "V_median": [
+   180.0,
+   177.0
+  ],
+  "S_median": [
+   201.0,
+   190.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/houseForPeasants-2-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   64976,
+   73178
+  ],
+  "V_median": [
+   199.0,
+   196.0
+  ],
+  "S_median": [
+   194.0,
+   184.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/houseForPeasants-3-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   80739,
+   89292
+  ],
+  "V_median": [
+   198.0,
+   195.0
+  ],
+  "S_median": [
+   194.0,
+   185.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/repairShop-1-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   57003,
+   63333
+  ],
+  "V_median": [
+   149.0,
+   145.0
+  ],
+  "S_median": [
+   147.0,
+   146.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/repairShop-1-1.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   55497,
+   60944
+  ],
+  "V_median": [
+   150.0,
+   146.0
+  ],
+  "S_median": [
+   149.0,
+   149.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/repairShop-1-2.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   56574,
+   63181
+  ],
+  "V_median": [
+   149.0,
+   145.0
+  ],
+  "S_median": [
+   146.0,
+   146.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/repairShop-1-3.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   57051,
+   63329
+  ],
+  "V_median": [
+   149.0,
+   145.0
+  ],
+  "S_median": [
+   146.0,
+   146.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/repairShop-2-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   66698,
+   72420
+  ],
+  "V_median": [
+   137.0,
+   135.0
+  ],
+  "S_median": [
+   94.0,
+   96.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/repairShop-3-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   74777,
+   80793
+  ],
+  "V_median": [
+   134.0,
+   131.0
+  ],
+  "S_median": [
+   81.0,
+   82.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/robotFactory-1-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   92651,
+   107105
+  ],
+  "V_median": [
+   152.0,
+   149.0
+  ],
+  "S_median": [
+   145.0,
+   146.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/robotFactory-1-1.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   92956,
+   106453
+  ],
+  "V_median": [
+   150.0,
+   147.0
+  ],
+  "S_median": [
+   146.0,
+   146.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/robotFactory-1-2.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   92266,
+   106429
+  ],
+  "V_median": [
+   150.0,
+   147.0
+  ],
+  "S_median": [
+   146.0,
+   147.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/robotFactory-1-3.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   92412,
+   107014
+  ],
+  "V_median": [
+   152.0,
+   149.0
+  ],
+  "S_median": [
+   144.0,
+   145.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/robotLab-1-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   97161,
+   109962
+  ],
+  "V_median": [
+   175.0,
+   171.0
+  ],
+  "S_median": [
+   159.0,
+   159.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/robotLab-1-1.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   97425,
+   109874
+  ],
+  "V_median": [
+   176.0,
+   171.0
+  ],
+  "S_median": [
+   159.0,
+   159.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/robotLab-1-2.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   93538,
+   106915
+  ],
+  "V_median": [
+   178.0,
+   172.0
+  ],
+  "S_median": [
+   160.0,
+   160.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/robotLab-1-3.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   97193,
+   111036
+  ],
+  "V_median": [
+   178.0,
+   173.0
+  ],
+  "S_median": [
+   158.0,
+   158.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/tankFactory-1-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   76080,
+   85873
+  ],
+  "V_median": [
+   163.0,
+   157.0
+  ],
+  "S_median": [
+   156.0,
+   156.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/tankFactory-1-1.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   73213,
+   81729
+  ],
+  "V_median": [
+   160.0,
+   156.0
+  ],
+  "S_median": [
+   156.0,
+   156.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/tankFactory-1-2.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   75098,
+   84856
+  ],
+  "V_median": [
+   161.0,
+   156.0
+  ],
+  "S_median": [
+   157.0,
+   158.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/tankFactory-1-3.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   75803,
+   85840
+  ],
+  "V_median": [
+   162.0,
+   157.0
+  ],
+  "S_median": [
+   156.0,
+   157.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/tankLab-1-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   82360,
+   94480
+  ],
+  "V_median": [
+   162.0,
+   161.0
+  ],
+  "S_median": [
+   146.0,
+   149.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/tankLab-1-1.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   82622,
+   93932
+  ],
+  "V_median": [
+   162.0,
+   160.0
+  ],
+  "S_median": [
+   149.0,
+   151.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/tankLab-1-2.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   82486,
+   94552
+  ],
+  "V_median": [
+   161.0,
+   160.0
+  ],
+  "S_median": [
+   149.0,
+   151.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/tankLab-1-3.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   82161,
+   94219
+  ],
+  "V_median": [
+   162.0,
+   162.0
+  ],
+  "S_median": [
+   146.0,
+   148.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/warehouse-1-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   62556,
+   69601
+  ],
+  "V_median": [
+   169.0,
+   167.0
+  ],
+  "S_median": [
+   210.0,
+   203.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/warehouse-1-1.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   58654,
+   64206
+  ],
+  "V_median": [
+   168.0,
+   166.0
+  ],
+  "S_median": [
+   210.0,
+   205.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/warehouse-1-2.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   60236,
+   67050
+  ],
+  "V_median": [
+   171.0,
+   167.0
+  ],
+  "S_median": [
+   211.0,
+   205.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/warehouse-1-3.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   61517,
+   67764
+  ],
+  "V_median": [
+   170.0,
+   166.0
+  ],
+  "S_median": [
+   210.0,
+   204.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/warehouse-2-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   78297,
+   82484
+  ],
+  "V_median": [
+   128.0,
+   126.0
+  ],
+  "S_median": [
+   199.0,
+   198.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-nondefense/warehouse-3-0.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   89644,
+   96484
+  ],
+  "V_median": [
+   119.0,
+   116.0
+  ],
+  "S_median": [
+   190.0,
+   190.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-walls/wall-1.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   54490,
+   70559
+  ],
+  "V_median": [
+   197.0,
+   193.0
+  ],
+  "S_median": [
+   149.0,
+   149.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-walls/wall-10.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   80681,
+   95947
+  ],
+  "V_median": [
+   189.0,
+   185.0
+  ],
+  "S_median": [
+   168.0,
+   167.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-walls/wall-11.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   79883,
+   97749
+  ],
+  "V_median": [
+   186.0,
+   181.0
+  ],
+  "S_median": [
+   151.0,
+   151.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-walls/wall-12.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   86131,
+   101881
+  ],
+  "V_median": [
+   184.0,
+   179.0
+  ],
+  "S_median": [
+   133.0,
+   134.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-walls/wall-13.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   110496,
+   128681
+  ],
+  "V_median": [
+   183.0,
+   180.0
+  ],
+  "S_median": [
+   145.0,
+   146.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-walls/wall-2.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   58916,
+   74501
+  ],
+  "V_median": [
+   194.0,
+   191.0
+  ],
+  "S_median": [
+   129.0,
+   128.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-walls/wall-3.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   61218,
+   77165
+  ],
+  "V_median": [
+   180.0,
+   179.0
+  ],
+  "S_median": [
+   121.0,
+   116.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-walls/wall-4.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   60657,
+   77293
+  ],
+  "V_median": [
+   186.0,
+   186.0
+  ],
+  "S_median": [
+   122.0,
+   116.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-walls/wall-5.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   65927,
+   82721
+  ],
+  "V_median": [
+   191.0,
+   189.0
+  ],
+  "S_median": [
+   123.0,
+   120.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-walls/wall-6.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   68432,
+   84107
+  ],
+  "V_median": [
+   181.0,
+   178.0
+  ],
+  "S_median": [
+   122.0,
+   120.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-walls/wall-7.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   71381,
+   87051
+  ],
+  "V_median": [
+   183.0,
+   181.0
+  ],
+  "S_median": [
+   169.0,
+   170.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-walls/wall-8.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   73357,
+   88873
+  ],
+  "V_median": [
+   190.0,
+   186.0
+  ],
+  "S_median": [
+   124.0,
+   124.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "r43-approved-walls/wall-9.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   78009,
+   91438
+  ],
+  "V_median": [
+   187.0,
+   182.0
+  ],
+  "S_median": [
+   146.0,
+   146.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/altar-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   103428,
+   112438
+  ],
+  "V_median": [
+   208.0,
+   207.0
+  ],
+  "S_median": [
+   141.0,
+   142.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/altar-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   153704,
+   160820
+  ],
+  "V_median": [
+   208.0,
+   204.0
+  ],
+  "S_median": [
+   145.0,
+   147.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/altar-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   190352,
+   201084
+  ],
+  "V_median": [
+   209.0,
+   204.0
+  ],
+  "S_median": [
+   141.0,
+   141.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/altar-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   233412,
+   244776
+  ],
+  "V_median": [
+   211.0,
+   207.0
+  ],
+  "S_median": [
+   143.0,
+   143.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/altar-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   271610,
+   284736
+  ],
+  "V_median": [
+   212.0,
+   207.0
+  ],
+  "S_median": [
+   143.0,
+   144.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/anti-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   93986,
+   98072
+  ],
+  "V_median": [
+   158.0,
+   157.0
+  ],
+  "S_median": [
+   157.0,
+   158.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/anti-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   112528,
+   116888
+  ],
+  "V_median": [
+   159.0,
+   158.0
+  ],
+  "S_median": [
+   159.0,
+   160.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/anti-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   146922,
+   151342
+  ],
+  "V_median": [
+   162.0,
+   161.0
+  ],
+  "S_median": [
+   170.0,
+   170.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/anti-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   182284,
+   188628
+  ],
+  "V_median": [
+   159.0,
+   157.0
+  ],
+  "S_median": [
+   158.0,
+   159.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/anti-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   229844,
+   239462
+  ],
+  "V_median": [
+   161.0,
+   158.0
+  ],
+  "S_median": [
+   166.0,
+   164.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/cannonTower-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   98364,
+   107542
+  ],
+  "V_median": [
+   169.0,
+   166.0
+  ],
+  "S_median": [
+   192.0,
+   188.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/cannonTower-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   120096,
+   128584
+  ],
+  "V_median": [
+   161.0,
+   157.0
+  ],
+  "S_median": [
+   147.0,
+   147.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/cannonTower-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   137316,
+   147970
+  ],
+  "V_median": [
+   160.0,
+   158.0
+  ],
+  "S_median": [
+   147.0,
+   148.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/cannonTower-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   160456,
+   173020
+  ],
+  "V_median": [
+   158.0,
+   155.0
+  ],
+  "S_median": [
+   159.0,
+   158.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/cannonTower-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   206080,
+   220170
+  ],
+  "V_median": [
+   168.0,
+   165.0
+  ],
+  "S_median": [
+   110.0,
+   111.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/iceTower-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   90792,
+   100290
+  ],
+  "V_median": [
+   191.0,
+   188.0
+  ],
+  "S_median": [
+   115.0,
+   114.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/iceTower-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   109598,
+   120234
+  ],
+  "V_median": [
+   191.0,
+   190.0
+  ],
+  "S_median": [
+   114.0,
+   113.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/iceTower-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   140532,
+   152200
+  ],
+  "V_median": [
+   187.0,
+   184.0
+  ],
+  "S_median": [
+   102.0,
+   102.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/iceTower-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   161606,
+   175576
+  ],
+  "V_median": [
+   190.0,
+   187.0
+  ],
+  "S_median": [
+   111.0,
+   110.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/iceTower-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   205508,
+   221328
+  ],
+  "V_median": [
+   188.0,
+   186.0
+  ],
+  "S_median": [
+   108.0,
+   108.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/manaTower-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   87896,
+   97922
+  ],
+  "V_median": [
+   187.0,
+   183.0
+  ],
+  "S_median": [
+   144.0,
+   145.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/manaTower-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   111604,
+   123576
+  ],
+  "V_median": [
+   198.0,
+   195.0
+  ],
+  "S_median": [
+   143.0,
+   144.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/manaTower-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   150026,
+   161064
+  ],
+  "V_median": [
+   191.0,
+   187.0
+  ],
+  "S_median": [
+   150.0,
+   152.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/manaTower-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   166450,
+   179514
+  ],
+  "V_median": [
+   198.0,
+   193.0
+  ],
+  "S_median": [
+   143.0,
+   144.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/manaTower-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   205624,
+   215408
+  ],
+  "V_median": [
+   192.0,
+   188.0
+  ],
+  "S_median": [
+   147.0,
+   147.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/net-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   106560,
+   111832
+  ],
+  "V_median": [
+   159.0,
+   155.0
+  ],
+  "S_median": [
+   213.0,
+   214.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/net-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   140456,
+   146754
+  ],
+  "V_median": [
+   159.0,
+   155.0
+  ],
+  "S_median": [
+   214.0,
+   213.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/net-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   157496,
+   164144
+  ],
+  "V_median": [
+   154.0,
+   151.0
+  ],
+  "S_median": [
+   212.0,
+   211.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/net-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   216516,
+   225516
+  ],
+  "V_median": [
+   163.0,
+   158.0
+  ],
+  "S_median": [
+   206.0,
+   206.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/net-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   228382,
+   240716
+  ],
+  "V_median": [
+   165.0,
+   163.0
+  ],
+  "S_median": [
+   217.0,
+   213.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/tower-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   91608,
+   98268
+  ],
+  "V_median": [
+   147.0,
+   144.0
+  ],
+  "S_median": [
+   184.0,
+   183.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/tower-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   109632,
+   118318
+  ],
+  "V_median": [
+   149.0,
+   147.0
+  ],
+  "S_median": [
+   179.0,
+   178.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/tower-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   125314,
+   138406
+  ],
+  "V_median": [
+   142.0,
+   140.0
+  ],
+  "S_median": [
+   183.0,
+   181.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/tower-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   165106,
+   173862
+  ],
+  "V_median": [
+   135.0,
+   132.0
+  ],
+  "S_median": [
+   179.0,
+   178.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/tower-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   196342,
+   206388
+  ],
+  "V_median": [
+   139.0,
+   136.0
+  ],
+  "S_median": [
+   156.0,
+   158.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/watchtower-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   67412,
+   74232
+  ],
+  "V_median": [
+   161.0,
+   158.0
+  ],
+  "S_median": [
+   192.0,
+   188.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/watchtower-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   96036,
+   103252
+  ],
+  "V_median": [
+   161.0,
+   158.0
+  ],
+  "S_median": [
+   193.0,
+   189.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/watchtower-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   104282,
+   114394
+  ],
+  "V_median": [
+   168.0,
+   165.0
+  ],
+  "S_median": [
+   190.0,
+   185.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/watchtower-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   119198,
+   127730
+  ],
+  "V_median": [
+   166.0,
+   161.0
+  ],
+  "S_median": [
+   196.0,
+   194.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-staged/watchtower-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   152744,
+   163458
+  ],
+  "V_median": [
+   169.0,
+   166.0
+  ],
+  "S_median": [
+   176.0,
+   172.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/castle-map.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   83096,
+   88418
+  ],
+  "V_median": [
+   136.0,
+   135.0
+  ],
+  "S_median": [
+   107.0,
+   108.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/exchange-2.png",
+  "source": "R79-PF2 彩色交易所",
+  "bytes": [
+   190053,
+   209119
+  ],
+  "V_median": [
+   217.0,
+   213.0
+  ],
+  "S_median": [
+   190.0,
+   187.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/exchange-3.png",
+  "source": "R79-PF2 彩色交易所",
+  "bytes": [
+   316737,
+   341244
+  ],
+  "V_median": [
+   222.0,
+   217.0
+  ],
+  "S_median": [
+   171.0,
+   169.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/goldMine-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   647114,
+   713118
+  ],
+  "V_median": [
+   146.0,
+   144.0
+  ],
+  "S_median": [
+   196.0,
+   193.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/goldMine-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   236860,
+   246956
+  ],
+  "V_median": [
+   177.0,
+   174.0
+  ],
+  "S_median": [
+   181.0,
+   179.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/house-2.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   204108,
+   213851
+  ],
+  "V_median": [
+   178.0,
+   175.0
+  ],
+  "S_median": [
+   186.0,
+   185.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/house-3.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   310619,
+   319039
+  ],
+  "V_median": [
+   187.0,
+   184.0
+  ],
+  "S_median": [
+   161.0,
+   159.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/houseForPeasants-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   112408,
+   123304
+  ],
+  "V_median": [
+   209.0,
+   206.0
+  ],
+  "S_median": [
+   187.0,
+   176.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/houseForPeasants-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   185664,
+   198682
+  ],
+  "V_median": [
+   207.0,
+   202.0
+  ],
+  "S_median": [
+   187.0,
+   177.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/repairShop-2.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   220294,
+   235297
+  ],
+  "V_median": [
+   165.0,
+   160.0
+  ],
+  "S_median": [
+   147.0,
+   148.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/repairShop-3.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   387251,
+   402740
+  ],
+  "V_median": [
+   162.0,
+   156.0
+  ],
+  "S_median": [
+   131.0,
+   132.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/wall-10.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   496718,
+   516752
+  ],
+  "V_median": [
+   162.0,
+   159.0
+  ],
+  "S_median": [
+   85.0,
+   85.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/wall-11.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   357220,
+   370658
+  ],
+  "V_median": [
+   172.0,
+   169.0
+  ],
+  "S_median": [
+   79.0,
+   81.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/wall-12.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   443034,
+   450876
+  ],
+  "V_median": [
+   162.0,
+   158.0
+  ],
+  "S_median": [
+   65.0,
+   65.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/wall-13.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   557760,
+   567362
+  ],
+  "V_median": [
+   163.0,
+   160.0
+  ],
+  "S_median": [
+   72.0,
+   73.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/wall-2.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   238924,
+   263180
+  ],
+  "V_median": [
+   168.0,
+   167.0
+  ],
+  "S_median": [
+   91.0,
+   93.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/wall-3.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   299826,
+   324848
+  ],
+  "V_median": [
+   173.0,
+   169.0
+  ],
+  "S_median": [
+   68.0,
+   68.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/wall-4.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   515112,
+   566258
+  ],
+  "V_median": [
+   200.0,
+   198.0
+  ],
+  "S_median": [
+   130.0,
+   128.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/wall-5.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   380942,
+   405692
+  ],
+  "V_median": [
+   176.0,
+   175.0
+  ],
+  "S_median": [
+   95.0,
+   92.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/wall-6.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   395210,
+   430224
+  ],
+  "V_median": [
+   165.0,
+   161.0
+  ],
+  "S_median": [
+   99.0,
+   96.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/wall-7.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   420302,
+   456972
+  ],
+  "V_median": [
+   173.0,
+   173.0
+  ],
+  "S_median": [
+   106.0,
+   105.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/wall-8.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   435076,
+   452838
+  ],
+  "V_median": [
+   174.0,
+   171.0
+  ],
+  "S_median": [
+   77.0,
+   77.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/wall-9.webp",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   426642,
+   456656
+  ],
+  "V_median": [
+   171.0,
+   168.0
+  ],
+  "S_median": [
+   83.0,
+   84.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/warehouse-2.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   238547,
+   251526
+  ],
+  "V_median": [
+   179.0,
+   176.0
+  ],
+  "S_median": [
+   201.0,
+   195.0
+  ],
+  "hue_shift_deg_median": 0.0
+ },
+ {
+  "file": "static-v20/warehouse-3.png",
+  "source": "R79-PF4 之前的原图",
+  "bytes": [
+   376401,
+   389190
+  ],
+  "V_median": [
+   178.0,
+   174.0
+  ],
+  "S_median": [
+   197.0,
+   194.0
+  ],
+  "hue_shift_deg_median": 0.0
+ }
+]

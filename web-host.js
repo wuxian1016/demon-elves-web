@@ -87,10 +87,10 @@ ENGINE_MODULES['network/native-image-decode.js']=function installWebDecoder(requ
 };
 
 try{
-await webLoadProgress.loadScript('copy-dragon-r65.js');window.copyDragonHookR65=prepareCopyDragonR65(ENGINE_MODULES);await webLoadProgress.loadScript('guide-dragon-r66.js');window.guideDragonHookR66=prepareGuideDragonR66(ENGINE_MODULES);await webLoadProgress.loadScript('ui-skin-r79pf4.js');window.uiPaletteR79PF4=prepareUiPaletteR79PF4(ENGINE_MODULES);
+await webLoadProgress.loadScript('copy-dragon-r65.js');window.copyDragonHookR65=prepareCopyDragonR65(ENGINE_MODULES);await webLoadProgress.loadScript('guide-dragon-r66.js');window.guideDragonHookR66=prepareGuideDragonR66(ENGINE_MODULES);await webLoadProgress.loadScript('engine-patches-r79pf5.js');window.enginePatchesR79PF5=prepareEnginePatchesR79PF5(ENGINE_MODULES);
 requireModule('game.js');const runtime=requireModule('runtime.js');
 // Web-only build label; native engine and save namespace are unchanged.
-const releaseTextR64=runtime.runtime.nativeText;runtime.runtime.nativeText=function(text,...args){return releaseTextR64.call(this,text==='网页新画面 R58 · 单人测试'?'网页新画面 R79-PF4 · 单人测试':text,...args)};runtime.runtime.releaseLabel='网页新画面 R79-PF4 · 单人测试';
+const releaseTextR64=runtime.runtime.nativeText;runtime.runtime.nativeText=function(text,...args){return releaseTextR64.call(this,text==='网页新画面 R58 · 单人测试'?'网页新画面 R79-PF5 · 单人测试':text,...args)};runtime.runtime.releaseLabel='网页新画面 R79-PF5 · 单人测试';
 window.previewEngine={audit,get game(){return runtime.window.game},runtime};
 let preparation;ensureVisuals=()=>preparation??=(async()=>{const g=runtime.window.game,T=runtime.window.originalNetwork627.types;
 await window.loadGuardR70.step('读取初始化依赖',()=>webLoadProgress.prepareDependencies());

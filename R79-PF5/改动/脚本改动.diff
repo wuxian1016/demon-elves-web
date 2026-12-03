@@ -1,0 +1,72 @@
+# R79-PF4 → R79-PF5 脚本改动（另删除了 ui-skin-r79pf4.js：R79-PF4 的界面换色脚本，整份不再加载）
+diff --git a/engine-patches-r79pf5.js b/engine-patches-r79pf5.js
+new file mode 100644
+index 0000000..22af6de
+--- /dev/null
++++ b/engine-patches-r79pf5.js
+@@ -0,0 +1,26 @@
++/* R79-PF5 engine patches (the R79-PF4 UI restyle was rolled back at the user's request; UI looks as before).
++   Applied to the module source before the engine is required:
++   - home screen settings: the in-game settings gear was drawn a second time at the top-left (now only during a match)
++   - defeat screen: long titles could run past the frame (title fitted 84 px inside the screen instead of 32)
++   - lake placeholder blocks and the minimap lake colour follow the repainted lakes
++   Never throws: a missing anchor is recorded in globalThis.enginePatchAuditR79PF5 and that patch is skipped. */
++(function (G) {
++  const DATA = {"global": [["#58bfb1", "#4f8a80"], ["#79cbbc", "#6a9a86"], ["#8f7850", "#7a6448"], ["#72B8AC", "#5a8f86"]], "hooks": [["js/main.js", "this.drawSettingsGear514(c,b,G.land?G.resource.h*.82:38*G.k,G.k*.86);", "if(this.state!=='start')this.drawSettingsGear514(c,b,G.land?G.resource.h*.82:38*G.k,G.k*.86);"], ["js/main.js", "const maxTitleW=cw-32;", "const maxTitleW=cw-84;"]]};
++  G.prepareEnginePatchesR79PF5 = function (modules) {
++    const audit = { modules: 0, hooks: [], global: 0, errors: [] };
++    const map = new Map(DATA.global.map(([o, n]) => [o.toLowerCase(), n]));
++    const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
++    const rx = new RegExp("(['\"`])(" + DATA.global.map(x => esc(x[0])).join('|') + ")\\1", 'gi');
++    for (const key of Object.keys(modules)) {
++      try {
++        const fn = modules[key]; if (typeof fn !== 'function') continue;
++        let s = fn.toString(); const before = s;
++        for (const [mod, nd, rp] of DATA.hooks) if (mod === key) { const n = s.split(nd).length - 1; audit.hooks.push([nd.slice(0, 36), n]); if (n) s = s.split(nd).join(rp); }
++        s = s.replace(rx, (m, q, c) => { audit.global++; return q + (map.get(c.toLowerCase()) || c) + q; });
++        if (s !== before) { modules[key] = Function('return (' + s + ')')(); audit.modules++; }
++      } catch (e) { audit.errors.push(key + ': ' + String(e && e.message || e).slice(0, 160)); }
++    }
++    G.enginePatchAuditR79PF5 = audit;
++    return audit;
++  };
++})(typeof globalThis !== 'undefined' ? globalThis : window);
+diff --git a/index.html b/index.html
+index 7b9e062..3f491d1 100644
+--- a/index.html
++++ b/index.html
+@@ -1 +1 @@
+-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>恶魔与精灵｜新画面测试版</title><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#241a12;touch-action:none}canvas#game{display:block;width:100%;height:100%;touch-action:none}#loading{position:fixed;inset:0;display:grid;place-content:center;color:#f7f0d4;font:18px sans-serif;text-align:center}#loading[hidden],#loading progress[hidden]{display:none}#loading.failed{background:rgba(30,21,14,.94)}#loading progress{width:min(80vw,440px);height:22px;accent-color:#d8b56c;border:1px solid #b8924a;border-radius:14px;margin:14px auto 0}#loading button{padding:12px;margin:16px auto;color:#f1e4c4;background:#2c2016;border:1px solid #b8924a;border-radius:12px}#load-detail{font-size:12px;margin:10px 12px;max-width:440px;overflow-wrap:anywhere}#loading progress{appearance:none;-webkit-appearance:none;overflow:hidden;background:#1e150e}#loading progress::-webkit-progress-bar{background:#1e150e}#loading progress::-webkit-progress-value{background:linear-gradient(90deg,#7a5a2a,#c9a35e 68%,#efd894);box-shadow:0 0 10px rgba(216,181,108,.55)}#loading progress:indeterminate::-webkit-progress-value{background:transparent}#loading small{margin-top:16px;font-size:13px;max-width:320px;line-height:1.7}</style></head><body><div id="loading"><div id="load-phase">正在准备首页</div><progress hidden id="load-bar" max="100" aria-label="实际加载进度"></progress><div id="load-detail"></div><button id="load-retry" hidden>重新加载</button><small>网页美术测试 · 隔离存档<br>新建筑与资源 · 角色分批接入中<br>单人模式，非微信真机</small></div><script src="loading-progress.js"></script><script defer src="approved-role-preview-r43.js"></script></body></html>
+\ No newline at end of file
++<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>恶魔与精灵｜新画面测试版</title><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#172b1c;touch-action:none}canvas#game{display:block;width:100%;height:100%;touch-action:none}#loading{position:fixed;inset:0;display:grid;place-content:center;color:#f7f0d4;font:18px sans-serif;text-align:center}#loading[hidden],#loading progress[hidden]{display:none}#loading.failed{background:rgba(7,19,29,.94)}#loading progress{width:min(80vw,440px);height:22px;accent-color:#55e8ff;border:1px solid #84e5ff;border-radius:14px;margin:14px auto 0}#loading button{padding:12px;margin:16px auto;color:#e4f3db;background:#07202d;border:1px solid #84e5ff;border-radius:12px}#load-detail{font-size:12px;margin:10px 12px;max-width:440px;overflow-wrap:anywhere}#loading progress{appearance:none;-webkit-appearance:none;overflow:hidden;background:#07131d}#loading progress::-webkit-progress-bar{background:#07131d}#loading progress::-webkit-progress-value{background:linear-gradient(90deg,#14bfe5,#55e8ff 68%,#ff9a45);box-shadow:0 0 12px #55e8ff}#loading progress:indeterminate::-webkit-progress-value{background:transparent}#loading small{margin-top:16px;font-size:13px;max-width:320px;line-height:1.7}</style></head><body><div id="loading"><div id="load-phase">正在准备首页</div><progress hidden id="load-bar" max="100" aria-label="实际加载进度"></progress><div id="load-detail"></div><button id="load-retry" hidden>重新加载</button><small>网页美术测试 · 隔离存档<br>新建筑与资源 · 角色分批接入中<br>单人模式，非微信真机</small></div><script src="loading-progress.js"></script><script defer src="approved-role-preview-r43.js"></script></body></html>
+\ No newline at end of file
+diff --git a/loading-progress.js b/loading-progress.js
+index 6da7988..f799ea7 100644
+--- a/loading-progress.js
++++ b/loading-progress.js
+@@ -107,7 +107,7 @@ function prepareDependencies(){return dependenciesReady??=(async()=>{
+ })()}
+ async function script(src){return window.loadGuardR70.step('脚本 · '+src,async()=>{const r=await fetch(src),text=await r.text(),el=document.createElement('script');el.textContent=text;document.head.append(el);record('脚本初始化完成',{path:src});responses.delete(src)})}
+ window.addEventListener('error',e=>{if(!ready||activeRound)error(e.error||e.message)});window.addEventListener('unhandledrejection',e=>{if(!ready||activeRound)error(e.reason)});
+-(async()=>{const abort=timeoutSignal(30000);try{const r=await nativeFetch('startup-manifest.json',{signal:abort.signal});if(!r.ok)throw Error('manifest HTTP '+r.status);manifest=await r.json();if(qa.has('v21AssetAudit')&&manifest.v21Optional){Object.assign(manifest.files,manifest.v21Optional.files);manifest.images=[...new Set([...manifest.images,...manifest.v21Optional.images])];}buildLedger();show();const poster=await fetch('game/assets/loading-screen-v456.jpg').then(r=>r.blob());box.style.backgroundImage='linear-gradient(rgba(18,11,5,.22),rgba(18,11,5,.84)),url('+URL.createObjectURL(poster)+')';box.style.backgroundSize='cover';box.style.backgroundPosition='center';await script('record.js');await script('engine.js');await script('web-host.js')}catch(e){error(e)}finally{abort.clear()}})();
++(async()=>{const abort=timeoutSignal(30000);try{const r=await nativeFetch('startup-manifest.json',{signal:abort.signal});if(!r.ok)throw Error('manifest HTTP '+r.status);manifest=await r.json();if(qa.has('v21AssetAudit')&&manifest.v21Optional){Object.assign(manifest.files,manifest.v21Optional.files);manifest.images=[...new Set([...manifest.images,...manifest.v21Optional.images])];}buildLedger();show();const poster=await fetch('game/assets/loading-screen-v456.jpg').then(r=>r.blob());box.style.backgroundImage='linear-gradient(rgba(3,9,17,.25),rgba(3,9,17,.85)),url('+URL.createObjectURL(poster)+')';box.style.backgroundSize='cover';box.style.backgroundPosition='center';await script('record.js');await script('engine.js');await script('web-host.js')}catch(e){error(e)}finally{abort.clear()}})();
+ })();
+ 
+ /* R72 opt-in screenshot diagnostics: no paths, identifiers or timers in normal UI. */
+diff --git a/web-host.js b/web-host.js
+index da0750e..bad2d8b 100644
+--- a/web-host.js
++++ b/web-host.js
+@@ -87,10 +87,10 @@ ENGINE_MODULES['network/native-image-decode.js']=function installWebDecoder(requ
+ };
+ 
+ try{
+-await webLoadProgress.loadScript('copy-dragon-r65.js');window.copyDragonHookR65=prepareCopyDragonR65(ENGINE_MODULES);await webLoadProgress.loadScript('guide-dragon-r66.js');window.guideDragonHookR66=prepareGuideDragonR66(ENGINE_MODULES);await webLoadProgress.loadScript('ui-skin-r79pf4.js');window.uiPaletteR79PF4=prepareUiPaletteR79PF4(ENGINE_MODULES);
++await webLoadProgress.loadScript('copy-dragon-r65.js');window.copyDragonHookR65=prepareCopyDragonR65(ENGINE_MODULES);await webLoadProgress.loadScript('guide-dragon-r66.js');window.guideDragonHookR66=prepareGuideDragonR66(ENGINE_MODULES);await webLoadProgress.loadScript('engine-patches-r79pf5.js');window.enginePatchesR79PF5=prepareEnginePatchesR79PF5(ENGINE_MODULES);
+ requireModule('game.js');const runtime=requireModule('runtime.js');
+ // Web-only build label; native engine and save namespace are unchanged.
+-const releaseTextR64=runtime.runtime.nativeText;runtime.runtime.nativeText=function(text,...args){return releaseTextR64.call(this,text==='网页新画面 R58 · 单人测试'?'网页新画面 R79-PF4 · 单人测试':text,...args)};runtime.runtime.releaseLabel='网页新画面 R79-PF4 · 单人测试';
++const releaseTextR64=runtime.runtime.nativeText;runtime.runtime.nativeText=function(text,...args){return releaseTextR64.call(this,text==='网页新画面 R58 · 单人测试'?'网页新画面 R79-PF5 · 单人测试':text,...args)};runtime.runtime.releaseLabel='网页新画面 R79-PF5 · 单人测试';
+ window.previewEngine={audit,get game(){return runtime.window.game},runtime};
+ let preparation;ensureVisuals=()=>preparation??=(async()=>{const g=runtime.window.game,T=runtime.window.originalNetwork627.types;
+ await window.loadGuardR70.step('读取初始化依赖',()=>webLoadProgress.prepareDependencies());

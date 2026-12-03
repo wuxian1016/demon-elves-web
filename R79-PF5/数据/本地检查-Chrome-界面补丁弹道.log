@@ -1,0 +1,5 @@
+patch {"modules":2,"hooks":[["this.drawSettingsGear514(c,b,G.land?",1],["const maxTitleW=cw-32;",1]],"global":8,"errors":[]}
+uiskin present undefined undefined
+match at 6.7s ['crazy', 8, 0.5, 0.5]
+proj {"shots":178,"draws":3,"impacts":177,"suppressed":350,"tankDrawRemoved":0,"errors":0,"lastError":null}
+errors ["console Failed to load resource: the server responded with a status of 404 (File not found)"]
