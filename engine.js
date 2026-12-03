@@ -13041,10 +13041,10 @@ visibleHounds.length=visibleStoneBN.length=0;
 for(const h of this.hounds)if(!h.dead&&inView(h.x,h.y,h.waveMammothBN?(h.waveMonsterEvolutionStageBN===2?142:118):h.waveStone?90:h.waveGriffinBN?160:h.waveRangedTrollBN?100:80)){
  if(h===controlledHostBN)visibleHostBN=h;else visibleHounds.push(h);if(h.waveStone)visibleStoneBN.push(h);
 }
-hostileSpacingBN.step(showDemonBN?this.troll:null,visibleStoneBN);
+hostileSpacingBN.step(showDemonBN?this.troll:null,visibleStoneBN);hostileSpacingBN.spread?.(visibleHounds);
 ctx.save();ctx.imageSmoothingEnabled=false;
 for(const h of visibleHounds){
- if(h.waveStone){const o=hostileSpacingBN.offset(h);if(o.x||o.y){ctx.save();ctx.translate(o.x,o.y);try{h.draw(ctx,h.waveHound);}finally{ctx.restore();}continue;}}
+ {const o=hostileSpacingBN.offset(h);if(o.x||o.y){ctx.save();ctx.translate(o.x,o.y);try{h.draw(ctx,h.waveHound);}finally{ctx.restore();}continue;}}
  h.draw(ctx,h.waveHound);
 }
 ctx.restore();
@@ -23105,8 +23105,12 @@ const targets=new Set(['goldMine','houseForPeasants','tower','iceTower','manaTow
 const isWave=n=>Number.isSafeInteger(n)&&n>=9&&n%10===9;
 // Advance the air roster with its own encounter index, not the ground slime
 // roster (the latter shrinks on dragon evolution). Shared live caps still apply.
-const ROSTER_MAX=17;
-const rosterCount=wave=>isWave(wave)?Math.min(ROSTER_MAX,5+2*((wave-9)/10)):0;
+const ROSTER_MAX=10;
+// R79-PF2: one more griffin per lane every 10 waves (was two, cap 17). When the demon becomes the dragon the
+// ground roster shrinks to 8 per lane; the air roster now shrinks with it (at most by half) instead of staying full.
+const groundBase=wave=>require('./solo-wave-reward-progression').nativeCount(wave,0);
+const rosterCount=(wave,ground)=>{if(!isWave(wave))return 0;const n=Math.min(ROSTER_MAX,5+(wave-9)/10),base=groundBase(wave);const shrink=Number.isFinite(ground)&&base>0&&ground<base?Math.max(.5,ground/base):1;return Math.max(1,Math.round(n*shrink));};
+const lateDamage=h=>(h?.waveNumber||0)>=19?.75:1;
 const scope=(g,win)=>!g.tutorial&&!g.networkAuthorityPhases627&&!g.networkDrawCamera627&&win.networkDefenseModeBN?.()!==true&&(win.batSoloPolicyBN?.allowsFeatures||win.batSoloPolicyBN?.allows)?.(g)===true;
 const d2=(a,b)=>(a.x-b.x)**2+(a.y-b.y)**2;
 const rank=b=>b.type==='goldMine'?0:b.type==='houseForPeasants'?1:2;
@@ -23123,7 +23127,7 @@ function hold(g,h,ms){
  h.griffinStrikeBN=null;h.griffinRecoverBN=0;h.griffinNetLeftBN=ms;
  return true;
 }
-const birthHp=(wave,hp)=>wave===9?Math.round(hp*.65):hp;
+const birthHp=(wave,hp)=>wave===9?Math.round(hp*.65):wave>=19?Math.round(hp*.75):hp;
 function spawn(h,ordinal){
  h.waveGriffinBN=true;h.enemyKind='griffin';h.airborne=true;
  h.griffinOrdinalBN=ordinal;h.griffinAltitudeBN=HEIGHT;
@@ -23171,14 +23175,14 @@ function move(h,p,dt){
  else h.setMoveIntent(0,0);
  return d<=s+.01;
 }
-function strikeTick(g,h,b,ms,allowed){
+function strikeTick(g,h,b,ms,allowed,scale=1){
  const cast=h.griffinStrikeBN;
  h.setMoveIntent(0,0);if(!b||b.dead||!allowed()||d2(h,b)>((b.radius||0)+63)**2){h.griffinStrikeBN=null;return;}
  face(h,b.x-h.x,b.y-h.y);cast.age+=ms;
  if(cast.age>=AIM)h.griffinAltitudeBN=HEIGHT-39*Math.min(1,(cast.age-AIM)/DIVE);
  if(cast.age<AIM+DIVE)return;
  h.griffinStrikeBN=null;h.griffinRecoverBN=RECOVER;h.attackCd=h.slimeAttackInterval567()*(h.attackSlowTimer>0?h.attackSlowFactor:1);
- const damage=g.ghostElfAPI?.attackValue(h,b)??h.getDamage();if(allowed()&&damage>0)b.takeDamage(damage,h);
+ const damage=(g.ghostElfAPI?.attackValue(h,b)??h.getDamage())*scale;if(allowed()&&damage>0)b.takeDamage(damage,h);
 }
 function possessedStrike(g,h,b,small=false){if(!b||!small&&b!==g.trollBase||b.dead||h.griffinStrikeBN||h.griffinRecoverBN>0||h.groundNetLockedBN||h.attackCd>0||d2(h,b)>((b.radius||0)+63)**2)return false;h.target=b;h.griffinStrikeBN={age:0,possessedSmall:small};h.setMoveIntent(0,0);return true;}
 function possessedTick(g,h,dt,v,worldW,worldH,check){
@@ -23214,7 +23218,7 @@ function update(g,h,dt,win){
   h.griffinReachedLaneBN=true;
  }
  const ghost=h.griffinStrikeBN?.ghostStoneBN;
- if(ghost){strikeTick(g,h,ghost,ms,()=>g.ghostStoneContactBN?.(h,63,true)===ghost);return;}
+ if(ghost){strikeTick(g,h,ghost,ms,()=>g.ghostStoneContactBN?.(h,63,true)===ghost,lateDamage(h));return;}
  const stoneContact=!h.griffinStrikeBN&&!h.griffinRecoverBN&&h.attackCd<=0&&g.ghostStoneContactBN?.(h,63,true);
  if(stoneContact){h.griffinStrikeBN={age:0,ghostStoneBN:stoneContact};h.setMoveIntent(0,0);face(h,stoneContact.x-h.x,stoneContact.y-h.y);return;}
  const now=g.supportTime||0,cache=targetRows(g,now);
@@ -23233,7 +23237,7 @@ function update(g,h,dt,win){
  if(!b){h.setMoveIntent(0,0);h.griffinAltitudeBN=Math.min(HEIGHT,h.griffinAltitudeBN+ms*.16);return;}
  const cast=h.griffinStrikeBN;
  const contact=(b.radius||0)+63;
- if(cast){strikeTick(g,h,b,ms,()=>valid(g,cache,h,b)&&g.buildings.includes(b));return;}
+ if(cast){strikeTick(g,h,b,ms,()=>valid(g,cache,h,b)&&g.buildings.includes(b),lateDamage(h));return;}
  h.griffinAltitudeBN=Math.min(HEIGHT,h.griffinAltitudeBN+ms*.16);
  const angle=h.griffinOrdinalBN*2.399963229728653,spread=(b.radius||0)+27+((h.griffinOrdinalBN%3)*7);
  if(!move(h,{x:b.x+Math.cos(angle)*spread,y:b.y+Math.sin(angle)*spread},ms))return;
@@ -23385,10 +23389,53 @@ module.exports=function install(g){
 // their unchanged coordinates. The demon remains the anchor when present.
 const RANGE2 = 32 * 32;
 const SLOTS = [[8, 3], [-8, 3], [5, -5], [-5, -5], [10, 0], [-10, 0]];
+const GOLDEN = 2.399963229728653, CELL = 48;
+const slimeLike = h => !!h && h.waveHound === true && !h.waveStone && !h.waveBat && !h.waveGriffinBN && !h.waveRangedTrollBN && !h.waveMammothBN && !h.dead;
 function create() {
   const offsets = new WeakMap(), counts = [];
   const empty = Object.freeze({x:0,y:0});
-  let stamp = 0;
+  let stamp = 0, seq = 0;
+  const pts = [], cells = new Map(), pool = [];
+  // R79-PF2: separate bunched slimes on screen. Each frame relaxes the previous display offsets
+  // (pulled gently back to zero) so slimes never jitter, and caps the shift at about half a body.
+  function spread(list) {
+    let n = 0;
+    for (const h of list) if (slimeLike(h)) pts[n++] = h;
+    pts.length = n;
+    if (!n) return;
+    for (const c of cells.values()) { c.length = 0; pool.push(c); }
+    cells.clear();
+    for (let i = 0; i < n; i++) {
+      const h = pts[i]; let o = offsets.get(h);
+      if (!o) { o = {x:0, y:0, stamp:0, tx:0, ty:0, r:13, a:(seq++) * GOLDEN}; offsets.set(h, o); }
+      o.r = 13 * (typeof h.slimeVisualScale568 === 'function' ? h.slimeVisualScale568() : 1);
+      o.tx = o.x * .9; o.ty = o.y * .9;
+      const k = Math.floor(h.x / CELL) * 65536 + Math.floor(h.y / CELL);
+      let c = cells.get(k); if (!c) { c = pool.pop() || []; cells.set(k, c); } c.push(i);
+    }
+    for (let pass = 0; pass < 3; pass++) for (let i = 0; i < n; i++) {
+      const a = pts[i], sa = offsets.get(a), cx = Math.floor(a.x / CELL), cy = Math.floor(a.y / CELL);
+      for (let gx = cx - 1; gx <= cx + 1; gx++) for (let gy = cy - 1; gy <= cy + 1; gy++) {
+        const c = cells.get(gx * 65536 + gy); if (!c) continue;
+        for (const j of c) {
+          if (j <= i) continue;
+          const b = pts[j], sb = offsets.get(b), want = (sa.r + sb.r) * .82;
+          let dx = b.x + sb.tx - a.x - sa.tx, dy = b.y + sb.ty - a.y - sa.ty, d = Math.hypot(dx, dy);
+          if (d >= want) continue;
+          if (d < .01) { dx = Math.cos(sb.a); dy = Math.sin(sb.a); d = 1; }
+          const push = (want - d) / (2 * d);
+          sa.tx -= dx * push; sa.ty -= dy * push * .75; sb.tx += dx * push; sb.ty += dy * push * .75;
+        }
+      }
+    }
+    for (let i = 0; i < n; i++) {
+      const o = offsets.get(pts[i]), max = o.r * 2.3, m = Math.hypot(o.tx, o.ty);
+      if (m > max) { o.tx *= max / m; o.ty *= max / m; }
+      o.x += (o.tx - o.x) * .2; o.y += (o.ty - o.y) * .2;
+      if (Math.abs(o.x) < .05 && Math.abs(o.y) < .05) o.x = o.y = 0;
+      o.stamp = stamp;
+    }
+  }
   function step(demon, stones) {
     stamp++;
     if (!stones.length) return;
@@ -23413,11 +23460,11 @@ function create() {
     }
   }
   function offset(u) {
-    if (!u?.waveStone) return empty;
+    if (!u?.waveStone) { if (!slimeLike(u)) return empty; const o = offsets.get(u); return o?.stamp === stamp ? o : empty; }
     const shift = offsets.get(u);
     return shift?.stamp === stamp ? shift : empty;
   }
-  return {step,offset};
+  return {step,offset,spread};
 }
 module.exports={create};
 

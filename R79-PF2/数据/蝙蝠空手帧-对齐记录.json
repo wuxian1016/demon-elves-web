@@ -1,0 +1,354 @@
+{
+ "front/0": {
+  "scale": 0.92,
+  "collar_move": [
+   88,
+   121,
+   191,
+   158
+  ],
+  "collar_donor": [
+   96,
+   85,
+   208,
+   159
+  ],
+  "cleared_px": 8767,
+  "seam_px": 82,
+  "sack_px": 5243,
+  "size": [
+   282,
+   250
+  ]
+ },
+ "front/1": {
+  "scale": 0.893,
+  "collar_move": [
+   102,
+   113,
+   202,
+   148
+  ],
+  "collar_donor": [
+   96,
+   85,
+   208,
+   159
+  ],
+  "cleared_px": 8898,
+  "seam_px": 158,
+  "sack_px": 4979,
+  "size": [
+   304,
+   235
+  ]
+ },
+ "front/2": {
+  "scale": 0.911,
+  "collar_move": [
+   64,
+   101,
+   166,
+   137
+  ],
+  "collar_donor": [
+   96,
+   85,
+   208,
+   159
+  ],
+  "cleared_px": 11179,
+  "seam_px": 121,
+  "sack_px": 5239,
+  "size": [
+   230,
+   223
+  ]
+ },
+ "front/3": {
+  "scale": 0.884,
+  "collar_move": [
+   104,
+   105,
+   203,
+   139
+  ],
+  "collar_donor": [
+   96,
+   85,
+   208,
+   159
+  ],
+  "cleared_px": 8389,
+  "seam_px": 209,
+  "sack_px": 4925,
+  "size": [
+   309,
+   225
+  ]
+ },
+ "back/0": {
+  "scale": 0.941,
+  "collar_move": [
+   93,
+   120,
+   189,
+   154
+  ],
+  "collar_donor": [
+   103,
+   125,
+   205,
+   162
+  ],
+  "cleared_px": 9409,
+  "seam_px": 56,
+  "sack_px": 4968,
+  "size": [
+   282,
+   256
+  ]
+ },
+ "back/1": {
+  "scale": 0.941,
+  "collar_move": [
+   104,
+   112,
+   200,
+   146
+  ],
+  "collar_donor": [
+   103,
+   125,
+   205,
+   162
+  ],
+  "cleared_px": 8626,
+  "seam_px": 137,
+  "sack_px": 4353,
+  "size": [
+   304,
+   235
+  ]
+ },
+ "back/2": {
+  "scale": 0.971,
+  "collar_move": [
+   67,
+   101,
+   166,
+   136
+  ],
+  "collar_donor": [
+   103,
+   125,
+   205,
+   162
+  ],
+  "cleared_px": 10464,
+  "seam_px": 44,
+  "sack_px": 4508,
+  "size": [
+   235,
+   225
+  ]
+ },
+ "back/3": {
+  "scale": 0.941,
+  "collar_move": [
+   106,
+   104,
+   202,
+   137
+  ],
+  "collar_donor": [
+   103,
+   125,
+   205,
+   162
+  ],
+  "cleared_px": 8513,
+  "seam_px": 100,
+  "sack_px": 4355,
+  "size": [
+   309,
+   226
+  ]
+ },
+ "left/0": {
+  "scale": 0.919,
+  "collar_move": [
+   10,
+   132,
+   78,
+   167
+  ],
+  "collar_donor": [
+   14,
+   136,
+   88,
+   175
+  ],
+  "cleared_px": 8158,
+  "seam_px": 0,
+  "sack_px": 4495,
+  "size": [
+   193,
+   256
+  ]
+ },
+ "left/1": {
+  "scale": 0.851,
+  "collar_move": [
+   13,
+   127,
+   76,
+   160
+  ],
+  "collar_donor": [
+   14,
+   136,
+   88,
+   175
+  ],
+  "cleared_px": 7749,
+  "seam_px": 0,
+  "sack_px": 4299,
+  "size": [
+   217,
+   245
+  ]
+ },
+ "left/2": {
+  "scale": 0.838,
+  "collar_move": [
+   11,
+   125,
+   73,
+   156
+  ],
+  "collar_donor": [
+   14,
+   136,
+   88,
+   175
+  ],
+  "cleared_px": 7998,
+  "seam_px": 11,
+  "sack_px": 4127,
+  "size": [
+   181,
+   236
+  ]
+ },
+ "left/3": {
+  "scale": 0.919,
+  "collar_move": [
+   10,
+   123,
+   78,
+   156
+  ],
+  "collar_donor": [
+   14,
+   136,
+   88,
+   175
+  ],
+  "cleared_px": 7702,
+  "seam_px": 2,
+  "sack_px": 4188,
+  "size": [
+   220,
+   239
+  ]
+ },
+ "right/0": {
+  "scale": 0.944,
+  "collar_move": [
+   114,
+   132,
+   182,
+   167
+  ],
+  "collar_donor": [
+   151,
+   138,
+   223,
+   176
+  ],
+  "cleared_px": 8163,
+  "seam_px": 8,
+  "sack_px": 4480,
+  "size": [
+   192,
+   256
+  ]
+ },
+ "right/1": {
+  "scale": 0.931,
+  "collar_move": [
+   143,
+   123,
+   210,
+   156
+  ],
+  "collar_donor": [
+   151,
+   138,
+   223,
+   176
+  ],
+  "cleared_px": 8058,
+  "seam_px": 2,
+  "sack_px": 4470,
+  "size": [
+   221,
+   242
+  ]
+ },
+ "right/2": {
+  "scale": 0.903,
+  "collar_move": [
+   109,
+   122,
+   174,
+   154
+  ],
+  "collar_donor": [
+   151,
+   138,
+   223,
+   176
+  ],
+  "cleared_px": 8568,
+  "seam_px": 32,
+  "sack_px": 4427,
+  "size": [
+   187,
+   237
+  ]
+ },
+ "right/3": {
+  "scale": 0.931,
+  "collar_move": [
+   143,
+   120,
+   210,
+   152
+  ],
+  "collar_donor": [
+   151,
+   138,
+   223,
+   176
+  ],
+  "cleared_px": 7746,
+  "seam_px": 4,
+  "sack_px": 4332,
+  "size": [
+   221,
+   239
+  ]
+ }
+}

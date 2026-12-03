@@ -1,0 +1,28 @@
+<!doctype html><html><body style="margin:0"><iframe id="f" style="width:390px;height:844px;border:0"></iframe><script>
+const send = s => window.webkit?.messageHandlers?.log?.postMessage(String(s)); const sleep = ms => new Promise(r => setTimeout(r, ms));
+async function until(fn, t) { const e = performance.now() + t; while (performance.now() < e) { try { const v = fn(); if (v) return v; } catch (_) {} await sleep(50); } throw Error('timeout'); }
+const f = document.getElementById('f'); f.src = 'index.html';
+(async () => { const out = {};
+ try {
+  const W = () => f.contentWindow;
+  await until(() => W().previewEngine?.game?.state === 'start' && W().document.getElementById('loading').hidden, 120000);
+  const g = W().previewEngine.game; for (let i = 0; i < 8; i++) if (!g.allySlots[i]) g.toggleAllySlot(i, true);
+  const b = g.getStartActionButtons().find(x => x.id === 'startGame'), c = W().document.getElementById('game'), PE = W().PointerEvent;
+  c.dispatchEvent(new PE('pointerdown', { pointerId: 7, clientX: b.x + b.w / 2, clientY: b.y + b.h / 2, bubbles: true, isPrimary: true, pointerType: 'touch' }));
+  c.dispatchEvent(new PE('pointerup', { pointerId: 7, clientX: b.x + b.w / 2, clientY: b.y + b.h / 2, bubbles: true, isPrimary: true, pointerType: 'touch' }));
+  await until(() => (g.state === 'prep' || g.state === 'hunt') && !g.roundStarting && !g.roundLoading591, 300000); send('MARK match');
+  try { Object.defineProperty(g.player, 'dead', { configurable: true, get: () => false, set: () => {} }); } catch (_) {}
+  for (let i = 0; i < 780 * 60; i++) { g.player.hp = g.player.maxHp; g.update(1000 / 60); g.updateCamera(); if (i % 60 === 59) await sleep(0); }
+  const z = g.zoom(), vw = 390 / z, vh = 844 / z, pts = [...g.hounds.filter(h => !h.dead), ...g.buildings.filter(x => !x.dead)]; let best = null, bn = -1;
+  for (let k = 0; k < pts.length; k += Math.max(1, Math.floor(pts.length / 80))) { const c0 = pts[k]; let n0 = 0; for (const q of pts) if (Math.abs(q.x - c0.x) < vw / 2 && Math.abs(q.y - c0.y) < vh / 2) n0++; if (n0 > bn) { bn = n0; best = c0; } }
+  g.manualCamera394 = true; if (g.cameraFollow) { g.cameraFollow.x = best.x - vw / 2; g.cameraFollow.y = best.y - vh / 2; }
+  out.scene = bn; send('MARK scene ' + bn);
+  const d0 = g.draw, R = { on: [], off: [], ion: [], ioff: [] }; let last = null;
+  g.draw = function (...a) { const t = W().performance.now(); try { return d0.apply(this, a); } finally { (W().artSmoothOffR79PF2 ? R.off : R.on).push(W().performance.now() - t); } };
+  const tick = ts => { if (last !== null) (W().artSmoothOffR79PF2 ? R.ioff : R.ion).push(ts - last); last = ts; W().requestAnimationFrame(tick); }; W().requestAnimationFrame(tick);
+  for (let i = 0; i < 10; i++) { W().artSmoothOffR79PF2 = i % 2 === 1; last = null; await sleep(3000); }
+  const st = a => { const s = a.slice(20).sort((x, y) => x - y); return { n: s.length, mean: +(s.reduce((u, v) => u + v, 0) / s.length).toFixed(2), p95: +s[Math.floor(s.length * .95)].toFixed(2) }; };
+  out.drawOn = st(R.on); out.drawOff = st(R.off); out.frameOn = st(R.ion); out.frameOff = st(R.ioff);
+ } catch (e) { out.error = String(e); }
+ send('RESULT ' + JSON.stringify(out)); send('__DONE__'); })();
+</script></body></html>

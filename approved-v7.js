@@ -11,12 +11,12 @@ window.installApprovedV7=async function({g,win,T,buildings}){
  const stockLaserHeight={front:216,back:216,left:218,right:221},ghostLaserHeight={front:216,back:208,left:226,right:227};
  const ghostLaserBottom={front:220,back:220,left:234,right:234};
  function drawClear(c){c.imageSmoothingEnabled=true;if('imageSmoothingQuality'in c)c.imageSmoothingQuality='high';}
- function transformImage(im,mode,reference=null,direction=null){
+ function transformImage(im,mode,reference=null,direction=null){/* R79-PF2: colour samples and seeds use fully opaque pixels only (identical to before for 1-bit cels; browser-independent for anti-aliased ones) */
    let palette=null;
    if(mode==='metal'&&reference){
      const rc=document.createElement('canvas');rc.width=reference.width;rc.height=reference.height;const rx=rc.getContext('2d',{willReadFrequently:true});rx.drawImage(reference,0,0);const rd=rx.getImageData(0,0,rc.width,rc.height).data;
      palette=Array.from({length:16},()=>({rg:0,gb:0,n:0}));
-     for(let j=0;j<rd.length;j+=4){const r=rd[j],g=rd[j+1],b=rd[j+2],y=.2126*r+.7152*g+.0722*b;if(rd[j+3]<200||y<60||r<g||g<b||r-b>38||((r-b)/Math.max(1,y))>.22)continue;const q=palette[Math.min(15,Math.floor(y/16))];q.rg+=r-g;q.gb+=g-b;q.n++;}
+     for(let j=0;j<rd.length;j+=4){const r=rd[j],g=rd[j+1],b=rd[j+2],y=.2126*r+.7152*g+.0722*b;if(rd[j+3]<255||y<60||r<g||g<b||r-b>38||((r-b)/Math.max(1,y))>.22)continue;const q=palette[Math.min(15,Math.floor(y/16))];q.rg+=r-g;q.gb+=g-b;q.n++;}
      palette=palette.map(q=>q.n?{rg:q.rg/q.n,gb:q.gb/q.n,n:q.n}:null);
      for(let j=0;j<16;j++)if(!palette[j]){let k=0;while(k<16&&!palette[Math.max(0,j-k)]&&!palette[Math.min(15,j+k)])k++;palette[j]=palette[Math.max(0,j-k)]||palette[Math.min(15,j+k)]||{rg:14,gb:26,n:0};}
      audit.robotMetalPalette=palette;
@@ -29,7 +29,7 @@ window.installApprovedV7=async function({g,win,T,buildings}){
    const orangeBoxes=[];
    if(mode==='metal'&&(direction==='left'||direction==='right'))for(const region of [[0,0,im.width,Math.ceil(im.height*.4)],direction==='left'?[0,Math.floor(im.height*.4),Math.ceil(im.width*.48),Math.ceil(im.height*.72)]:[Math.floor(im.width*.52),Math.floor(im.height*.4),im.width,Math.ceil(im.height*.72)]]){
     let l=im.width,t=im.height,r=-1,b=-1;
-    for(let y=region[1];y<region[3];y++)for(let x=region[0];x<region[2];x++){const j=(y*im.width+x)*4;if(d[j+3]>64&&d[j]>170&&d[j]-d[j+1]>45&&d[j+1]-d[j+2]>70){l=Math.min(l,x);t=Math.min(t,y);r=Math.max(r,x);b=Math.max(b,y)}}
+    for(let y=region[1];y<region[3];y++)for(let x=region[0];x<region[2];x++){const j=(y*im.width+x)*4;if(d[j+3]===255&&d[j]>170&&d[j]-d[j+1]>45&&d[j+1]-d[j+2]>70){l=Math.min(l,x);t=Math.min(t,y);r=Math.max(r,x);b=Math.max(b,y)}}
     if(r>=l)orangeBoxes.push([l-2,t-2,r+2,b+2]);
    }
    for(let i=0;i<d.length;i+=4){if(!d[i+3])continue;

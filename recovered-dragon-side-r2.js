@@ -1,7 +1,7 @@
 /* Approved same-side pose reuse. Complete transparent drawings only; native attack/flight remains authoritative. */
 window.installRecoveredDragonSideR2=async function({g,win,T,load,manifest:M}){
 /* Pixel-domain white matte removal at render/import; artwork itself is not overwritten. */
-const limits=Object.freeze([0,77,134,153,116,0]);
+const limits=Object.freeze([]);/* R79-PF2: flame/matte edges are cleaned offline in the cels themselves */
 const boxes=Object.freeze([[208,232],[299,229],[365,226],[368,225],[320,225],[208,230]]);
 function unmatteSideFlame(frame,w,h,data){
  const [ew,eh]=boxes[frame]||[];
@@ -60,8 +60,8 @@ function unmatteSideFlame(frame,w,h,data){
 
  const old=T.Troll.prototype.draw,art=win.woodlandArt,oldCharacter=art.character;
  function paint(c,a,renderScale=1,bank=images){const attack=a.actionKind==='attack'&&a.actionAnim>0,side=attack?a.attackSideways:a.sideways;if(!a.dragonEvolved||!side)return false;if(a.dead)return true;
- const dir=(attack?a.attackFacing:a.facing)<0?'left':'right',seq=attack?M.attack:M.move,index=attack?Math.min(5,Math.floor(Math.max(0,1-a.actionAnim/Math.max(1,a.actionDuration))*6)):a.moving?Math.floor((a.dragonWalkPhaseBN??a.walkDist??0)/8)%6:0,z=seq[index],im=bank.get(z.file);if(!im){audit.missing++;throw Error('Dragon source not ready')}
- const scale=M.bodyHeight/seq[0].height*renderScale,foot=[a.x+(dir==='left'?3.5:-4.5)*renderScale,a.y+37*renderScale],flip=attack?dir==='right':dir==='left';c.save();c.translate(...foot);if(flip)c.scale(-1,1);c.drawImage(im,-z.anchor[0]*scale,-z.anchor[1]*scale,im.width*scale,im.height*scale);c.restore();
+ const dir=(attack?a.attackFacing:a.facing)<0?'left':'right',seq=attack?M.attack:M.move,index=attack?Math.min(seq.length-1,Math.floor(Math.max(0,1-a.actionAnim/Math.max(1,a.actionDuration))*seq.length)):a.moving?Math.floor((a.dragonWalkPhaseBN??a.walkDist??0)/(48/seq.length))%seq.length:0,z=seq[index],im=bank.get(z.file);if(!im){audit.missing++;throw Error('Dragon source not ready')}
+ const scale=M.bodyHeight/seq[0].height*renderScale,foot=[a.x+(dir==='left'?3.5:-4.5)*renderScale,a.y+37*renderScale],flip=attack?dir==='right':dir==='left';c.save();c.imageSmoothingEnabled=true;if('imageSmoothingQuality'in c)c.imageSmoothingQuality='high';c.translate(...foot);if(flip)c.scale(-1,1);c.drawImage(im,-z.anchor[0]*scale,-z.anchor[1]*scale,im.width*scale,im.height*scale);c.restore();
  if(audit.frames.length>12000)audit.frames.shift();audit.frames.push({dir,state:attack?'attack':a.moving?'move':'idle',index,file:z.file,foot,scale,extent:[im.width*scale,im.height*scale],duration:a.actionDuration,remaining:a.actionAnim,range:a.breathRange});
  return true;
  }

@@ -1,0 +1,142 @@
+[
+ {
+  "wave": 9,
+  "stage": 0,
+  "groundCount": 11,
+  "groundLaneHP": 3542,
+  "old": {
+   "n": 5,
+   "hp": 209,
+   "laneHP": 1045,
+   "dmg": 18.1,
+   "laneDmg": 91
+  },
+  "new": {
+   "n": 5,
+   "hp": 209,
+   "laneHP": 1045,
+   "dmg": 18.1,
+   "laneDmg": 91
+  }
+ },
+ {
+  "wave": 19,
+  "stage": 0,
+  "groundCount": 13,
+  "groundLaneHP": 9282,
+  "old": {
+   "n": 7,
+   "hp": 714,
+   "laneHP": 4998,
+   "dmg": 40.5,
+   "laneDmg": 284
+  },
+  "new": {
+   "n": 6,
+   "hp": 536,
+   "laneHP": 3216,
+   "dmg": 30.4,
+   "laneDmg": 182
+  }
+ },
+ {
+  "wave": 29,
+  "stage": 1,
+  "groundCount": 15,
+  "groundLaneHP": 32615,
+  "old": {
+   "n": 9,
+   "hp": 2174,
+   "laneHP": 19569,
+   "dmg": 68.9,
+   "laneDmg": 620
+  },
+  "new": {
+   "n": 7,
+   "hp": 1631,
+   "laneHP": 11417,
+   "dmg": 51.7,
+   "laneDmg": 362
+  }
+ },
+ {
+  "wave": 39,
+  "stage": 1,
+  "groundCount": 17,
+  "groundLaneHP": 75011,
+  "old": {
+   "n": 11,
+   "hp": 4412,
+   "laneHP": 48536,
+   "dmg": 89.8,
+   "laneDmg": 988
+  },
+  "new": {
+   "n": 8,
+   "hp": 3309,
+   "laneHP": 26472,
+   "dmg": 67.3,
+   "laneDmg": 539
+  }
+ },
+ {
+  "wave": 49,
+  "stage": 1,
+  "groundCount": 19,
+  "groundLaneHP": 142215,
+  "old": {
+   "n": 13,
+   "hp": 7485,
+   "laneHP": 97305,
+   "dmg": 125.8,
+   "laneDmg": 1635
+  },
+  "new": {
+   "n": 9,
+   "hp": 5614,
+   "laneHP": 50526,
+   "dmg": 94.3,
+   "laneDmg": 849
+  }
+ },
+ {
+  "wave": 59,
+  "stage": 2,
+  "groundCount": 8,
+  "groundLaneHP": 143742,
+  "old": {
+   "n": 15,
+   "hp": 17968,
+   "laneHP": 269516,
+   "dmg": 297.5,
+   "laneDmg": 4462
+  },
+  "new": {
+   "n": 5,
+   "hp": 13476,
+   "laneHP": 67380,
+   "dmg": 223.1,
+   "laneDmg": 1116
+  }
+ },
+ {
+  "wave": 69,
+  "stage": 2,
+  "groundCount": 8,
+  "groundLaneHP": 150642,
+  "old": {
+   "n": 17,
+   "hp": 18830,
+   "laneHP": 320114,
+   "dmg": 307.3,
+   "laneDmg": 5223
+  },
+  "new": {
+   "n": 5,
+   "hp": 14123,
+   "laneHP": 70615,
+   "dmg": 230.4,
+   "laneDmg": 1152
+  }
+ }
+]

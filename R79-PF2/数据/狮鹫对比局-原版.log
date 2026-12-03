@@ -1,0 +1,13 @@
+match at 4.9s ['crazy', 8, 0.5, 0.5]
+at {'wave': 10, 'state': 'hunt', 'hunt': 300}
+at {'wave': 20, 'state': 'hunt', 'hunt': 608}
+at {'wave': 30, 'state': 'hunt', 'hunt': 914}
+at {'wave': 40, 'state': 'hunt', 'hunt': 1217}
+at {'wave': 50, 'state': 'hunt', 'hunt': 1519}
+at {'wave': 60, 'state': 'hunt', 'hunt': 1801}
+at {'wave': 70, 'state': 'hunt', 'hunt': 2102}
+END {'wave': 72, 'state': 'hunt', 'hunt': 2162}
+GW {"9":{"n":35,"hp":7315,"strikes":256,"dmg":4637.038795199969,"lost":5,"lostTypes":{"goldMine":3,"cannonTower":2}},"19":{"n":28,"hp":19992,"strikes":434,"dmg":17585.404837345926,"lost":9,"lostTypes":{"goldMine":4,"houseForPeasants":2,"cannonTower":3}},"29":{"n":18,"hp":39138.15037499999,"strikes":611,"dmg":42089.9998253857,"lost":9,"lostTypes":{"goldMine":1,"houseForPeasants":2,"tower":2,"cannonTower":3,"iceTower":1}}}
+B {"alive":0,"troll":[true,true]}
+errors ["console Failed to load resource: the server responded with a status of 404 (File not found)"]
+exit 0
