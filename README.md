@@ -6,13 +6,13 @@
 |---|---|---|
 | <https://wuxian1016.github.io/demon-elves-web/r12/> | 微信小游戏 **R12-PF4** 的网页测试版：客户端代码和素材与微信版逐字节相同，只在外面加了一层浏览器外壳 | `R12网页版/README.md` |
 | <https://wuxian1016.github.io/demon-elves-web/> | 新画面网页版 **R79-PF5** | 本文件下面 |
-| <https://wuxian1016.github.io/demon-elves-web/R79-PF5/gallery/> | R79-PF5 建筑美术馆（白底，86 张，可切换新质感和原图对照） | `R79-PF5/检查与修改报告.md` 第 5 节 |
+| <https://wuxian1016.github.io/demon-elves-web/R79-PF5/gallery/> | R79-PF5 美术馆（白底）：48 个角色动作、37 段建筑动画、86 张建筑图，可切换新版和原图对照 | `R79-PF5/检查与修改报告.md` 第 5 节 |
 
 # 新画面网页版 R79-PF5
 
 - **试玩（iPhone Safari / 电脑浏览器都可以）：<https://wuxian1016.github.io/demon-elves-web/>**
   首页上方显示「网页新画面 R79-PF5 · 单人测试」。
-- **建筑美术馆：<https://wuxian1016.github.io/demon-elves-web/R79-PF5/gallery/>**
+- **美术馆：<https://wuxian1016.github.io/demon-elves-web/R79-PF5/gallery/>**（角色动作、建筑动画和建筑静态图，可暂停、逐帧、慢放）
 - 克隆：`git clone https://github.com/wuxian1016/demon-elves-web.git`
 - 只下载压缩包：<https://github.com/wuxian1016/demon-elves-web/archive/refs/heads/main.zip>
 - 本版报告：`R79-PF5/检查与修改报告.md`；对比图：`R79-PF5/对比图/`
@@ -67,7 +67,7 @@
 | 位置 | 内容 |
 |---|---|
 | 根目录 | 完整网页版，`index.html` 是入口。本机运行：`python3 -m http.server 8000`，浏览器打开 `http://localhost:8000` |
-| `R79-PF5/` | 本版报告、对比图、改动、工具、数据和建筑美术馆（`gallery/`）；`source.sha256.R79-PF5` 为全部文件校验清单（在根目录执行 `shasum -a 256 -c R79-PF5/source.sha256.R79-PF5`） |
+| `R79-PF5/` | 本版报告、对比图、改动、工具、数据和美术馆（`gallery/`）；`source.sha256.R79-PF5` 为全部文件校验清单（在根目录执行 `shasum -a 256 -c R79-PF5/source.sha256.R79-PF5`） |
 | `R79-PF4/` | 建筑、弹道、界面、湖水重做那一版的报告和资料，含弹道、界面、湖水、存档四份排查清单；其中的校验清单对应 R79-PF4 |
 | `R79-PF3/` | 交易所配色那一版的报告和资料；其中的校验清单对应 R79-PF3 |
 | `R79-PF2/` | 上一版（九项美术与数值修改）的报告、对比图、改动、工具和数据；其中的校验清单对应 R79-PF2 |
